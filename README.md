@@ -6,6 +6,10 @@
 
 **目前進度：Stage 0–2 MVP** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
 
+![首頁 Dashboard](docs/screenshots/dashboard-light.png)
+
+![企業 Dashboard](docs/screenshots/company-dark.png)
+
 ## 已完成功能
 
 - **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
