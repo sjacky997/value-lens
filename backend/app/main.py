@@ -2,7 +2,7 @@
 
 啟動：
     cd backend
-    uvicorn app.main:app --reload --port 8000
+    uvicorn app.main:app --reload --port 8002
 
 資料庫為空時會自動匯入 data/seed.json（可用 VALUE_LENS_AUTO_SEED=0 關閉）。
 """

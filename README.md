@@ -32,11 +32,11 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 python -m app.seed --reset
-uvicorn app.main:app --reload --port 8000
+uvicorn app.main:app --reload --port 8002
 ```
 
-- API：<http://127.0.0.1:8000>
-- Swagger 文件：<http://127.0.0.1:8000/docs>
+- API：<http://127.0.0.1:8002>
+- Swagger 文件：<http://127.0.0.1:8002/docs>
 - 資料庫：`data/value_lens.db`（已加入 `.gitignore`）
 - 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
 
@@ -50,7 +50,7 @@ npm install
 npm run dev
 ```
 
-開啟 <http://localhost:5173>。Vite 會把 `/api` 代理到 `http://127.0.0.1:8000`。
+開啟 <http://localhost:5173>。Vite 會把 `/api` 代理到 `http://127.0.0.1:8002`。
 
 ### 3. 建置前端
 
