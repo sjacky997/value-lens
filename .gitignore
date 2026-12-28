@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# SQLite / 本機資料
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/exports/
+backend/data/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# 環境變數與系統檔
+.env
+.env.*
+!.env.example
+.DS_Store

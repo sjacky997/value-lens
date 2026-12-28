@@ -1,0 +1,182 @@
+# ValueLens
+
+以「長期價值投資」為核心的企業財務評估網站：九大維度評分、財報文字盒、市場與宏觀數據，以及 AI 分析流水線的資料契約。
+
+> ⚠️ 目前所有資料都是 `data/seed.json` 內的**範例資料**，只用來驗證畫面與流程，不構成投資建議。
+
+**目前進度：Stage 0–2 MVP** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
+
+## 已完成功能
+
+- **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
+- **企業 Dashboard**：總分與結論、九大維度雷達圖、年度趨勢（可切換指標）、最新分析稿、估值區間、關鍵指標
+- **財報數據頁**：TXT 偽代碼盒（深色、等寬、複製按鈕、字元數與 SHA-256）、MD 分析稿切換
+- **市場與宏觀頁**：市場指數卡、宏觀指標卡、可切換的時間序列圖
+- **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、版本資訊
+- **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約
+- **測試**：15 個後端測試（API、Schema、評分計算）
+
+## 快速開始
+
+需求：Python 3.11+、Node.js 20+、npm。
+
+### 1. 啟動後端
+
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m app.seed --reset
+uvicorn app.main:app --reload --port 8000
+```
+
+- API：<http://127.0.0.1:8000>
+- Swagger 文件：<http://127.0.0.1:8000/docs>
+- 資料庫：`data/value_lens.db`（已加入 `.gitignore`）
+- 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
+
+### 2. 啟動前端
+
+另開一個終端機：
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+開啟 <http://localhost:5173>。Vite 會把 `/api` 代理到 `http://127.0.0.1:8000`。
+
+### 3. 建置前端
+
+```bash
+cd frontend
+npm run build          # 產出 frontend/dist
+npm run preview        # 本機預覽
+```
+
+若前後端不同網域，建置時設定 `VITE_API_BASE_URL`：
+
+```bash
+VITE_API_BASE_URL=https://api.example.com npm run build
+```
+
+## 測試
+
+```bash
+cd backend
+pytest -q
+```
+
+前端目前以 `npm run build` 驗證編譯；元件 / E2E 測試列在後續階段。
+
+## 目錄結構
+
+```text
+value-lens/
+├── backend/
+│   ├── app/
+│   │   ├── main.py          # FastAPI 入口、CORS、錯誤處理
+│   │   ├── db.py            # SQLite 連線與初始化
+│   │   ├── schema.sql       # 資料表定義
+│   │   ├── scoring.py       # 九大維度權重與總分
+│   │   ├── seed.py          # 範例資料匯入 / MD 產生
+│   │   └── routes/public.py # 公開唯讀 API
+│   ├── tests/
+│   ├── requirements.txt
+│   └── requirements-dev.txt
+├── frontend/
+│   ├── src/
+│   │   ├── pages/           # Dashboard / Company / Financials / Market / Settings
+│   │   ├── components/      # CodeBox / ScoreRadar / TrendChart / Layout…
+│   │   ├── api/             # fetch client 與 useApi hook
+│   │   └── lib/             # 格式化、維度定義、主題
+│   └── package.json
+├── data/
+│   └── seed.json            # 範例資料（5 家企業、15 筆評分、10 份財報與分析）
+├── schemas/
+│   └── analysis.schema.json # LLM 輸出契約
+├── docs/
+│   ├── plan.md              # 原始計劃書 v1.0
+│   └── reference/fin-metric-algorithms.md
+└── pipeline/                # Stage 5 預留
+```
+
+## 評分模型
+
+九大維度皆為 0–100，總分依固定權重加權（`backend/app/scoring.py`）：
+
+| 維度 | 欄位 | 權重 |
+| --- | --- | ---: |
+| 盈利能力 | `profitability` | 15% |
+| 增長質量 | `growth` | 15% |
+| 現金流 | `cashflow` | 15% |
+| 資產負債 | `balance_sheet` | 10% |
+| 護城河 | `moat` | 15% |
+| 管理層 | `management` | 10% |
+| 估值 | `valuation` | 10% |
+| 財報透明度 | `transparency` | 5% |
+| 風險韌性 | `risk` | 5% |
+
+`risk` 代表**風險韌性**：分數越高，代表風險越低；如此所有維度方向一致，可直接加權。
+
+## API 一覽（公開唯讀）
+
+| 方法 | 路徑 | 說明 |
+| --- | --- | --- |
+| GET | `/api/health` | 健康檢查、版本資訊 |
+| GET | `/api/companies` | 企業列表（含最新已發布評分） |
+| GET | `/api/companies/{ticker}` | 企業詳情、歷史評分、已發布分析、財報清單 |
+| GET | `/api/companies/{ticker}/scores` | 歷史評分 |
+| GET | `/api/companies/{ticker}/analyses` | 已發布分析稿 |
+| GET | `/api/companies/{ticker}/financials` | 財報清單（不含內容） |
+| GET | `/api/companies/{ticker}/financials/{year}/{period}` | 單份財報文字盒；可用 `source` 篩選 |
+| GET | `/api/macro` | 宏觀數據；可用 `region`、`indicator` 篩選 |
+| GET | `/api/market` | 市場數據 |
+| GET | `/api/dashboard/summary` | 首頁摘要、Top / Bottom、完整度警告、權重 |
+| GET | `/api/export` | 公開資料全量匯出（設定頁備份用） |
+| GET | `/api/agent/schema` | 目前的分析 JSON Schema |
+
+錯誤格式統一為：
+
+```json
+{ "error": { "code": "company_not_found", "message": "找不到企業 NOPE", "details": {} } }
+```
+
+## 與計劃書的差異 / 實作備註
+
+- **只實作 Stage 0–2**：Admin、認證、寫入 API、草稿審核、審計紀錄、AI pipeline 尚未實作，路由 `/admin` 目前是佔位頁。
+- **新增 `analysis_published` 表**：計劃書的 ER 圖有 `AnalysisPublished`，但資料表清單未列出；本版補上，用來存放審核後的分析稿。
+- **風險分數方向**：`risk` 以「風險韌性」解讀（越高越安全），與計劃書範例中直接加權的算法一致；此定義同時寫在 JSON Schema 與前端。
+- **SQLite 使用標準庫 `sqlite3`**：未引入 ORM，減少 MVP 依賴；後期可平移到 SQLAlchemy / Postgres。
+- **額外公開端點**：`/api/companies/{ticker}/analyses`、`/api/export`、`/api/agent/schema` 是為了支撐目前畫面與備份而新增，不在原計劃書的端點表內。
+- **草稿 / 發布分離**：公開 API 查詢一律加上 `published = 1`；`analysis_drafts`、`audit_logs` 不會出現在公開匯出。
+
+## Roadmap
+
+- [x] Stage 0：repo 結構、JSON Schema、資料表設計
+- [x] Stage 1：FastAPI、SQLite、公開讀取 API（Admin 認證移至 Stage 3）
+- [x] Stage 2：React 前端（首頁、企業、財報、市場宏觀、設定）
+- [ ] Stage 3：Admin 登入、企業 / 財報 / 評分 CRUD、草稿審核、審計紀錄、匯入
+- [ ] Stage 4：設定頁匯入預覽、清除紀錄（含快照）
+- [ ] Stage 5：Python + LLM 分析流水線、排程
+- [ ] Stage 6：端到端測試、部署
+
+## 首次推送到 GitHub
+
+先在 GitHub 建立空的 `value-lens` repo，然後：
+
+```bash
+git remote add origin git@github.com:<你的帳號>/value-lens.git
+git branch -M main
+git push -u origin main
+```
+
+（若使用 HTTPS，remote URL 改為 `https://github.com/<你的帳號>/value-lens.git`。）
+
+## 參考文件
+
+- [計劃書](docs/plan.md)
+- [金融指標公式與演算法](docs/reference/fin-metric-algorithms.md)
+- [分析 JSON Schema](schemas/analysis.schema.json)

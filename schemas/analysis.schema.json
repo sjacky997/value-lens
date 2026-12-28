@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://value-lens.local/schemas/analysis.schema.json",
+  "title": "ValueLens 分析輸出契約",
+  "description": "LLM 與 AI Agent 輸出分析結果時必須符合的 JSON Schema。任何不符合本契約的輸出都應被退回（rejected），不得進入發布流程。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "ticker",
+    "fiscal_year",
+    "period",
+    "summary",
+    "scores",
+    "conclusion",
+    "key_metrics",
+    "risks",
+    "strengths",
+    "valuation_range",
+    "llm_confidence",
+    "source_hash"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "description": "Schema 版本；每次變更需遞增版本號。"
+    },
+    "ticker": {
+      "type": "string",
+      "minLength": 1,
+      "description": "企業代號，例如 AAPL、0700.HK。"
+    },
+    "fiscal_year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2200
+    },
+    "period": {
+      "type": "string",
+      "enum": ["FY", "Q1", "Q2", "Q3", "Q4"]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "分析摘要。"
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profitability",
+        "growth",
+        "cashflow",
+        "balance_sheet",
+        "moat",
+        "management",
+        "valuation",
+        "transparency",
+        "risk",
+        "total_score",
+        "data_completeness"
+      ],
+      "properties": {
+        "profitability": { "$ref": "#/$defs/score" },
+        "growth": { "$ref": "#/$defs/score" },
+        "cashflow": { "$ref": "#/$defs/score" },
+        "balance_sheet": { "$ref": "#/$defs/score" },
+        "moat": { "$ref": "#/$defs/score" },
+        "management": { "$ref": "#/$defs/score" },
+        "valuation": { "$ref": "#/$defs/score" },
+        "transparency": { "$ref": "#/$defs/score" },
+        "risk": {
+          "$ref": "#/$defs/score",
+          "description": "風險韌性分數：分數越高代表風險越低、財務與營運韌性越強。"
+        },
+        "total_score": { "$ref": "#/$defs/score" },
+        "data_completeness": { "$ref": "#/$defs/score" }
+      }
+    },
+    "conclusion": {
+      "type": "string",
+      "enum": ["strong_buy", "buy", "hold", "avoid"]
+    },
+    "key_metrics": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["revenue", "net_income", "free_cash_flow", "roe", "debt_to_equity"],
+      "properties": {
+        "revenue": { "type": "number" },
+        "net_income": { "type": "number" },
+        "free_cash_flow": { "type": "number" },
+        "roe": { "type": "number" },
+        "debt_to_equity": { "type": "number" }
+      }
+    },
+    "risks": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "strengths": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "valuation_range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["low", "mid", "high", "currency"],
+      "properties": {
+        "low": { "type": "number" },
+        "mid": { "type": "number" },
+        "high": { "type": "number" },
+        "currency": { "type": "string", "minLength": 3, "maxLength": 3 }
+      }
+    },
+    "llm_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "作為分析依據的財報文字盒 SHA-256。"
+    }
+  },
+  "$defs": {
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    }
+  }
+}

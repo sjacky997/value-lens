@@ -1,0 +1,97 @@
+import pytest
+from fastapi.testclient import TestClient
+
+from app.main import app
+
+
+@pytest.fixture()
+def client(tmp_path, monkeypatch):
+    monkeypatch.setenv("VALUE_LENS_DB", str(tmp_path / "api.db"))
+    monkeypatch.setenv("VALUE_LENS_AUTO_SEED", "1")
+    with TestClient(app) as test_client:
+        yield test_client
+
+
+def test_health(client):
+    response = client.get("/api/health")
+    assert response.status_code == 200
+    assert response.json()["status"] == "ok"
+
+
+def test_companies_include_latest_scores(client):
+    response = client.get("/api/companies")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 5
+    tickers = {item["ticker"] for item in payload["items"]}
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK"} <= tickers
+    assert all(item["latest_score"] for item in payload["items"])
+    totals = [item["latest_score"]["total_score"] for item in payload["items"]]
+    assert totals == sorted(totals, reverse=True)
+
+
+def test_dashboard_summary(client):
+    response = client.get("/api/dashboard/summary")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total_companies"] == 5
+    assert payload["published_scores"] == 15
+    assert len(payload["top"]) == 3
+    # 5 家企業時，Bottom 榜排除 Top 3 後仍有 2 家
+    assert len(payload["bottom"]) == 2
+    top_tickers = {item["ticker"] for item in payload["top"]}
+    bottom_tickers = {item["ticker"] for item in payload["bottom"]}
+    assert top_tickers.isdisjoint(bottom_tickers)
+    # 0700.HK 2024 的資料完整度低於 70，應出現在警告中
+    assert any(item["ticker"] == "0700.HK" for item in payload["completeness_warnings"])
+
+
+def test_company_detail(client):
+    response = client.get("/api/companies/AAPL")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["company"]["name"] == "Apple Inc."
+    assert len(payload["scores"]) == 3
+    assert len(payload["analyses"]) == 2
+    assert payload["latest_analysis"]["structured"]["ticker"] == "AAPL"
+    assert len(payload["financial_reports"]) == 2
+
+
+def test_financial_report_and_hash(client):
+    response = client.get("/api/companies/AAPL/financials/2024/FY")
+    assert response.status_code == 200
+    payload = response.json()
+    assert "APPLE INC." in payload["content_txt"]
+    assert len(payload["content_hash"]) == 64
+    assert payload["char_count"] == len(payload["content_txt"])
+
+
+def test_not_found_uses_error_contract(client):
+    response = client.get("/api/companies/NOPE")
+    assert response.status_code == 404
+    assert response.json()["error"]["code"] == "company_not_found"
+
+
+def test_macro_and_market(client):
+    macro = client.get("/api/macro").json()
+    assert macro["total"] == 18
+    market = client.get("/api/market").json()
+    assert market["total"] == 15
+    assert any(item["symbol"] == "SPX" for item in market["items"])
+
+
+def test_export_snapshot_contains_only_public_tables(client):
+    payload = client.get("/api/export").json()
+    assert payload["export_version"] == "1.0"
+    assert payload["companies"]
+    assert payload["scores"]
+    assert payload["analysis_published"]
+    # 範例資料沒有草稿，不應洩漏內部資料表
+    assert "analysis_drafts" not in payload
+    assert "audit_logs" not in payload
+
+
+def test_agent_schema_endpoint(client):
+    payload = client.get("/api/agent/schema").json()
+    assert payload["$schema"].startswith("https://json-schema.org/")
+    assert "scores" in payload["properties"]
