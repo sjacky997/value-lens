@@ -22,9 +22,9 @@ def test_companies_include_latest_scores(client):
     response = client.get("/api/companies")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 123
+    assert payload["total"] == 166
     tickers = {item["ticker"] for item in payload["items"]}
-    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA", "9988.HK", "0388.HK", "8058.T", "D05.SI", "3419.HK", "2854.T"} <= tickers
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA", "9988.HK", "0388.HK", "8058.T", "D05.SI", "3419.HK", "2854.T", "0178.HK", "0823.HK", "8306.T"} <= tickers
     assert all(item["latest_score"] for item in payload["items"] if item["sector"] != "ETF")
     assert sum(1 for item in payload["items"] if item["sector"] == "ETF") == 2
     totals = [item["latest_score"]["total_score"] for item in payload["items"] if item["latest_score"]]
@@ -35,8 +35,8 @@ def test_dashboard_summary(client):
     response = client.get("/api/dashboard/summary")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total_companies"] == 123
-    assert payload["published_scores"] == 1023
+    assert payload["total_companies"] == 166
+    assert payload["published_scores"] == 1352
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 11
@@ -45,6 +45,27 @@ def test_dashboard_summary(client):
     assert top_tickers.isdisjoint(bottom_tickers)
     # 騰訊 2025 年資料完整度已提升，不應再出現在低完整度警告
     assert not any(item["ticker"] == "0700.HK" for item in payload["completeness_warnings"])
+
+
+def test_new_hk_jp_companies_loaded(client):
+    hk = client.get("/api/companies/0178.HK").json()
+    assert hk["company"]["name"] == "莎莎國際"
+    assert len(hk["scores"]) == 10
+    assert hk["latest_score"]["fiscal_year"] == 2025
+    assert "年度覆蓋（2016–2025）：已齊全" in hk["latest_score"]["data_completeness_note"]
+    assert hk["analyses"] == []
+
+    link = client.get("/api/companies/0823.HK").json()
+    assert link["company"]["name"] == "領展房產基金"
+    assert len(link["scores"]) == 4
+    assert "缺 2016, 2017, 2018, 2019, 2020, 2021 年" in link["latest_score"]["data_completeness_note"]
+
+    jp = client.get("/api/companies/8306.T").json()
+    assert jp["company"]["name"] == "Mitsubishi UFJ Financial Group, Inc."
+    assert len(jp["scores"]) == 4
+    assert jp["latest_score"]["fiscal_year"] == 2025
+    assert "缺 2016, 2017, 2018, 2019, 2020, 2021 年" in jp["latest_score"]["data_completeness_note"]
+    assert "Japan data uses Yahoo Finance" in jp["latest_score"]["data_completeness_note_en"]
 
 
 def test_company_detail(client):
