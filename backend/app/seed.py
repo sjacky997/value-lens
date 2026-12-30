@@ -318,7 +318,8 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
             )
             counts["market_data"] += 1
 
-    return counts
+    actual = db.table_counts(db_path)
+    return {key: actual[key] for key in counts}
 
 
 def main() -> None:

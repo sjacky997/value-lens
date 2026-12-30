@@ -36,7 +36,7 @@ def test_dashboard_summary(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["total_companies"] == 123
-    assert payload["published_scores"] == 255
+    assert payload["published_scores"] == 1023
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 11
@@ -52,10 +52,10 @@ def test_company_detail(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["company"]["name"] == "Apple Inc."
-    assert len(payload["scores"]) == 3
+    assert len(payload["scores"]) == 10
     assert len(payload["analyses"]) == 2
     assert payload["latest_analysis"]["structured"]["ticker"] == "AAPL"
-    assert len(payload["financial_reports"]) == 2
+    assert len(payload["financial_reports"]) == 10
 
 
 def test_financial_report_and_hash(client):
@@ -118,7 +118,7 @@ def test_new_company_data_loaded(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["company"]["name"] == "比亞迪股份"
-    assert len(payload["scores"]) == 2
+    assert len(payload["scores"]) == 10
     assert payload["latest_score"]["fiscal_year"] == 2025
     report = client.get("/api/companies/1211.HK/financials/2025/FY")
     assert report.status_code == 200
@@ -131,7 +131,7 @@ def test_financial_company_report_loaded(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["latest_score"]["fiscal_year"] == 2025
-    assert len(payload["scores"]) == 2
+    assert len(payload["scores"]) == 10
     report = client.get("/api/companies/0005.HK/financials/2025/FY")
     assert report.status_code == 200
     assert "3,233,034" in report.json()["content_txt"]
@@ -141,7 +141,7 @@ def test_us_company_data_loaded(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["company"]["name"] == "ASML Holding N.V."
-    assert len(payload["scores"]) == 2
+    assert len(payload["scores"]) == 10
     assert payload["latest_score"]["fiscal_year"] == 2025
     report = client.get("/api/companies/ASML/financials/2025/FY")
     assert report.status_code == 200
@@ -153,7 +153,7 @@ def test_ko_latest_year_added(client):
     response = client.get("/api/companies/KO")
     assert response.status_code == 200
     payload = response.json()
-    assert len(payload["scores"]) == 4
+    assert len(payload["scores"]) == 10
     assert payload["latest_score"]["fiscal_year"] == 2025
 
 def test_second_us_batch_loaded(client):
@@ -182,7 +182,7 @@ def test_asia_companies_loaded(client):
     payload = hkex.json()
     assert payload["company"]["name"] == "香港交易所"
     assert payload["latest_score"]["fiscal_year"] == 2025
-    assert len(payload["scores"]) == 2
+    assert len(payload["scores"]) == 10
     report = client.get("/api/companies/0388.HK/financials/2025/FY")
     assert report.status_code == 200
     assert "23,745" in report.json()["content_txt"]
