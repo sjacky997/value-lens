@@ -18,8 +18,8 @@
       "transparency": 78.0,
       "risk": 70.0,
       "data_completeness": 85.0,
-      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 2021–2025 年報與 2020 年中期報告已由公司 PDF 整合；2016–2020 年則以東方財富財報補齊；2020 年中期報告為未經審核。缺少完整年報附註逐項明細、季度數據與部分營運指標。",
-      "data_completeness_note_en": "Year coverage (2016–2025): complete. The 2021–2025 annual reports and the 2020 interim report are sourced from the company PDFs; 2016–2020 data uses Eastmoney statements; the 2020 interim figures are unaudited. Full note-level annual-report detail, quarterly data and some operating metrics are missing.",
+      "data_completeness_note": "年度覆蓋（2016–2025）：2021–2025 年報與 2020 年中期報告已由公司 PDF 整合；2016–2019 年年度報告未提供；2020 年中期報告未經審核。缺少完整年報附註逐項明細、季度數據與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): the 2021–2025 annual reports and the 2020 interim report are sourced from the company PDFs; 2016–2019 annual reports are not available; the 2020 interim figures are unaudited. Full note-level annual-report detail, quarterly data and some operating metrics are missing.",
       "conclusion": "strong_buy",
       "published": true
     }
@@ -78,6 +78,55 @@
       "published": true,
       "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
       "content_txt": "農夫山泉股份有限公司（9633.HK）2025 年報文字盒\n來源：農夫山泉 2025 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 52,552,910\n銷售成本: (20,744,806)\n毛利: 31,808,104\n毛利率: 60.5%\n除稅前溢利: 20,917,593\n所得稅開支: (5,049,319)\n年度溢利: 15,868,274\n歸母淨利潤: 15,868,274\n每股基本盈利 (元): 1.411\n\n[資產負債表]\n總資產: 65,169,128\n總負債: 25,699,148\n總權益: 39,469,980\n現金及銀行結餘: 11,177,574\n\n[現金流量表]\n經營活動現金淨額: 21,141,652\n購買物業、廠房及設備: (6,481,304)\n購買無形資產: (28,353)\n自由現金流: 14,631,995\n\n[關鍵比率]\n毛利率: 60.5%\n淨利率: 30.2%\nROE: 40.2%\n總負債 / 總權益: 0.65\n流動比率: 1.07\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    }
+  ],
+  "analyses": [
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "summary": "2025 年收入 52,553 百萬元（+22.5%）、歸母淨利潤 15,868 百萬元（+30.9%），毛利率 60.5%、淨利率 30.2%、ROE 40.2%；經營現金流 21,142 百萬元，自由現金流 14,632 百萬元。茶飲料與功能飲料增長、產品組合改善及成本效率帶動盈利，資產負債表穩健。估值區間以 2025 EPS 與 26–37 倍 P/E 作初步參考，非完整 DCF。",
+      "strengths": [
+        "農夫山泉品牌與全國分銷網絡",
+        "高毛利率與強勁現金流轉換",
+        "茶飲料與功能飲料增長",
+        "資產負債表穩健、負債權益比 0.65"
+      ],
+      "risks": [
+        "包裝水與茶飲料競爭加劇",
+        "原材料與包裝成本波動",
+        "食品安全與品牌聲譽風險",
+        "渠道庫存與消費降級",
+        "估值對增長預期敏感"
+      ],
+      "key_metrics": {
+        "revenue": 52553,
+        "net_income": 15868,
+        "free_cash_flow": 14632,
+        "roe": 40.2,
+        "debt_to_equity": 0.65
+      },
+      "valuation_range": {
+        "low": 40,
+        "mid": 48,
+        "high": 56,
+        "currency": "HKD"
+      },
+      "llm_confidence": 0.72,
+      "summary_en": "2025 revenue was RMB 52,553 million (+22.5%) and attributable net profit RMB 15,868 million (+30.9%), with a 60.5% gross margin, 30.2% net margin and 40.2% ROE. Operating cash flow was RMB 21,142 million and free cash flow RMB 14,632 million. Tea and functional beverage growth, product-mix improvement and cost efficiency supported earnings, and the balance sheet remains strong. The valuation range is a preliminary reference based on 2025 EPS and a 26–37x P/E, not a full DCF.",
+      "strengths_en": [
+        "Nongfu Spring brand and nationwide distribution network",
+        "High gross margin and strong cash conversion",
+        "Growth in tea and functional beverages",
+        "Strong balance sheet with a 0.65 debt-to-equity ratio"
+      ],
+      "risks_en": [
+        "Intensifying competition in packaged water and tea beverages",
+        "Raw material and packaging cost volatility",
+        "Food-safety and brand-reputation risk",
+        "Channel inventory and consumption downgrade",
+        "Valuation sensitivity to growth expectations"
+      ]
     }
   ]
 }
