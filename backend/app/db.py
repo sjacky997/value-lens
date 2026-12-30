@@ -63,6 +63,10 @@ def init_db(db_path: str | Path | None = None, reset: bool = False) -> None:
             for table in _TABLES:
                 conn.execute(f"DROP TABLE IF EXISTS {table}")
         conn.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
+        # 舊資料庫遷移：macro_data 新增 category 欄位。
+        columns = {row[1] for row in conn.execute("PRAGMA table_info(macro_data)")}
+        if columns and "category" not in columns:
+            conn.execute("ALTER TABLE macro_data ADD COLUMN category TEXT")
 
 
 def table_counts(db_path: str | Path | None = None) -> dict[str, int]:

@@ -3,6 +3,7 @@ import { useState } from "react";
 import { apiGet } from "../api/client.js";
 import { useApi } from "../api/useApi.js";
 import Card from "../components/Card.jsx";
+import { LANGUAGES, apiErrorMessage, useI18n } from "../lib/i18n.jsx";
 import { useTheme } from "../lib/theme.js";
 
 function backupFilename() {
@@ -15,6 +16,7 @@ function backupFilename() {
 
 export default function Settings() {
   const [theme, setTheme] = useTheme();
+  const { lang, setLang, t } = useI18n();
   const healthApi = useApi("/api/health");
   const [exporting, setExporting] = useState(false);
   const [message, setMessage] = useState("");
@@ -35,9 +37,9 @@ export default function Settings() {
       anchor.click();
       anchor.remove();
       URL.revokeObjectURL(url);
-      setMessage("已下載備份 JSON。");
+      setMessage(t("settings.exportSuccess"));
     } catch (error) {
-      setMessage(`匯出失敗：${error.message}`);
+      setMessage(t("settings.exportFailed", { error: apiErrorMessage(error, t) }));
     } finally {
       setExporting(false);
     }
@@ -46,17 +48,16 @@ export default function Settings() {
   return (
     <div>
       <div className="mb-6">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">設定</h1>
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("settings.title")}</h1>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          匯出備份、顯示偏好與版本資訊。
+          {t("settings.subtitle")}
         </p>
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <Card title="匯出備份" subtitle="公開資料全量匯出 JSON">
+        <Card title={t("settings.export")} subtitle={t("settings.exportSubtitle")}>
           <p className="text-sm text-slate-600 dark:text-slate-300">
-            包含企業、財報文字盒、評分、已發布分析、宏觀與市場資料（只含已發布資料）。
-            檔名會包含時間戳，例如 backup_2026-12-29T10-00-00.json。
+            {t("settings.exportDescription")}
           </p>
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <button
@@ -65,7 +66,7 @@ export default function Settings() {
               disabled={exporting}
               className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              {exporting ? "匯出中…" : "下載全量備份 JSON"}
+              {exporting ? t("settings.exporting") : t("settings.exportButton")}
             </button>
             {message && (
               <span className="text-sm text-slate-600 dark:text-slate-300">{message}</span>
@@ -73,8 +74,8 @@ export default function Settings() {
           </div>
         </Card>
 
-        <Card title="顯示偏好" subtitle="儲存於瀏覽器 localStorage">
-          <p className="text-sm text-slate-600 dark:text-slate-300">主題</p>
+        <Card title={t("settings.preferences")} subtitle={t("settings.preferencesSubtitle")}>
+          <p className="text-sm text-slate-600 dark:text-slate-300">{t("settings.theme")}</p>
           <div className="mt-2 inline-flex rounded-lg border border-slate-200 p-1 dark:border-slate-800">
             <button
               type="button"
@@ -85,7 +86,7 @@ export default function Settings() {
                   : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
               }`}
             >
-              淺色
+              {t("settings.light")}
             </button>
             <button
               type="button"
@@ -96,62 +97,80 @@ export default function Settings() {
                   : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
               }`}
             >
-              深色
+              {t("settings.dark")}
             </button>
+          </div>
+          <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">
+            {t("settings.language")}
+          </p>
+          <div className="mt-2 inline-flex rounded-lg border border-slate-200 p-1 dark:border-slate-800">
+            {LANGUAGES.map((language) => (
+              <button
+                key={language.code}
+                type="button"
+                onClick={() => setLang(language.code)}
+                className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${
+                  lang === language.code
+                    ? "bg-slate-900 text-white dark:bg-white dark:text-slate-900"
+                    : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                }`}
+              >
+                {language.label}
+              </button>
+            ))}
           </div>
           <dl className="mt-4 space-y-2 text-sm">
             <div className="flex justify-between gap-3">
-              <dt className="text-slate-500 dark:text-slate-400">語言</dt>
-              <dd>繁體中文</dd>
+              <dt className="text-slate-500 dark:text-slate-400">{t("settings.language")}</dt>
+              <dd>{lang === "en" ? "English" : "繁體中文"}</dd>
             </div>
             <div className="flex justify-between gap-3">
-              <dt className="text-slate-500 dark:text-slate-400">目前主題</dt>
-              <dd>{theme === "dark" ? "深色" : "淺色"}</dd>
+              <dt className="text-slate-500 dark:text-slate-400">{t("settings.currentTheme")}</dt>
+              <dd>{theme === "dark" ? t("settings.dark") : t("settings.light")}</dd>
             </div>
           </dl>
           <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
-            多語系切換預計在後續階段加入。
+            {t("settings.languageNote")}
           </p>
         </Card>
 
-        <Card title="匯入備份（下一階段）" subtitle="需 Admin 權限">
+        <Card title={t("settings.importTitle")} subtitle={t("settings.importSubtitle")}>
           <p className="text-sm text-slate-600 dark:text-slate-300">
-            ／admin 登入、匯入預覽差異與 upsert 將於 Stage 3 提供，目前尚未開放。
+            {t("settings.importDescription")}
           </p>
         </Card>
 
-        <Card title="清除紀錄（下一階段）" subtitle="需 Admin 權限與二次確認">
+        <Card title={t("settings.clearTitle")} subtitle={t("settings.clearSubtitle")}>
           <p className="text-sm text-slate-600 dark:text-slate-300">
-            清除前快照、輸入 CLEAR 二次確認、審計紀錄將於後續階段提供。
+            {t("settings.clearDescription")}
           </p>
         </Card>
 
-        <Card title="關於" className="lg:col-span-2">
+        <Card title={t("settings.about")} className="lg:col-span-2">
           <dl className="grid gap-3 text-sm sm:grid-cols-2">
             <div>
-              <dt className="text-xs text-slate-500 dark:text-slate-400">前端版本</dt>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">{t("settings.frontendVersion")}</dt>
               <dd className="mt-0.5 font-medium">0.1.0</dd>
             </div>
             <div>
-              <dt className="text-xs text-slate-500 dark:text-slate-400">API 版本</dt>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">{t("settings.apiVersion")}</dt>
               <dd className="mt-0.5 font-medium">
                 {healthApi.data?.version ?? "—"}
               </dd>
             </div>
             <div>
-              <dt className="text-xs text-slate-500 dark:text-slate-400">Schema 版本</dt>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">{t("settings.schemaVersion")}</dt>
               <dd className="mt-0.5 font-medium">
                 {healthApi.data?.schema_version ?? "—"}
               </dd>
             </div>
             <div>
-              <dt className="text-xs text-slate-500 dark:text-slate-400">資料狀態</dt>
-              <dd className="mt-0.5 font-medium">範例資料（非投資建議）</dd>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">{t("settings.dataStatus")}</dt>
+              <dd className="mt-0.5 font-medium">{t("settings.dataStatusValue")}</dd>
             </div>
           </dl>
           <p className="mt-4 text-xs text-slate-500 dark:text-slate-400">
-            ValueLens — 以長期價值投資為核心的企業評估網站。規劃文件見
-            docs/plan.md，金融指標公式見 docs/reference/fin-metric-algorithms.md。
+            {t("settings.aboutNote")}
           </p>
         </Card>
       </div>

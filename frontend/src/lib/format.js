@@ -36,7 +36,7 @@ export function formatNumber(value, digits = 2) {
   }).format(Number(value));
 }
 
-export function formatDate(value) {
+export function formatDate(value, locale = "zh-TW") {
   if (!value) {
     return "—";
   }
@@ -45,14 +45,14 @@ export function formatDate(value) {
     const text = String(value);
     return text.length >= 10 ? text.slice(0, 10) : text;
   }
-  return date.toLocaleDateString("zh-TW", {
+  return date.toLocaleDateString(locale, {
     year: "numeric",
     month: "2-digit",
     day: "2-digit",
   });
 }
 
-export function formatDateTime(value) {
+export function formatDateTime(value, locale = "zh-TW") {
   if (!value) {
     return "—";
   }
@@ -60,7 +60,7 @@ export function formatDateTime(value) {
   if (Number.isNaN(date.getTime())) {
     return String(value);
   }
-  return date.toLocaleString("zh-TW", {
+  return date.toLocaleString(locale, {
     year: "numeric",
     month: "2-digit",
     day: "2-digit",

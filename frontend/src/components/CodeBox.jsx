@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
+import { useI18n } from "../lib/i18n.jsx";
+
 export default function CodeBox({ filename, content, meta }) {
+  const { t } = useI18n();
   const [copied, setCopied] = useState(false);
   const timerRef = useRef(null);
 
@@ -46,7 +49,7 @@ export default function CodeBox({ filename, content, meta }) {
               : "bg-slate-700 text-slate-100 hover:bg-slate-600"
           }`}
         >
-          {copied ? "已複製 ✓" : "複製"}
+          {copied ? t("codebox.copied") : t("codebox.copy")}
         </button>
       </div>
 

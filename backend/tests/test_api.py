@@ -75,10 +75,26 @@ def test_not_found_uses_error_contract(client):
 
 def test_macro_and_market(client):
     macro = client.get("/api/macro").json()
-    assert macro["total"] == 18
+    assert macro["total"] == 10140
+    assert any(item["category"] is not None for item in macro["items"])
+    assert any(item["indicator"] == "US Real GDP YoY" for item in macro["items"])
     market = client.get("/api/market").json()
-    assert market["total"] == 15
+    assert market["total"] == 1015
     assert any(item["symbol"] == "SPX" for item in market["items"])
+    spx = [item for item in market["items"] if item["symbol"] == "SPX"]
+    assert len(spx) > 150
+    assert spx[0]["as_of_date"].startswith("2010")
+
+
+def test_macro_history_filter(client):
+    us_cpi = client.get("/api/macro", params={"region": "US", "indicator": "US CPI YoY"}).json()
+    assert us_cpi["total"] > 150
+    dates = [item["as_of_date"] for item in us_cpi["items"]]
+    assert dates == sorted(dates)
+    assert dates[0].startswith("2010")
+    china_pe = client.get("/api/macro", params={"region": "CN", "indicator": "China CSI 300 PE (TTM)"}).json()
+    assert china_pe["total"] > 150
+    assert any(item["category"] == "valuation" for item in china_pe["items"])
 
 
 def test_export_snapshot_contains_only_public_tables(client):

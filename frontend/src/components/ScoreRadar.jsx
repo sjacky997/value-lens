@@ -8,18 +8,20 @@ import {
 } from "recharts";
 
 import { DIMENSIONS } from "../lib/dimensions.js";
+import { useI18n } from "../lib/i18n.jsx";
 
 export default function ScoreRadar({ score }) {
+  const { t } = useI18n();
   if (!score) {
     return (
       <p className="py-12 text-center text-sm text-slate-500 dark:text-slate-400">
-        尚未有已發布評分
+        {t("company.noScoreYet")}
       </p>
     );
   }
 
   const data = DIMENSIONS.map((dimension) => ({
-    dimension: dimension.label,
+    dimension: t(`dimension.${dimension.key}`),
     score: score[dimension.key] ?? 0,
   }));
 
@@ -34,7 +36,7 @@ export default function ScoreRadar({ score }) {
           />
           <PolarRadiusAxis angle={90} domain={[0, 100]} tick={false} axisLine={false} />
           <Radar
-            name="分數"
+            name={t("common.score")}
             dataKey="score"
             stroke="#2563eb"
             fill="#2563eb"

@@ -94,6 +94,7 @@ CREATE TABLE IF NOT EXISTS macro_data (
     id           TEXT PRIMARY KEY,
     indicator    TEXT NOT NULL,
     region       TEXT NOT NULL,
+    category     TEXT,
     value        REAL NOT NULL,
     unit         TEXT NOT NULL,
     as_of_date   TEXT NOT NULL,

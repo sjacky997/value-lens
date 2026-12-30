@@ -13,11 +13,20 @@ import { useApi } from "../api/useApi.js";
 import Card from "../components/Card.jsx";
 import { ErrorState, LoadingState } from "../components/PageFeedback.jsx";
 import { formatNumber, formatPercentChange } from "../lib/format.js";
+import { apiErrorMessage, useI18n } from "../lib/i18n.jsx";
+import { marketDisplayName } from "../lib/names.js";
+
+const REGION_ORDER = ["US", "CN", "HK", "JP", "SG"];
+const CATEGORY_ORDER = ["growth", "inflation", "rates", "liquidity", "credit", "valuation", "sentiment"];
 
 export default function Market() {
+  const { lang, t } = useI18n();
   const marketApi = useApi("/api/market");
   const macroApi = useApi("/api/macro");
   const [selectedMacroKey, setSelectedMacroKey] = useState("");
+  const [regionFilter, setRegionFilter] = useState("ALL");
+  const [categoryFilter, setCategoryFilter] = useState("ALL");
+  const [macroSearch, setMacroSearch] = useState("");
 
   const marketItems = marketApi.data?.items ?? [];
   const macroItems = macroApi.data?.items ?? [];
@@ -42,6 +51,7 @@ export default function Market() {
           key,
           indicator: item.indicator,
           region: item.region,
+          category: item.category || "other",
           unit: item.unit,
           items: [],
         });
@@ -56,8 +66,19 @@ export default function Market() {
     });
   }, [macroItems]);
 
+  const filteredMacroGroups = useMemo(() => {
+    const keyword = macroSearch.trim().toLowerCase();
+    return macroGroups.filter(
+      (group) =>
+        (regionFilter === "ALL" || group.region === regionFilter) &&
+        (categoryFilter === "ALL" || group.category === categoryFilter) &&
+        (!keyword || group.indicator.toLowerCase().includes(keyword)),
+    );
+  }, [macroGroups, regionFilter, categoryFilter, macroSearch]);
+
   const activeGroup =
-    macroGroups.find((group) => group.key === selectedMacroKey) ?? macroGroups[0];
+    filteredMacroGroups.find((group) => group.key === selectedMacroKey) ??
+    filteredMacroGroups[0];
 
   const chartData = (activeGroup?.items ?? []).map((item) => ({
     as_of_date: item.as_of_date,
@@ -70,13 +91,13 @@ export default function Market() {
     (marketApi.error && !marketApi.data) || (macroApi.error && !macroApi.data);
 
   if (loading) {
-    return <LoadingState label="正在載入市場與宏觀資料…" />;
+    return <LoadingState label={t("market.loading")} />;
   }
 
   if (failed) {
     return (
       <ErrorState
-        message={(marketApi.error ?? macroApi.error)?.message ?? "載入失敗"}
+        message={apiErrorMessage(marketApi.error ?? macroApi.error, t)}
         onRetry={() => {
           marketApi.reload();
           macroApi.reload();
@@ -88,13 +109,13 @@ export default function Market() {
   return (
     <div>
       <div className="mb-6">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">市場與宏觀</h1>
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("market.title")}</h1>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          市場指數與宏觀指標的最新快照；點選宏觀指標卡片可查看時間序列。
+          {t("market.subtitle")}
         </p>
       </div>
 
-      <Card title="市場指數" subtitle="最新快照">
+      <Card title={t("market.marketIndices")} subtitle={t("market.latestSnapshot")}>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {latestMarket.map((item) => {
             const positive = Number(item.change_pct) >= 0;
@@ -106,8 +127,8 @@ export default function Market() {
                 <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
                   {item.symbol}
                 </p>
-                <p className="mt-1 truncate text-sm font-medium" title={item.name}>
-                  {item.name}
+                <p className="mt-1 truncate text-sm font-medium" title={marketDisplayName(item, lang)}>
+                  {marketDisplayName(item, lang)}
                 </p>
                 <p className="mt-2 text-xl font-semibold tabular-nums">
                   {formatNumber(item.value, 2)}
@@ -129,16 +150,57 @@ export default function Market() {
           })}
           {!latestMarket.length && (
             <p className="py-8 text-center text-sm text-slate-500 dark:text-slate-400 sm:col-span-2 lg:col-span-5">
-              尚未有市場資料
+              {t("market.noMarketData")}
             </p>
           )}
         </div>
       </Card>
 
       <div className="mt-4">
-        <Card title="宏觀指標" subtitle="點選卡片切換下方時間序列">
+        <Card title={t("market.macroIndicators")} subtitle={t("market.macroSubtitle")}>
+          <div className="mb-4 flex flex-col gap-3 lg:flex-row lg:items-center">
+            <div className="flex flex-1 flex-wrap gap-2">
+              <input
+                type="search"
+                value={macroSearch}
+                onChange={(event) => setMacroSearch(event.target.value)}
+                placeholder={t("market.searchPlaceholder")}
+                className="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none sm:w-56 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              />
+              <select
+                value={regionFilter}
+                onChange={(event) => setRegionFilter(event.target.value)}
+                className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                <option value="ALL">{t("market.allRegions")}</option>
+                {REGION_ORDER.map((region) => (
+                  <option key={region} value={region}>
+                    {t(`region.${region}`)}
+                  </option>
+                ))}
+              </select>
+              <select
+                value={categoryFilter}
+                onChange={(event) => setCategoryFilter(event.target.value)}
+                className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                <option value="ALL">{t("market.allCategories")}</option>
+                {CATEGORY_ORDER.map((category) => (
+                  <option key={category} value={category}>
+                    {t(`macroCategory.${category}`)}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              {t("market.showingIndicators", {
+                shown: filteredMacroGroups.length,
+                total: macroGroups.length,
+              })}
+            </p>
+          </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {macroGroups.map((group) => {
+            {filteredMacroGroups.map((group) => {
               const active = activeGroup?.key === group.key;
               return (
                 <button
@@ -154,7 +216,7 @@ export default function Market() {
                   <div className="flex items-start justify-between gap-2">
                     <span className="text-sm font-medium">{group.indicator}</span>
                     <span className="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                      {group.region}
+                      {t(`region.${group.region}`)}
                     </span>
                   </div>
                   <p className="mt-2 text-2xl font-semibold tabular-nums">
@@ -170,9 +232,9 @@ export default function Market() {
               );
             })}
           </div>
-          {!macroGroups.length && (
+          {!filteredMacroGroups.length && (
             <p className="py-8 text-center text-sm text-slate-500 dark:text-slate-400">
-              尚未有宏觀資料
+              {t("market.noMacroMatches")}
             </p>
           )}
         </Card>
@@ -181,8 +243,11 @@ export default function Market() {
       {activeGroup && (
         <div className="mt-4">
           <Card
-            title={`${activeGroup.indicator}（${activeGroup.region}）`}
-            subtitle={`時間序列 · 單位 ${activeGroup.unit}`}
+            title={t("market.indicatorRegion", {
+              indicator: activeGroup.indicator,
+              region: t(`region.${activeGroup.region}`),
+            })}
+            subtitle={t("market.chartSubtitle", { unit: activeGroup.unit })}
           >
             <div className="h-72 w-full">
               <ResponsiveContainer width="100%" height="100%">
@@ -196,6 +261,8 @@ export default function Market() {
                     dataKey="as_of_date"
                     tick={{ fill: "var(--chart-axis)", fontSize: 12 }}
                     tickLine={false}
+                    minTickGap={40}
+                    tickFormatter={(value) => String(value).slice(0, 7)}
                   />
                   <YAxis
                     domain={["auto", "auto"]}
@@ -220,7 +287,7 @@ export default function Market() {
                     dataKey="value"
                     stroke="#2563eb"
                     strokeWidth={2.5}
-                    dot={{ r: 4 }}
+                    dot={activeGroup.items.length > 80 ? false : { r: 3 }}
                     activeDot={{ r: 6 }}
                     isAnimationActive={false}
                   />
@@ -228,7 +295,12 @@ export default function Market() {
               </ResponsiveContainer>
             </div>
             <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
-              資料來源：{activeGroup.latest.source ?? "—"}（範例資料）
+              {t("market.source", { source: activeGroup.latest.source ?? "—" })} ·{" "}
+              {t("market.period", {
+                from: activeGroup.items[0]?.as_of_date,
+                to: activeGroup.latest.as_of_date,
+                count: activeGroup.items.length,
+              })}
             </p>
           </Card>
         </div>

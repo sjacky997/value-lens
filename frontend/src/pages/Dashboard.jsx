@@ -17,22 +17,24 @@ import { ErrorState, LoadingState } from "../components/PageFeedback.jsx";
 import StatCard from "../components/StatCard.jsx";
 import { DIMENSIONS } from "../lib/dimensions.js";
 import { formatDate, formatDateTime, formatScore } from "../lib/format.js";
+import { apiErrorMessage, useI18n } from "../lib/i18n.jsx";
+import { companyDisplayName } from "../lib/names.js";
 
-const SCORE_COLUMNS = [
-  { key: "total_score", label: "總分" },
+const SCORE_COLUMN_DEFS = [
+  { key: "total_score", labelKey: "dimension.total" },
   ...DIMENSIONS.map((dimension) => ({
     key: dimension.key,
-    label: dimension.label,
+    labelKey: `dimension.${dimension.key}`,
   })),
-  { key: "data_completeness", label: "完整度" },
+  { key: "data_completeness", labelKey: "common.dataCompleteness" },
 ];
 
 const SCORE_BANDS = [
-  { label: "90–100", min: 90, max: 100.01 },
-  { label: "80–89", min: 80, max: 90 },
-  { label: "70–79", min: 70, max: 80 },
-  { label: "60–69", min: 60, max: 70 },
-  { label: "低於 60", min: Number.NEGATIVE_INFINITY, max: 60 },
+  { label: "90–100", labelKey: "90–100", min: 90, max: 100.01 },
+  { label: "80–89", labelKey: "80–89", min: 80, max: 90 },
+  { label: "70–79", labelKey: "70–79", min: 70, max: 80 },
+  { label: "60–69", labelKey: "60–69", min: 60, max: 70 },
+  { label: "低於 60", labelKey: "dashboard.below60", min: Number.NEGATIVE_INFINITY, max: 60 },
 ];
 
 function SortHeader({ column, label, sortKey, sortDir, onSort, align = "right" }) {
@@ -55,7 +57,7 @@ function SortHeader({ column, label, sortKey, sortDir, onSort, align = "right" }
   );
 }
 
-function RankList({ items, emptyText }) {
+function RankList({ items, emptyText, lang }) {
   if (!items?.length) {
     return <p className="py-6 text-center text-sm text-slate-500 dark:text-slate-400">{emptyText}</p>;
   }
@@ -71,7 +73,7 @@ function RankList({ items, emptyText }) {
               <span className="w-4 text-xs text-slate-400">{index + 1}</span>
               <span className="font-medium">{item.ticker}</span>
               <span className="truncate text-xs text-slate-500 dark:text-slate-400">
-                {item.name}
+                {companyDisplayName({ name: item.name }, lang)}
               </span>
             </span>
             <span className="font-semibold tabular-nums">
@@ -85,6 +87,7 @@ function RankList({ items, emptyText }) {
 }
 
 export default function Dashboard() {
+  const { lang, t } = useI18n();
   const summaryApi = useApi("/api/dashboard/summary");
   const companiesApi = useApi("/api/companies");
 
@@ -95,6 +98,15 @@ export default function Dashboard() {
 
   const companies = companiesApi.data?.items ?? [];
   const summary = summaryApi.data;
+  const locale = lang === "en" ? "en-US" : "zh-TW";
+  const scoreColumns = SCORE_COLUMN_DEFS.map((column) => ({
+    ...column,
+    label: t(column.labelKey),
+  }));
+  const scoreBands = SCORE_BANDS.map((band) => ({
+    ...band,
+    label: t(band.labelKey),
+  }));
 
   const sectors = useMemo(
     () => [...new Set(companies.map((company) => company.sector))].sort(),
@@ -109,12 +121,13 @@ export default function Dashboard() {
           (sector === "all" || company.sector === sector) &&
           (!keyword ||
             company.ticker.toLowerCase().includes(keyword) ||
-            company.name.toLowerCase().includes(keyword)),
+            company.name.toLowerCase().includes(keyword) ||
+            companyDisplayName(company, "en").toLowerCase().includes(keyword)),
       )
       .sort((a, b) => {
         const getValue = (company) => {
           if (sortKey === "ticker") return company.ticker;
-          if (sortKey === "name") return company.name;
+          if (sortKey === "name") return companyDisplayName(company, lang);
           return company.latest_score?.[sortKey] ?? -1;
         };
         const left = getValue(a);
@@ -136,13 +149,13 @@ export default function Dashboard() {
   }
 
   if (companiesApi.loading && !companiesApi.data) {
-    return <LoadingState label="正在載入企業評分…" />;
+    return <LoadingState label={t("dashboard.loading")} />;
   }
 
   if (companiesApi.error && !companiesApi.data) {
     return (
       <ErrorState
-        message={companiesApi.error.message}
+        message={apiErrorMessage(companiesApi.error, t)}
         onRetry={() => {
           companiesApi.reload();
           summaryApi.reload();
@@ -151,7 +164,7 @@ export default function Dashboard() {
     );
   }
 
-  const chartData = SCORE_BANDS.map((band) => ({
+  const chartData = scoreBands.map((band) => ({
     band: band.label,
     count: rows.filter((company) => {
       const total = company.latest_score?.total_score;
@@ -162,45 +175,45 @@ export default function Dashboard() {
   return (
     <div>
       <div className="mb-6">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">企業評分總覽</h1>
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("dashboard.title")}</h1>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          以九大維度評估長期價值；所有分數為 0–100，總分依固定權重加權。
+          {t("dashboard.subtitle")}
         </p>
       </div>
 
       {summaryApi.error && (
         <div className="mb-4">
-          <ErrorState message={summaryApi.error.message} onRetry={summaryApi.reload} />
+          <ErrorState message={apiErrorMessage(summaryApi.error, t)} onRetry={summaryApi.reload} />
         </div>
       )}
 
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        <StatCard label="企業總數" value={summary?.total_companies ?? "—"} hint="active 狀態" />
+        <StatCard label={t("dashboard.totalCompanies")} value={summary?.total_companies ?? "—"} hint={t("dashboard.activeStatus")} />
         <StatCard
-          label="已發布評分"
+          label={t("dashboard.publishedScores")}
           value={summary?.published_scores ?? "—"}
-          hint={`已發布分析 ${summary?.published_analyses ?? "—"} 份`}
+          hint={t("dashboard.publishedAnalyses", { count: summary?.published_analyses ?? "—" })}
         />
         <StatCard
-          label="平均總分"
+          label={t("dashboard.averageScore")}
           value={summary?.average_total_score != null ? formatScore(summary.average_total_score, 1) : "—"}
-          hint="各企業最新評分"
+          hint={t("dashboard.latestPerCompany")}
         />
         <StatCard
-          label="最後更新"
-          value={summary?.last_updated ? formatDate(summary.last_updated) : "—"}
-          hint={summary?.last_updated ? formatDateTime(summary.last_updated) : undefined}
+          label={t("dashboard.lastUpdated")}
+          value={summary?.last_updated ? formatDate(summary.last_updated, locale) : "—"}
+          hint={summary?.last_updated ? formatDateTime(summary.last_updated, locale) : undefined}
         />
       </div>
 
       <div className="mt-4 grid gap-4 lg:grid-cols-3">
-        <Card title="Top 3 企業">
-          <RankList items={summary?.top} emptyText="尚未有評分" />
+        <Card title={t("dashboard.top")}>
+          <RankList items={summary?.top} emptyText={t("dashboard.noScores")} lang={lang} />
         </Card>
-        <Card title="Bottom 企業" subtitle="Top 3 以外的最低分企業">
-          <RankList items={summary?.bottom} emptyText="尚未有評分" />
+        <Card title={t("dashboard.bottom")} subtitle={t("dashboard.bottomSubtitle")}>
+          <RankList items={summary?.bottom} emptyText={t("dashboard.noScores")} lang={lang} />
         </Card>
-        <Card title="資料完整度警告" subtitle="最新評分完整度低於 70">
+        <Card title={t("dashboard.coverageWarnings")} subtitle={t("dashboard.coverageWarningsSubtitle")}>
           {summary?.completeness_warnings?.length ? (
             <ul className="space-y-2">
               {summary.completeness_warnings.map((item) => (
@@ -211,7 +224,7 @@ export default function Dashboard() {
                   >
                     <span className="font-medium">{item.ticker}</span>
                     <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-800 dark:bg-amber-950 dark:text-amber-300">
-                      完整度 {formatScore(item.latest_score?.data_completeness)}
+                      {t("dashboard.coverage", { value: formatScore(item.latest_score?.data_completeness) })}
                     </span>
                   </Link>
                 </li>
@@ -219,14 +232,14 @@ export default function Dashboard() {
             </ul>
           ) : (
             <p className="py-6 text-center text-sm text-slate-500 dark:text-slate-400">
-              全部企業的資料完整度皆 ≥ 70
+              {t("dashboard.allCoverageOk")}
             </p>
           )}
         </Card>
       </div>
 
       <div className="mt-4 grid gap-4 lg:grid-cols-5">
-        <Card title="評分分佈" subtitle="各企業最新總分區間" className="lg:col-span-3">
+        <Card title={t("dashboard.scoreDistribution")} subtitle={t("dashboard.scoreDistributionSubtitle")} className="lg:col-span-3">
           {rows.length ? (
             <div className="h-72 w-full">
               <ResponsiveContainer width="100%" height="100%">
@@ -254,7 +267,7 @@ export default function Dashboard() {
                       fontSize: 12,
                     }}
                     labelStyle={{ color: "var(--chart-axis)" }}
-                    formatter={(value) => [value, "企業數"]}
+                    formatter={(value) => [value, t("dashboard.companyCount")]}
                   />
                   <Bar
                     dataKey="count"
@@ -268,19 +281,19 @@ export default function Dashboard() {
             </div>
           ) : (
             <p className="py-16 text-center text-sm text-slate-500 dark:text-slate-400">
-              沒有符合篩選條件的企業
+              {t("dashboard.noMatches")}
             </p>
           )}
         </Card>
 
-        <Card title="評分模型" subtitle="九大維度與權重" className="lg:col-span-2">
+        <Card title={t("dashboard.scoringModel")} subtitle={t("dashboard.scoringModelSubtitle")} className="lg:col-span-2">
           <ul className="space-y-2">
             {DIMENSIONS.map((dimension) => (
               <li
                 key={dimension.key}
                 className="flex items-center justify-between border-b border-slate-100 pb-2 text-sm last:border-b-0 dark:border-slate-800"
               >
-                <span className="text-slate-600 dark:text-slate-300">{dimension.label}</span>
+                <span className="text-slate-600 dark:text-slate-300">{t(`dimension.${dimension.key}`)}</span>
                 <span className="tabular-nums text-slate-500 dark:text-slate-400">
                   {summary?.scoring?.weights?.[dimension.key] ?? "—"}%
                 </span>
@@ -288,7 +301,7 @@ export default function Dashboard() {
             ))}
           </ul>
           <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
-            風險韌性分數越高，代表風險越低。
+            {t("dashboard.riskNote")}
           </p>
         </Card>
       </div>
@@ -300,7 +313,7 @@ export default function Dashboard() {
               type="search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="搜尋 ticker 或企業名稱…"
+              placeholder={t("dashboard.searchPlaceholder")}
               className="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none sm:w-64 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
             />
             <select
@@ -308,7 +321,7 @@ export default function Dashboard() {
               onChange={(event) => setSector(event.target.value)}
               className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
             >
-              <option value="all">全部行業</option>
+              <option value="all">{t("dashboard.allSectors")}</option>
               {sectors.map((item) => (
                 <option key={item} value={item}>
                   {item}
@@ -317,7 +330,7 @@ export default function Dashboard() {
             </select>
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            顯示 {rows.length} / {companies.length} 家企業
+            {t("dashboard.showing", { shown: rows.length, total: companies.length })}
           </p>
         </div>
 
@@ -327,16 +340,16 @@ export default function Dashboard() {
               <tr>
                 <SortHeader
                   column="ticker"
-                  label="企業"
+                  label={t("common.company")}
                   sortKey={sortKey}
                   sortDir={sortDir}
                   onSort={handleSort}
                   align="left"
                 />
                 <th className="whitespace-nowrap px-2 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
-                  市場 / 行業
+                  {t("common.marketSector")}
                 </th>
-                {SCORE_COLUMNS.map((column) => (
+                {scoreColumns.map((column) => (
                   <SortHeader
                     key={column.key}
                     column={column.key}
@@ -347,7 +360,7 @@ export default function Dashboard() {
                   />
                 ))}
                 <th className="px-2 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
-                  結論
+                  {t("common.conclusion")}
                 </th>
               </tr>
             </thead>
@@ -365,13 +378,13 @@ export default function Dashboard() {
                       {company.ticker}
                     </Link>
                     <div className="max-w-[12rem] truncate text-xs text-slate-500 dark:text-slate-400">
-                      {company.name}
+                      {companyDisplayName(company, lang)}
                     </div>
                   </td>
                   <td className="max-w-[10rem] truncate whitespace-nowrap px-2 py-2.5 text-xs text-slate-600 dark:text-slate-300" title={`${company.market} · ${company.sector}`}>
                     {company.market} · {company.sector}
                   </td>
-                  {SCORE_COLUMNS.map((column) => (
+                  {scoreColumns.map((column) => (
                     <td
                       key={column.key}
                       className={`whitespace-nowrap px-2 py-2.5 text-right tabular-nums ${
@@ -394,10 +407,10 @@ export default function Dashboard() {
               {!rows.length && (
                 <tr>
                   <td
-                    colSpan={SCORE_COLUMNS.length + 3}
+                    colSpan={scoreColumns.length + 3}
                     className="px-3 py-10 text-center text-sm text-slate-500 dark:text-slate-400"
                   >
-                    沒有符合條件的企業
+                    {t("dashboard.noMatches")}
                   </td>
                 </tr>
               )}

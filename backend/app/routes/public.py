@@ -38,7 +38,12 @@ def _rows(rows: Any) -> list[dict[str, Any]]:
 def _company_or_404(conn: Any, ticker: str) -> dict[str, Any]:
     row = conn.execute("SELECT * FROM companies WHERE ticker = ?", (ticker,)).fetchone()
     if row is None:
-        raise _error(404, "company_not_found", f"找不到企業 {ticker}")
+        raise _error(
+            404,
+            "company_not_found",
+            f"找不到企業 {ticker}",
+            {"ticker": ticker},
+        )
     return dict(row)
 
 
@@ -282,6 +287,7 @@ def company_financial_report(
             404,
             "financial_report_not_found",
             f"找不到 {ticker} {fiscal_year} {period} 的財報文字盒",
+            {"ticker": ticker, "fiscal_year": fiscal_year, "period": period},
         )
     report = dict(row)
     report["char_count"] = len(report["content_txt"])

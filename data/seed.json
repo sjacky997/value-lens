@@ -276,41 +276,6 @@
       "llm_confidence": 0.74
     }
   ],
-  "macro": [
-    {"indicator": "US CPI YoY", "region": "US", "value": 3.2, "unit": "%", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "US CPI YoY", "region": "US", "value": 2.9, "unit": "%", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "US CPI YoY", "region": "US", "value": 2.7, "unit": "%", "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"indicator": "US 10Y Treasury Yield", "region": "US", "value": 4.35, "unit": "%", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "US 10Y Treasury Yield", "region": "US", "value": 4.20, "unit": "%", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "US 10Y Treasury Yield", "region": "US", "value": 4.05, "unit": "%", "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"indicator": "Fed Funds Rate", "region": "US", "value": 4.50, "unit": "%", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "Fed Funds Rate", "region": "US", "value": 4.25, "unit": "%", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "Fed Funds Rate", "region": "US", "value": 4.00, "unit": "%", "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"indicator": "DXY", "region": "US", "value": 104.2, "unit": "index", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "DXY", "region": "US", "value": 102.8, "unit": "index", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "DXY", "region": "US", "value": 101.5, "unit": "index", "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"indicator": "HK Prime Rate", "region": "HK", "value": 5.875, "unit": "%", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "HK Prime Rate", "region": "HK", "value": 5.625, "unit": "%", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "HK Prime Rate", "region": "HK", "value": 5.375, "unit": "%", "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"indicator": "China 10Y Yield", "region": "CN", "value": 2.30, "unit": "%", "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"indicator": "China 10Y Yield", "region": "CN", "value": 2.25, "unit": "%", "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"indicator": "China 10Y Yield", "region": "CN", "value": 2.20, "unit": "%", "as_of_date": "2026-09-30", "source": "範例資料"}
-  ],
-  "market": [
-    {"symbol": "SPX", "name": "S&P 500", "value": 6100.0, "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"symbol": "SPX", "name": "S&P 500", "value": 6200.0, "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"symbol": "SPX", "name": "S&P 500", "value": 6150.0, "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"symbol": "HSI", "name": "恒生指數", "value": 23800.0, "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"symbol": "HSI", "name": "恒生指數", "value": 24500.0, "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"symbol": "HSI", "name": "恒生指數", "value": 24100.0, "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"symbol": "IXIC", "name": "NASDAQ Composite", "value": 19900.0, "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"symbol": "IXIC", "name": "NASDAQ Composite", "value": 20300.0, "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"symbol": "IXIC", "name": "NASDAQ Composite", "value": 20100.0, "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"symbol": "DJI", "name": "Dow Jones Industrial Average", "value": 44500.0, "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"symbol": "DJI", "name": "Dow Jones Industrial Average", "value": 45100.0, "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"symbol": "DJI", "name": "Dow Jones Industrial Average", "value": 44800.0, "as_of_date": "2026-09-30", "source": "範例資料"},
-    {"symbol": "SSEC", "name": "上證綜合指數", "value": 3350.0, "as_of_date": "2026-03-31", "source": "範例資料"},
-    {"symbol": "SSEC", "name": "上證綜合指數", "value": 3400.0, "as_of_date": "2026-06-30", "source": "範例資料"},
-    {"symbol": "SSEC", "name": "上證綜合指數", "value": 3380.0, "as_of_date": "2026-09-30", "source": "範例資料"}
-  ]
+  "macro": [],
+  "market": []
 }

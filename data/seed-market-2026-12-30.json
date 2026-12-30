@@ -1,0 +1,8128 @@
+{
+  "meta": {
+    "note": "2026-12-30 市場指數歷史資料：Yahoo Finance 月線，2010 年以來。",
+    "retrieved_at": "2026-12-30"
+  },
+  "market": [
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10067.33,
+      "change_pct": null,
+      "as_of_date": "2010-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10325.26,
+      "change_pct": 2.56,
+      "as_of_date": "2010-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10856.63,
+      "change_pct": 5.15,
+      "as_of_date": "2010-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11008.61,
+      "change_pct": 1.4,
+      "as_of_date": "2010-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10136.63,
+      "change_pct": -7.92,
+      "as_of_date": "2010-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 9774.02,
+      "change_pct": -3.58,
+      "as_of_date": "2010-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10465.94,
+      "change_pct": 7.08,
+      "as_of_date": "2010-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10014.72,
+      "change_pct": -4.31,
+      "as_of_date": "2010-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10788.05,
+      "change_pct": 7.72,
+      "as_of_date": "2010-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11118.49,
+      "change_pct": 3.06,
+      "as_of_date": "2010-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11006.02,
+      "change_pct": -1.01,
+      "as_of_date": "2010-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11577.51,
+      "change_pct": 5.19,
+      "as_of_date": "2010-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11891.93,
+      "change_pct": 2.72,
+      "as_of_date": "2011-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12226.34,
+      "change_pct": 2.81,
+      "as_of_date": "2011-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12319.73,
+      "change_pct": 0.76,
+      "as_of_date": "2011-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12810.54,
+      "change_pct": 3.98,
+      "as_of_date": "2011-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12569.79,
+      "change_pct": -1.88,
+      "as_of_date": "2011-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12414.34,
+      "change_pct": -1.24,
+      "as_of_date": "2011-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12143.24,
+      "change_pct": -2.18,
+      "as_of_date": "2011-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11613.53,
+      "change_pct": -4.36,
+      "as_of_date": "2011-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 10913.38,
+      "change_pct": -6.03,
+      "as_of_date": "2011-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 11955.01,
+      "change_pct": 9.54,
+      "as_of_date": "2011-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12045.68,
+      "change_pct": 0.76,
+      "as_of_date": "2011-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12217.56,
+      "change_pct": 1.43,
+      "as_of_date": "2011-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12632.91,
+      "change_pct": 3.4,
+      "as_of_date": "2012-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12952.07,
+      "change_pct": 2.53,
+      "as_of_date": "2012-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13212.04,
+      "change_pct": 2.01,
+      "as_of_date": "2012-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13213.63,
+      "change_pct": 0.01,
+      "as_of_date": "2012-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12393.45,
+      "change_pct": -6.21,
+      "as_of_date": "2012-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 12880.09,
+      "change_pct": 3.93,
+      "as_of_date": "2012-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13008.68,
+      "change_pct": 1.0,
+      "as_of_date": "2012-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13090.84,
+      "change_pct": 0.63,
+      "as_of_date": "2012-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13437.13,
+      "change_pct": 2.65,
+      "as_of_date": "2012-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13096.46,
+      "change_pct": -2.54,
+      "as_of_date": "2012-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13025.58,
+      "change_pct": -0.54,
+      "as_of_date": "2012-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13104.14,
+      "change_pct": 0.6,
+      "as_of_date": "2012-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 13860.58,
+      "change_pct": 5.77,
+      "as_of_date": "2013-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 14054.49,
+      "change_pct": 1.4,
+      "as_of_date": "2013-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 14578.54,
+      "change_pct": 3.73,
+      "as_of_date": "2013-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 14839.8,
+      "change_pct": 1.79,
+      "as_of_date": "2013-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 15115.57,
+      "change_pct": 1.86,
+      "as_of_date": "2013-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 14909.6,
+      "change_pct": -1.36,
+      "as_of_date": "2013-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 15499.54,
+      "change_pct": 3.96,
+      "as_of_date": "2013-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 14810.31,
+      "change_pct": -4.45,
+      "as_of_date": "2013-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 15129.67,
+      "change_pct": 2.16,
+      "as_of_date": "2013-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 15545.75,
+      "change_pct": 2.75,
+      "as_of_date": "2013-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16086.41,
+      "change_pct": 3.48,
+      "as_of_date": "2013-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16576.66,
+      "change_pct": 3.05,
+      "as_of_date": "2013-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 15698.85,
+      "change_pct": -5.3,
+      "as_of_date": "2014-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16321.71,
+      "change_pct": 3.97,
+      "as_of_date": "2014-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16457.66,
+      "change_pct": 0.83,
+      "as_of_date": "2014-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16580.84,
+      "change_pct": 0.75,
+      "as_of_date": "2014-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16717.17,
+      "change_pct": 0.82,
+      "as_of_date": "2014-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16826.6,
+      "change_pct": 0.65,
+      "as_of_date": "2014-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16563.3,
+      "change_pct": -1.56,
+      "as_of_date": "2014-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17098.45,
+      "change_pct": 3.23,
+      "as_of_date": "2014-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17042.9,
+      "change_pct": -0.32,
+      "as_of_date": "2014-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17390.52,
+      "change_pct": 2.04,
+      "as_of_date": "2014-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17828.24,
+      "change_pct": 2.52,
+      "as_of_date": "2014-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17823.07,
+      "change_pct": -0.03,
+      "as_of_date": "2014-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17164.95,
+      "change_pct": -3.69,
+      "as_of_date": "2015-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18132.7,
+      "change_pct": 5.64,
+      "as_of_date": "2015-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17776.12,
+      "change_pct": -1.97,
+      "as_of_date": "2015-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17840.52,
+      "change_pct": 0.36,
+      "as_of_date": "2015-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18010.68,
+      "change_pct": 0.95,
+      "as_of_date": "2015-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17619.51,
+      "change_pct": -2.17,
+      "as_of_date": "2015-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17689.86,
+      "change_pct": 0.4,
+      "as_of_date": "2015-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16528.03,
+      "change_pct": -6.57,
+      "as_of_date": "2015-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16284.7,
+      "change_pct": -1.47,
+      "as_of_date": "2015-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17663.54,
+      "change_pct": 8.47,
+      "as_of_date": "2015-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17719.92,
+      "change_pct": 0.32,
+      "as_of_date": "2015-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17425.03,
+      "change_pct": -1.66,
+      "as_of_date": "2015-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16466.3,
+      "change_pct": -5.5,
+      "as_of_date": "2016-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 16516.5,
+      "change_pct": 0.3,
+      "as_of_date": "2016-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17685.09,
+      "change_pct": 7.08,
+      "as_of_date": "2016-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17773.64,
+      "change_pct": 0.5,
+      "as_of_date": "2016-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17787.2,
+      "change_pct": 0.08,
+      "as_of_date": "2016-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 17929.99,
+      "change_pct": 0.8,
+      "as_of_date": "2016-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18432.24,
+      "change_pct": 2.8,
+      "as_of_date": "2016-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18400.88,
+      "change_pct": -0.17,
+      "as_of_date": "2016-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18308.15,
+      "change_pct": -0.5,
+      "as_of_date": "2016-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 18142.42,
+      "change_pct": -0.91,
+      "as_of_date": "2016-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 19123.58,
+      "change_pct": 5.41,
+      "as_of_date": "2016-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 19762.6,
+      "change_pct": 3.34,
+      "as_of_date": "2016-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 19864.09,
+      "change_pct": 0.51,
+      "as_of_date": "2017-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 20812.24,
+      "change_pct": 4.77,
+      "as_of_date": "2017-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 20663.22,
+      "change_pct": -0.72,
+      "as_of_date": "2017-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 20940.51,
+      "change_pct": 1.34,
+      "as_of_date": "2017-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 21008.65,
+      "change_pct": 0.33,
+      "as_of_date": "2017-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 21349.63,
+      "change_pct": 1.62,
+      "as_of_date": "2017-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 21891.12,
+      "change_pct": 2.54,
+      "as_of_date": "2017-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 21948.1,
+      "change_pct": 0.26,
+      "as_of_date": "2017-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 22405.09,
+      "change_pct": 2.08,
+      "as_of_date": "2017-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 23377.24,
+      "change_pct": 4.34,
+      "as_of_date": "2017-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24272.35,
+      "change_pct": 3.83,
+      "as_of_date": "2017-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24719.22,
+      "change_pct": 1.84,
+      "as_of_date": "2017-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26149.39,
+      "change_pct": 5.79,
+      "as_of_date": "2018-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25029.2,
+      "change_pct": -4.28,
+      "as_of_date": "2018-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24103.11,
+      "change_pct": -3.7,
+      "as_of_date": "2018-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24163.15,
+      "change_pct": 0.25,
+      "as_of_date": "2018-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24415.84,
+      "change_pct": 1.05,
+      "as_of_date": "2018-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24271.41,
+      "change_pct": -0.59,
+      "as_of_date": "2018-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25415.19,
+      "change_pct": 4.71,
+      "as_of_date": "2018-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25964.82,
+      "change_pct": 2.16,
+      "as_of_date": "2018-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26458.31,
+      "change_pct": 1.9,
+      "as_of_date": "2018-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25115.76,
+      "change_pct": -5.07,
+      "as_of_date": "2018-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25538.46,
+      "change_pct": 1.68,
+      "as_of_date": "2018-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 23327.46,
+      "change_pct": -8.66,
+      "as_of_date": "2018-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24999.67,
+      "change_pct": 7.17,
+      "as_of_date": "2019-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25916.0,
+      "change_pct": 3.67,
+      "as_of_date": "2019-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25928.68,
+      "change_pct": 0.05,
+      "as_of_date": "2019-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26592.91,
+      "change_pct": 2.56,
+      "as_of_date": "2019-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24815.04,
+      "change_pct": -6.69,
+      "as_of_date": "2019-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26599.96,
+      "change_pct": 7.19,
+      "as_of_date": "2019-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26864.27,
+      "change_pct": 0.99,
+      "as_of_date": "2019-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26403.28,
+      "change_pct": -1.72,
+      "as_of_date": "2019-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26916.83,
+      "change_pct": 1.95,
+      "as_of_date": "2019-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 27046.23,
+      "change_pct": 0.48,
+      "as_of_date": "2019-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 28051.41,
+      "change_pct": 3.72,
+      "as_of_date": "2019-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 28538.44,
+      "change_pct": 1.74,
+      "as_of_date": "2019-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 28256.03,
+      "change_pct": -0.99,
+      "as_of_date": "2020-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25409.36,
+      "change_pct": -10.07,
+      "as_of_date": "2020-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 21917.16,
+      "change_pct": -13.74,
+      "as_of_date": "2020-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 24345.72,
+      "change_pct": 11.08,
+      "as_of_date": "2020-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25383.11,
+      "change_pct": 4.26,
+      "as_of_date": "2020-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 25812.88,
+      "change_pct": 1.69,
+      "as_of_date": "2020-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26428.32,
+      "change_pct": 2.38,
+      "as_of_date": "2020-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 28430.05,
+      "change_pct": 7.57,
+      "as_of_date": "2020-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 27781.7,
+      "change_pct": -2.28,
+      "as_of_date": "2020-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 26501.6,
+      "change_pct": -4.61,
+      "as_of_date": "2020-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 29638.64,
+      "change_pct": 11.84,
+      "as_of_date": "2020-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 30606.48,
+      "change_pct": 3.27,
+      "as_of_date": "2020-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 29982.62,
+      "change_pct": -2.04,
+      "as_of_date": "2021-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 30932.37,
+      "change_pct": 3.17,
+      "as_of_date": "2021-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32981.55,
+      "change_pct": 6.62,
+      "as_of_date": "2021-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33874.85,
+      "change_pct": 2.71,
+      "as_of_date": "2021-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34529.45,
+      "change_pct": 1.93,
+      "as_of_date": "2021-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34502.51,
+      "change_pct": -0.08,
+      "as_of_date": "2021-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34935.47,
+      "change_pct": 1.25,
+      "as_of_date": "2021-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 35360.73,
+      "change_pct": 1.22,
+      "as_of_date": "2021-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33843.92,
+      "change_pct": -4.29,
+      "as_of_date": "2021-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 35819.56,
+      "change_pct": 5.84,
+      "as_of_date": "2021-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34483.72,
+      "change_pct": -3.73,
+      "as_of_date": "2021-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 36338.3,
+      "change_pct": 5.38,
+      "as_of_date": "2021-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 35131.86,
+      "change_pct": -3.32,
+      "as_of_date": "2022-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33892.6,
+      "change_pct": -3.53,
+      "as_of_date": "2022-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34678.35,
+      "change_pct": 2.32,
+      "as_of_date": "2022-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32977.21,
+      "change_pct": -4.91,
+      "as_of_date": "2022-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32990.12,
+      "change_pct": 0.04,
+      "as_of_date": "2022-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 30775.43,
+      "change_pct": -6.71,
+      "as_of_date": "2022-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32845.13,
+      "change_pct": 6.73,
+      "as_of_date": "2022-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 31510.43,
+      "change_pct": -4.06,
+      "as_of_date": "2022-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 28725.51,
+      "change_pct": -8.84,
+      "as_of_date": "2022-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32732.95,
+      "change_pct": 13.95,
+      "as_of_date": "2022-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34589.77,
+      "change_pct": 5.67,
+      "as_of_date": "2022-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33147.25,
+      "change_pct": -4.17,
+      "as_of_date": "2022-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34086.04,
+      "change_pct": 2.83,
+      "as_of_date": "2023-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32656.7,
+      "change_pct": -4.19,
+      "as_of_date": "2023-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33274.15,
+      "change_pct": 1.89,
+      "as_of_date": "2023-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34098.16,
+      "change_pct": 2.48,
+      "as_of_date": "2023-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 32908.27,
+      "change_pct": -3.49,
+      "as_of_date": "2023-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34407.6,
+      "change_pct": 4.56,
+      "as_of_date": "2023-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 35559.53,
+      "change_pct": 3.35,
+      "as_of_date": "2023-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 34721.91,
+      "change_pct": -2.36,
+      "as_of_date": "2023-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33507.5,
+      "change_pct": -3.5,
+      "as_of_date": "2023-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 33052.87,
+      "change_pct": -1.36,
+      "as_of_date": "2023-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 35950.89,
+      "change_pct": 8.77,
+      "as_of_date": "2023-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 37689.54,
+      "change_pct": 4.84,
+      "as_of_date": "2023-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 38150.3,
+      "change_pct": 1.22,
+      "as_of_date": "2024-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 38996.39,
+      "change_pct": 2.22,
+      "as_of_date": "2024-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 39807.37,
+      "change_pct": 2.08,
+      "as_of_date": "2024-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 37815.92,
+      "change_pct": -5.0,
+      "as_of_date": "2024-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 38686.32,
+      "change_pct": 2.3,
+      "as_of_date": "2024-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 39118.86,
+      "change_pct": 1.12,
+      "as_of_date": "2024-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 40842.79,
+      "change_pct": 4.41,
+      "as_of_date": "2024-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 41563.08,
+      "change_pct": 1.76,
+      "as_of_date": "2024-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 42330.15,
+      "change_pct": 1.85,
+      "as_of_date": "2024-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 41763.46,
+      "change_pct": -1.34,
+      "as_of_date": "2024-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 44910.65,
+      "change_pct": 7.54,
+      "as_of_date": "2024-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 42544.22,
+      "change_pct": -5.27,
+      "as_of_date": "2024-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 44544.66,
+      "change_pct": 4.7,
+      "as_of_date": "2025-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 43840.91,
+      "change_pct": -1.58,
+      "as_of_date": "2025-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 42001.76,
+      "change_pct": -4.2,
+      "as_of_date": "2025-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 40669.36,
+      "change_pct": -3.17,
+      "as_of_date": "2025-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 42270.07,
+      "change_pct": 3.94,
+      "as_of_date": "2025-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 44094.77,
+      "change_pct": 4.32,
+      "as_of_date": "2025-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 44130.98,
+      "change_pct": 0.08,
+      "as_of_date": "2025-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 45544.88,
+      "change_pct": 3.2,
+      "as_of_date": "2025-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 46397.89,
+      "change_pct": 1.87,
+      "as_of_date": "2025-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 47562.87,
+      "change_pct": 2.51,
+      "as_of_date": "2025-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 47716.42,
+      "change_pct": 0.32,
+      "as_of_date": "2025-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 48063.29,
+      "change_pct": 0.73,
+      "as_of_date": "2025-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 48892.47,
+      "change_pct": 1.73,
+      "as_of_date": "2026-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 48977.92,
+      "change_pct": 0.17,
+      "as_of_date": "2026-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 46341.51,
+      "change_pct": -5.38,
+      "as_of_date": "2026-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 49652.14,
+      "change_pct": 7.14,
+      "as_of_date": "2026-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 51032.46,
+      "change_pct": 2.78,
+      "as_of_date": "2026-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 52319.2,
+      "change_pct": 2.52,
+      "as_of_date": "2026-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 52485.03,
+      "change_pct": 0.32,
+      "as_of_date": "2026-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 53185.9,
+      "change_pct": 1.34,
+      "as_of_date": "2026-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 50906.05,
+      "change_pct": -4.29,
+      "as_of_date": "2026-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 51770.31,
+      "change_pct": 1.7,
+      "as_of_date": "2026-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones Industrial Average",
+      "value": 50823.73,
+      "change_pct": -1.83,
+      "as_of_date": "2026-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20121.99,
+      "change_pct": null,
+      "as_of_date": "2010-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20608.7,
+      "change_pct": 2.42,
+      "as_of_date": "2010-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21239.35,
+      "change_pct": 3.06,
+      "as_of_date": "2010-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21108.59,
+      "change_pct": -0.62,
+      "as_of_date": "2010-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19765.19,
+      "change_pct": -6.36,
+      "as_of_date": "2010-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20128.99,
+      "change_pct": 1.84,
+      "as_of_date": "2010-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21029.81,
+      "change_pct": 4.48,
+      "as_of_date": "2010-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20536.49,
+      "change_pct": -2.35,
+      "as_of_date": "2010-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22358.17,
+      "change_pct": 8.87,
+      "as_of_date": "2010-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23096.32,
+      "change_pct": 3.3,
+      "as_of_date": "2010-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23007.99,
+      "change_pct": -0.38,
+      "as_of_date": "2010-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23035.45,
+      "change_pct": 0.12,
+      "as_of_date": "2010-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23447.34,
+      "change_pct": 1.79,
+      "as_of_date": "2011-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23338.02,
+      "change_pct": -0.47,
+      "as_of_date": "2011-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23527.52,
+      "change_pct": 0.81,
+      "as_of_date": "2011-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23720.81,
+      "change_pct": 0.82,
+      "as_of_date": "2011-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23684.13,
+      "change_pct": -0.15,
+      "as_of_date": "2011-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22398.1,
+      "change_pct": -5.43,
+      "as_of_date": "2011-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22440.25,
+      "change_pct": 0.19,
+      "as_of_date": "2011-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20534.85,
+      "change_pct": -8.49,
+      "as_of_date": "2011-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17592.41,
+      "change_pct": -14.33,
+      "as_of_date": "2011-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19864.87,
+      "change_pct": 12.92,
+      "as_of_date": "2011-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17989.35,
+      "change_pct": -9.44,
+      "as_of_date": "2011-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18434.39,
+      "change_pct": 2.47,
+      "as_of_date": "2011-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20390.49,
+      "change_pct": 10.61,
+      "as_of_date": "2012-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21680.08,
+      "change_pct": 6.32,
+      "as_of_date": "2012-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20555.58,
+      "change_pct": -5.19,
+      "as_of_date": "2012-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21094.21,
+      "change_pct": 2.62,
+      "as_of_date": "2012-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18629.52,
+      "change_pct": -11.68,
+      "as_of_date": "2012-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19441.46,
+      "change_pct": 4.36,
+      "as_of_date": "2012-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19796.81,
+      "change_pct": 1.83,
+      "as_of_date": "2012-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19482.57,
+      "change_pct": -1.59,
+      "as_of_date": "2012-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20840.38,
+      "change_pct": 6.97,
+      "as_of_date": "2012-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21641.82,
+      "change_pct": 3.85,
+      "as_of_date": "2012-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22030.39,
+      "change_pct": 1.8,
+      "as_of_date": "2012-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22656.92,
+      "change_pct": 2.84,
+      "as_of_date": "2012-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23729.53,
+      "change_pct": 4.73,
+      "as_of_date": "2013-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23020.27,
+      "change_pct": -2.99,
+      "as_of_date": "2013-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22299.63,
+      "change_pct": -3.13,
+      "as_of_date": "2013-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22737.01,
+      "change_pct": 1.96,
+      "as_of_date": "2013-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22392.16,
+      "change_pct": -1.52,
+      "as_of_date": "2013-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20803.29,
+      "change_pct": -7.1,
+      "as_of_date": "2013-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21883.66,
+      "change_pct": 5.19,
+      "as_of_date": "2013-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21731.37,
+      "change_pct": -0.7,
+      "as_of_date": "2013-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22859.86,
+      "change_pct": 5.19,
+      "as_of_date": "2013-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23206.37,
+      "change_pct": 1.52,
+      "as_of_date": "2013-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23881.29,
+      "change_pct": 2.91,
+      "as_of_date": "2013-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23306.39,
+      "change_pct": -2.41,
+      "as_of_date": "2013-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22035.42,
+      "change_pct": -5.45,
+      "as_of_date": "2014-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22836.96,
+      "change_pct": 3.64,
+      "as_of_date": "2014-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22151.06,
+      "change_pct": -3.0,
+      "as_of_date": "2014-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22133.97,
+      "change_pct": -0.08,
+      "as_of_date": "2014-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23081.65,
+      "change_pct": 4.28,
+      "as_of_date": "2014-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23190.72,
+      "change_pct": 0.47,
+      "as_of_date": "2014-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24756.85,
+      "change_pct": 6.75,
+      "as_of_date": "2014-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24742.06,
+      "change_pct": -0.06,
+      "as_of_date": "2014-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22932.98,
+      "change_pct": -7.31,
+      "as_of_date": "2014-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23998.06,
+      "change_pct": 4.64,
+      "as_of_date": "2014-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23987.45,
+      "change_pct": -0.04,
+      "as_of_date": "2014-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23605.04,
+      "change_pct": -1.59,
+      "as_of_date": "2014-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24507.05,
+      "change_pct": 3.82,
+      "as_of_date": "2015-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24823.29,
+      "change_pct": 1.29,
+      "as_of_date": "2015-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24900.89,
+      "change_pct": 0.31,
+      "as_of_date": "2015-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28133.0,
+      "change_pct": 12.98,
+      "as_of_date": "2015-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27424.19,
+      "change_pct": -2.52,
+      "as_of_date": "2015-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26250.03,
+      "change_pct": -4.28,
+      "as_of_date": "2015-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24636.28,
+      "change_pct": -6.15,
+      "as_of_date": "2015-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21670.58,
+      "change_pct": -12.04,
+      "as_of_date": "2015-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20846.3,
+      "change_pct": -3.8,
+      "as_of_date": "2015-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22640.04,
+      "change_pct": 8.6,
+      "as_of_date": "2015-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21996.42,
+      "change_pct": -2.84,
+      "as_of_date": "2015-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21914.4,
+      "change_pct": -0.37,
+      "as_of_date": "2015-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19683.11,
+      "change_pct": -10.18,
+      "as_of_date": "2016-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19111.93,
+      "change_pct": -2.9,
+      "as_of_date": "2016-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20776.7,
+      "change_pct": 8.71,
+      "as_of_date": "2016-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21067.05,
+      "change_pct": 1.4,
+      "as_of_date": "2016-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20815.09,
+      "change_pct": -1.2,
+      "as_of_date": "2016-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20794.37,
+      "change_pct": -0.1,
+      "as_of_date": "2016-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21891.37,
+      "change_pct": 5.28,
+      "as_of_date": "2016-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22976.88,
+      "change_pct": 4.96,
+      "as_of_date": "2016-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23297.15,
+      "change_pct": 1.39,
+      "as_of_date": "2016-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22934.54,
+      "change_pct": -1.56,
+      "as_of_date": "2016-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22789.77,
+      "change_pct": -0.63,
+      "as_of_date": "2016-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22000.56,
+      "change_pct": -3.46,
+      "as_of_date": "2016-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23360.78,
+      "change_pct": 6.18,
+      "as_of_date": "2017-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23740.73,
+      "change_pct": 1.63,
+      "as_of_date": "2017-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24111.59,
+      "change_pct": 1.56,
+      "as_of_date": "2017-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24615.13,
+      "change_pct": 2.09,
+      "as_of_date": "2017-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25660.65,
+      "change_pct": 4.25,
+      "as_of_date": "2017-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25764.58,
+      "change_pct": 0.41,
+      "as_of_date": "2017-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27323.99,
+      "change_pct": 6.05,
+      "as_of_date": "2017-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27970.3,
+      "change_pct": 2.37,
+      "as_of_date": "2017-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27554.3,
+      "change_pct": -1.49,
+      "as_of_date": "2017-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28245.54,
+      "change_pct": 2.51,
+      "as_of_date": "2017-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 29177.35,
+      "change_pct": 3.3,
+      "as_of_date": "2017-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 29919.15,
+      "change_pct": 2.54,
+      "as_of_date": "2017-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 32887.27,
+      "change_pct": 9.92,
+      "as_of_date": "2018-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 30844.72,
+      "change_pct": -6.21,
+      "as_of_date": "2018-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 30093.38,
+      "change_pct": -2.44,
+      "as_of_date": "2018-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 30808.45,
+      "change_pct": 2.38,
+      "as_of_date": "2018-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 30468.56,
+      "change_pct": -1.1,
+      "as_of_date": "2018-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28955.11,
+      "change_pct": -4.97,
+      "as_of_date": "2018-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28583.01,
+      "change_pct": -1.29,
+      "as_of_date": "2018-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27888.55,
+      "change_pct": -2.43,
+      "as_of_date": "2018-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27788.52,
+      "change_pct": -0.36,
+      "as_of_date": "2018-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24979.69,
+      "change_pct": -10.11,
+      "as_of_date": "2018-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26506.75,
+      "change_pct": 6.11,
+      "as_of_date": "2018-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25845.7,
+      "change_pct": -2.49,
+      "as_of_date": "2018-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27942.47,
+      "change_pct": 8.11,
+      "as_of_date": "2019-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28633.18,
+      "change_pct": 2.47,
+      "as_of_date": "2019-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 29051.36,
+      "change_pct": 1.46,
+      "as_of_date": "2019-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 29699.11,
+      "change_pct": 2.23,
+      "as_of_date": "2019-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26901.09,
+      "change_pct": -9.42,
+      "as_of_date": "2019-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28542.62,
+      "change_pct": 6.1,
+      "as_of_date": "2019-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27777.75,
+      "change_pct": -2.68,
+      "as_of_date": "2019-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25724.73,
+      "change_pct": -7.39,
+      "as_of_date": "2019-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26092.27,
+      "change_pct": 1.43,
+      "as_of_date": "2019-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26906.72,
+      "change_pct": 3.12,
+      "as_of_date": "2019-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26346.49,
+      "change_pct": -2.08,
+      "as_of_date": "2019-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28189.75,
+      "change_pct": 7.0,
+      "as_of_date": "2019-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26312.63,
+      "change_pct": -6.66,
+      "as_of_date": "2020-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26129.93,
+      "change_pct": -0.69,
+      "as_of_date": "2020-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23603.48,
+      "change_pct": -9.67,
+      "as_of_date": "2020-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24643.59,
+      "change_pct": 4.41,
+      "as_of_date": "2020-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22961.47,
+      "change_pct": -6.83,
+      "as_of_date": "2020-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24427.19,
+      "change_pct": 6.38,
+      "as_of_date": "2020-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24595.35,
+      "change_pct": 0.69,
+      "as_of_date": "2020-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25177.05,
+      "change_pct": 2.37,
+      "as_of_date": "2020-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23459.05,
+      "change_pct": -6.82,
+      "as_of_date": "2020-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24107.42,
+      "change_pct": 2.76,
+      "as_of_date": "2020-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26341.49,
+      "change_pct": 9.27,
+      "as_of_date": "2020-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27231.13,
+      "change_pct": 3.38,
+      "as_of_date": "2020-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28283.71,
+      "change_pct": 3.87,
+      "as_of_date": "2021-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28980.21,
+      "change_pct": 2.46,
+      "as_of_date": "2021-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28378.35,
+      "change_pct": -2.08,
+      "as_of_date": "2021-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28724.88,
+      "change_pct": 1.22,
+      "as_of_date": "2021-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 29151.8,
+      "change_pct": 1.49,
+      "as_of_date": "2021-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 28827.95,
+      "change_pct": -1.11,
+      "as_of_date": "2021-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25961.03,
+      "change_pct": -9.94,
+      "as_of_date": "2021-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25878.99,
+      "change_pct": -0.32,
+      "as_of_date": "2021-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24575.64,
+      "change_pct": -5.04,
+      "as_of_date": "2021-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25377.24,
+      "change_pct": 3.26,
+      "as_of_date": "2021-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23475.26,
+      "change_pct": -7.49,
+      "as_of_date": "2021-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23397.67,
+      "change_pct": -0.33,
+      "as_of_date": "2021-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23802.26,
+      "change_pct": 1.73,
+      "as_of_date": "2022-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22713.02,
+      "change_pct": -4.58,
+      "as_of_date": "2022-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21996.85,
+      "change_pct": -3.15,
+      "as_of_date": "2022-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21089.39,
+      "change_pct": -4.13,
+      "as_of_date": "2022-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21415.2,
+      "change_pct": 1.54,
+      "as_of_date": "2022-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21859.79,
+      "change_pct": 2.08,
+      "as_of_date": "2022-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20156.51,
+      "change_pct": -7.79,
+      "as_of_date": "2022-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19954.39,
+      "change_pct": -1.0,
+      "as_of_date": "2022-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17222.83,
+      "change_pct": -13.69,
+      "as_of_date": "2022-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 14687.02,
+      "change_pct": -14.72,
+      "as_of_date": "2022-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18597.23,
+      "change_pct": 26.62,
+      "as_of_date": "2022-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19781.41,
+      "change_pct": 6.37,
+      "as_of_date": "2022-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21842.33,
+      "change_pct": 10.42,
+      "as_of_date": "2023-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19785.94,
+      "change_pct": -9.41,
+      "as_of_date": "2023-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20400.11,
+      "change_pct": 3.1,
+      "as_of_date": "2023-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19894.57,
+      "change_pct": -2.48,
+      "as_of_date": "2023-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18234.27,
+      "change_pct": -8.35,
+      "as_of_date": "2023-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18916.43,
+      "change_pct": 3.74,
+      "as_of_date": "2023-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20078.94,
+      "change_pct": 6.15,
+      "as_of_date": "2023-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18382.06,
+      "change_pct": -8.45,
+      "as_of_date": "2023-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17809.66,
+      "change_pct": -3.11,
+      "as_of_date": "2023-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17112.48,
+      "change_pct": -3.91,
+      "as_of_date": "2023-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17042.88,
+      "change_pct": -0.41,
+      "as_of_date": "2023-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17047.39,
+      "change_pct": 0.03,
+      "as_of_date": "2023-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 15485.07,
+      "change_pct": -9.16,
+      "as_of_date": "2024-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 16511.44,
+      "change_pct": 6.63,
+      "as_of_date": "2024-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 16541.42,
+      "change_pct": 0.18,
+      "as_of_date": "2024-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17763.03,
+      "change_pct": 7.39,
+      "as_of_date": "2024-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 18079.61,
+      "change_pct": 1.78,
+      "as_of_date": "2024-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17718.61,
+      "change_pct": -2.0,
+      "as_of_date": "2024-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17344.6,
+      "change_pct": -2.11,
+      "as_of_date": "2024-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 17989.07,
+      "change_pct": 3.72,
+      "as_of_date": "2024-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 21133.68,
+      "change_pct": 17.48,
+      "as_of_date": "2024-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20317.33,
+      "change_pct": -3.86,
+      "as_of_date": "2024-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 19423.61,
+      "change_pct": -4.4,
+      "as_of_date": "2024-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20059.95,
+      "change_pct": 3.28,
+      "as_of_date": "2024-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 20225.11,
+      "change_pct": 0.82,
+      "as_of_date": "2025-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22941.32,
+      "change_pct": 13.43,
+      "as_of_date": "2025-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23119.58,
+      "change_pct": 0.78,
+      "as_of_date": "2025-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22119.41,
+      "change_pct": -4.33,
+      "as_of_date": "2025-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23289.77,
+      "change_pct": 5.29,
+      "as_of_date": "2025-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24072.28,
+      "change_pct": 3.36,
+      "as_of_date": "2025-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24773.33,
+      "change_pct": 2.91,
+      "as_of_date": "2025-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25077.62,
+      "change_pct": 1.23,
+      "as_of_date": "2025-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26855.56,
+      "change_pct": 7.09,
+      "as_of_date": "2025-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25906.65,
+      "change_pct": -3.53,
+      "as_of_date": "2025-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25858.89,
+      "change_pct": -0.18,
+      "as_of_date": "2025-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25630.54,
+      "change_pct": -0.88,
+      "as_of_date": "2025-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 27387.11,
+      "change_pct": 6.85,
+      "as_of_date": "2026-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 26630.54,
+      "change_pct": -2.76,
+      "as_of_date": "2026-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24788.14,
+      "change_pct": -6.92,
+      "as_of_date": "2026-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25776.53,
+      "change_pct": 3.99,
+      "as_of_date": "2026-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25182.39,
+      "change_pct": -2.3,
+      "as_of_date": "2026-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22881.02,
+      "change_pct": -9.14,
+      "as_of_date": "2026-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25884.43,
+      "change_pct": 13.13,
+      "as_of_date": "2026-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 25566.99,
+      "change_pct": -1.23,
+      "as_of_date": "2026-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 24613.27,
+      "change_pct": -3.73,
+      "as_of_date": "2026-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 23294.42,
+      "change_pct": -5.36,
+      "as_of_date": "2026-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "HSI",
+      "name": "恒生指數",
+      "value": 22902.43,
+      "change_pct": -1.68,
+      "as_of_date": "2026-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2147.35,
+      "change_pct": null,
+      "as_of_date": "2010-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2238.26,
+      "change_pct": 4.23,
+      "as_of_date": "2010-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2397.96,
+      "change_pct": 7.14,
+      "as_of_date": "2010-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2461.19,
+      "change_pct": 2.64,
+      "as_of_date": "2010-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2257.04,
+      "change_pct": -8.29,
+      "as_of_date": "2010-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2109.24,
+      "change_pct": -6.55,
+      "as_of_date": "2010-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2254.7,
+      "change_pct": 6.9,
+      "as_of_date": "2010-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2114.03,
+      "change_pct": -6.24,
+      "as_of_date": "2010-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2368.62,
+      "change_pct": 12.04,
+      "as_of_date": "2010-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2507.41,
+      "change_pct": 5.86,
+      "as_of_date": "2010-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2498.23,
+      "change_pct": -0.37,
+      "as_of_date": "2010-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2652.87,
+      "change_pct": 6.19,
+      "as_of_date": "2010-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2700.08,
+      "change_pct": 1.78,
+      "as_of_date": "2011-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2782.27,
+      "change_pct": 3.04,
+      "as_of_date": "2011-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2781.07,
+      "change_pct": -0.04,
+      "as_of_date": "2011-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2873.54,
+      "change_pct": 3.32,
+      "as_of_date": "2011-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2835.3,
+      "change_pct": -1.33,
+      "as_of_date": "2011-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2773.52,
+      "change_pct": -2.18,
+      "as_of_date": "2011-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2756.38,
+      "change_pct": -0.62,
+      "as_of_date": "2011-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2579.46,
+      "change_pct": -6.42,
+      "as_of_date": "2011-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2415.4,
+      "change_pct": -6.36,
+      "as_of_date": "2011-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2684.41,
+      "change_pct": 11.14,
+      "as_of_date": "2011-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2620.34,
+      "change_pct": -2.39,
+      "as_of_date": "2011-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2605.15,
+      "change_pct": -0.58,
+      "as_of_date": "2011-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2813.84,
+      "change_pct": 8.01,
+      "as_of_date": "2012-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2966.89,
+      "change_pct": 5.44,
+      "as_of_date": "2012-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3091.57,
+      "change_pct": 4.2,
+      "as_of_date": "2012-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3046.36,
+      "change_pct": -1.46,
+      "as_of_date": "2012-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2827.34,
+      "change_pct": -7.19,
+      "as_of_date": "2012-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2935.05,
+      "change_pct": 3.81,
+      "as_of_date": "2012-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2939.52,
+      "change_pct": 0.15,
+      "as_of_date": "2012-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3066.96,
+      "change_pct": 4.34,
+      "as_of_date": "2012-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3116.23,
+      "change_pct": 1.61,
+      "as_of_date": "2012-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 2977.23,
+      "change_pct": -4.46,
+      "as_of_date": "2012-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3010.24,
+      "change_pct": 1.11,
+      "as_of_date": "2012-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3019.51,
+      "change_pct": 0.31,
+      "as_of_date": "2012-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3142.13,
+      "change_pct": 4.06,
+      "as_of_date": "2013-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3160.19,
+      "change_pct": 0.57,
+      "as_of_date": "2013-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3267.52,
+      "change_pct": 3.4,
+      "as_of_date": "2013-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3328.79,
+      "change_pct": 1.88,
+      "as_of_date": "2013-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3455.91,
+      "change_pct": 3.82,
+      "as_of_date": "2013-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3403.25,
+      "change_pct": -1.52,
+      "as_of_date": "2013-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3626.37,
+      "change_pct": 6.56,
+      "as_of_date": "2013-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3589.87,
+      "change_pct": -1.01,
+      "as_of_date": "2013-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3771.48,
+      "change_pct": 5.06,
+      "as_of_date": "2013-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 3919.71,
+      "change_pct": 3.93,
+      "as_of_date": "2013-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4059.89,
+      "change_pct": 3.58,
+      "as_of_date": "2013-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4176.59,
+      "change_pct": 2.87,
+      "as_of_date": "2013-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4103.88,
+      "change_pct": -1.74,
+      "as_of_date": "2014-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4308.12,
+      "change_pct": 4.98,
+      "as_of_date": "2014-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4198.99,
+      "change_pct": -2.53,
+      "as_of_date": "2014-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4114.56,
+      "change_pct": -2.01,
+      "as_of_date": "2014-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4242.62,
+      "change_pct": 3.11,
+      "as_of_date": "2014-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4408.18,
+      "change_pct": 3.9,
+      "as_of_date": "2014-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4369.77,
+      "change_pct": -0.87,
+      "as_of_date": "2014-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4580.27,
+      "change_pct": 4.82,
+      "as_of_date": "2014-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4493.39,
+      "change_pct": -1.9,
+      "as_of_date": "2014-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4630.74,
+      "change_pct": 3.06,
+      "as_of_date": "2014-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4791.63,
+      "change_pct": 3.47,
+      "as_of_date": "2014-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4736.05,
+      "change_pct": -1.16,
+      "as_of_date": "2014-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4635.24,
+      "change_pct": -2.13,
+      "as_of_date": "2015-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4963.53,
+      "change_pct": 7.08,
+      "as_of_date": "2015-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4900.88,
+      "change_pct": -1.26,
+      "as_of_date": "2015-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4941.42,
+      "change_pct": 0.83,
+      "as_of_date": "2015-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5070.03,
+      "change_pct": 2.6,
+      "as_of_date": "2015-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4986.87,
+      "change_pct": -1.64,
+      "as_of_date": "2015-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5128.28,
+      "change_pct": 2.84,
+      "as_of_date": "2015-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4776.51,
+      "change_pct": -6.86,
+      "as_of_date": "2015-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4620.16,
+      "change_pct": -3.27,
+      "as_of_date": "2015-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5053.75,
+      "change_pct": 9.38,
+      "as_of_date": "2015-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5108.67,
+      "change_pct": 1.09,
+      "as_of_date": "2015-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5007.41,
+      "change_pct": -1.98,
+      "as_of_date": "2015-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4613.95,
+      "change_pct": -7.86,
+      "as_of_date": "2016-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4557.95,
+      "change_pct": -1.21,
+      "as_of_date": "2016-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4869.85,
+      "change_pct": 6.84,
+      "as_of_date": "2016-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4775.36,
+      "change_pct": -1.94,
+      "as_of_date": "2016-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4948.05,
+      "change_pct": 3.62,
+      "as_of_date": "2016-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 4842.67,
+      "change_pct": -2.13,
+      "as_of_date": "2016-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5162.13,
+      "change_pct": 6.6,
+      "as_of_date": "2016-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5213.22,
+      "change_pct": 0.99,
+      "as_of_date": "2016-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5312.0,
+      "change_pct": 1.89,
+      "as_of_date": "2016-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5189.14,
+      "change_pct": -2.31,
+      "as_of_date": "2016-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5323.68,
+      "change_pct": 2.59,
+      "as_of_date": "2016-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5383.12,
+      "change_pct": 1.12,
+      "as_of_date": "2016-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5614.79,
+      "change_pct": 4.3,
+      "as_of_date": "2017-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5825.44,
+      "change_pct": 3.75,
+      "as_of_date": "2017-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 5911.74,
+      "change_pct": 1.48,
+      "as_of_date": "2017-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6047.61,
+      "change_pct": 2.3,
+      "as_of_date": "2017-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6198.52,
+      "change_pct": 2.5,
+      "as_of_date": "2017-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6140.42,
+      "change_pct": -0.94,
+      "as_of_date": "2017-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6348.12,
+      "change_pct": 3.38,
+      "as_of_date": "2017-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6428.66,
+      "change_pct": 1.27,
+      "as_of_date": "2017-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6495.96,
+      "change_pct": 1.05,
+      "as_of_date": "2017-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6727.67,
+      "change_pct": 3.57,
+      "as_of_date": "2017-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6873.97,
+      "change_pct": 2.17,
+      "as_of_date": "2017-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6903.39,
+      "change_pct": 0.43,
+      "as_of_date": "2017-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7411.48,
+      "change_pct": 7.36,
+      "as_of_date": "2018-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7273.01,
+      "change_pct": -1.87,
+      "as_of_date": "2018-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7063.45,
+      "change_pct": -2.88,
+      "as_of_date": "2018-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7066.27,
+      "change_pct": 0.04,
+      "as_of_date": "2018-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7442.12,
+      "change_pct": 5.32,
+      "as_of_date": "2018-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7510.3,
+      "change_pct": 0.92,
+      "as_of_date": "2018-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7671.79,
+      "change_pct": 2.15,
+      "as_of_date": "2018-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8109.54,
+      "change_pct": 5.71,
+      "as_of_date": "2018-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8046.35,
+      "change_pct": -0.78,
+      "as_of_date": "2018-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7305.9,
+      "change_pct": -9.2,
+      "as_of_date": "2018-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7330.54,
+      "change_pct": 0.34,
+      "as_of_date": "2018-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 6635.28,
+      "change_pct": -9.48,
+      "as_of_date": "2018-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7281.74,
+      "change_pct": 9.74,
+      "as_of_date": "2019-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7532.53,
+      "change_pct": 3.44,
+      "as_of_date": "2019-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7729.32,
+      "change_pct": 2.61,
+      "as_of_date": "2019-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8095.39,
+      "change_pct": 4.74,
+      "as_of_date": "2019-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7453.15,
+      "change_pct": -7.93,
+      "as_of_date": "2019-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8006.24,
+      "change_pct": 7.42,
+      "as_of_date": "2019-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8175.42,
+      "change_pct": 2.11,
+      "as_of_date": "2019-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7962.88,
+      "change_pct": -2.6,
+      "as_of_date": "2019-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7999.34,
+      "change_pct": 0.46,
+      "as_of_date": "2019-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8292.36,
+      "change_pct": 3.66,
+      "as_of_date": "2019-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8665.47,
+      "change_pct": 4.5,
+      "as_of_date": "2019-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8972.6,
+      "change_pct": 3.54,
+      "as_of_date": "2019-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 9150.94,
+      "change_pct": 1.99,
+      "as_of_date": "2020-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8567.37,
+      "change_pct": -6.38,
+      "as_of_date": "2020-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 7700.1,
+      "change_pct": -10.12,
+      "as_of_date": "2020-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 8889.55,
+      "change_pct": 15.45,
+      "as_of_date": "2020-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 9489.87,
+      "change_pct": 6.75,
+      "as_of_date": "2020-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10058.77,
+      "change_pct": 5.99,
+      "as_of_date": "2020-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10745.27,
+      "change_pct": 6.82,
+      "as_of_date": "2020-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11775.46,
+      "change_pct": 9.59,
+      "as_of_date": "2020-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11167.51,
+      "change_pct": -5.16,
+      "as_of_date": "2020-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10911.59,
+      "change_pct": -2.29,
+      "as_of_date": "2020-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12198.74,
+      "change_pct": 11.8,
+      "as_of_date": "2020-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12888.28,
+      "change_pct": 5.65,
+      "as_of_date": "2020-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13070.69,
+      "change_pct": 1.42,
+      "as_of_date": "2021-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13192.35,
+      "change_pct": 0.93,
+      "as_of_date": "2021-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13246.87,
+      "change_pct": 0.41,
+      "as_of_date": "2021-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13962.68,
+      "change_pct": 5.4,
+      "as_of_date": "2021-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13748.74,
+      "change_pct": -1.53,
+      "as_of_date": "2021-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14503.95,
+      "change_pct": 5.49,
+      "as_of_date": "2021-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14672.68,
+      "change_pct": 1.16,
+      "as_of_date": "2021-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15259.24,
+      "change_pct": 4.0,
+      "as_of_date": "2021-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14448.58,
+      "change_pct": -5.31,
+      "as_of_date": "2021-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15498.39,
+      "change_pct": 7.27,
+      "as_of_date": "2021-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15537.69,
+      "change_pct": 0.25,
+      "as_of_date": "2021-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15644.97,
+      "change_pct": 0.69,
+      "as_of_date": "2021-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14239.88,
+      "change_pct": -8.98,
+      "as_of_date": "2022-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13751.4,
+      "change_pct": -3.43,
+      "as_of_date": "2022-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14220.52,
+      "change_pct": 3.41,
+      "as_of_date": "2022-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12334.64,
+      "change_pct": -13.26,
+      "as_of_date": "2022-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12081.39,
+      "change_pct": -2.05,
+      "as_of_date": "2022-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11028.74,
+      "change_pct": -8.71,
+      "as_of_date": "2022-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12390.69,
+      "change_pct": 12.35,
+      "as_of_date": "2022-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11816.2,
+      "change_pct": -4.64,
+      "as_of_date": "2022-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10575.62,
+      "change_pct": -10.5,
+      "as_of_date": "2022-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10988.15,
+      "change_pct": 3.9,
+      "as_of_date": "2022-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11468.0,
+      "change_pct": 4.37,
+      "as_of_date": "2022-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 10466.48,
+      "change_pct": -8.73,
+      "as_of_date": "2022-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11584.55,
+      "change_pct": 10.68,
+      "as_of_date": "2023-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 11455.54,
+      "change_pct": -1.11,
+      "as_of_date": "2023-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12221.91,
+      "change_pct": 6.69,
+      "as_of_date": "2023-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12226.58,
+      "change_pct": 0.04,
+      "as_of_date": "2023-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12935.29,
+      "change_pct": 5.8,
+      "as_of_date": "2023-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13787.92,
+      "change_pct": 6.59,
+      "as_of_date": "2023-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14346.02,
+      "change_pct": 4.05,
+      "as_of_date": "2023-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14034.97,
+      "change_pct": -2.17,
+      "as_of_date": "2023-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 13219.32,
+      "change_pct": -5.81,
+      "as_of_date": "2023-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 12851.24,
+      "change_pct": -2.78,
+      "as_of_date": "2023-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 14226.22,
+      "change_pct": 10.7,
+      "as_of_date": "2023-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15011.35,
+      "change_pct": 5.52,
+      "as_of_date": "2023-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15164.01,
+      "change_pct": 1.02,
+      "as_of_date": "2024-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 16091.92,
+      "change_pct": 6.12,
+      "as_of_date": "2024-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 16379.46,
+      "change_pct": 1.79,
+      "as_of_date": "2024-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 15657.82,
+      "change_pct": -4.41,
+      "as_of_date": "2024-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 16735.02,
+      "change_pct": 6.88,
+      "as_of_date": "2024-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 17732.6,
+      "change_pct": 5.96,
+      "as_of_date": "2024-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 17599.4,
+      "change_pct": -0.75,
+      "as_of_date": "2024-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 17713.62,
+      "change_pct": 0.65,
+      "as_of_date": "2024-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 18189.17,
+      "change_pct": 2.68,
+      "as_of_date": "2024-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 18095.15,
+      "change_pct": -0.52,
+      "as_of_date": "2024-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 19218.17,
+      "change_pct": 6.21,
+      "as_of_date": "2024-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 19310.79,
+      "change_pct": 0.48,
+      "as_of_date": "2024-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 19627.44,
+      "change_pct": 1.64,
+      "as_of_date": "2025-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 18847.28,
+      "change_pct": -3.97,
+      "as_of_date": "2025-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 17299.29,
+      "change_pct": -8.21,
+      "as_of_date": "2025-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 17446.34,
+      "change_pct": 0.85,
+      "as_of_date": "2025-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 19113.77,
+      "change_pct": 9.56,
+      "as_of_date": "2025-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 20369.73,
+      "change_pct": 6.57,
+      "as_of_date": "2025-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 21122.45,
+      "change_pct": 3.7,
+      "as_of_date": "2025-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 21455.55,
+      "change_pct": 1.58,
+      "as_of_date": "2025-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 22660.01,
+      "change_pct": 5.61,
+      "as_of_date": "2025-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 23724.96,
+      "change_pct": 4.7,
+      "as_of_date": "2025-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 23365.69,
+      "change_pct": -1.51,
+      "as_of_date": "2025-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 23241.99,
+      "change_pct": -0.53,
+      "as_of_date": "2025-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 23461.82,
+      "change_pct": 0.95,
+      "as_of_date": "2026-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 22668.21,
+      "change_pct": -3.38,
+      "as_of_date": "2026-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 21590.63,
+      "change_pct": -4.75,
+      "as_of_date": "2026-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 24892.31,
+      "change_pct": 15.29,
+      "as_of_date": "2026-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 26972.62,
+      "change_pct": 8.36,
+      "as_of_date": "2026-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 26213.72,
+      "change_pct": -2.81,
+      "as_of_date": "2026-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 25373.85,
+      "change_pct": -3.2,
+      "as_of_date": "2026-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 26370.89,
+      "change_pct": 3.93,
+      "as_of_date": "2026-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 26861.06,
+      "change_pct": 1.86,
+      "as_of_date": "2026-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 25437.0,
+      "change_pct": -5.3,
+      "as_of_date": "2026-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "NASDAQ Composite",
+      "value": 24479.21,
+      "change_pct": -3.77,
+      "as_of_date": "2026-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1073.87,
+      "change_pct": null,
+      "as_of_date": "2010-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1104.49,
+      "change_pct": 2.85,
+      "as_of_date": "2010-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1169.43,
+      "change_pct": 5.88,
+      "as_of_date": "2010-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1186.69,
+      "change_pct": 1.48,
+      "as_of_date": "2010-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1089.41,
+      "change_pct": -8.2,
+      "as_of_date": "2010-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1030.71,
+      "change_pct": -5.39,
+      "as_of_date": "2010-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1101.6,
+      "change_pct": 6.88,
+      "as_of_date": "2010-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1049.33,
+      "change_pct": -4.74,
+      "as_of_date": "2010-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1141.2,
+      "change_pct": 8.76,
+      "as_of_date": "2010-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1183.26,
+      "change_pct": 3.69,
+      "as_of_date": "2010-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1180.55,
+      "change_pct": -0.23,
+      "as_of_date": "2010-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1257.64,
+      "change_pct": 6.53,
+      "as_of_date": "2010-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1286.12,
+      "change_pct": 2.26,
+      "as_of_date": "2011-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1327.22,
+      "change_pct": 3.2,
+      "as_of_date": "2011-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1325.83,
+      "change_pct": -0.1,
+      "as_of_date": "2011-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1363.61,
+      "change_pct": 2.85,
+      "as_of_date": "2011-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1345.2,
+      "change_pct": -1.35,
+      "as_of_date": "2011-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1320.64,
+      "change_pct": -1.83,
+      "as_of_date": "2011-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1292.28,
+      "change_pct": -2.15,
+      "as_of_date": "2011-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1218.89,
+      "change_pct": -5.68,
+      "as_of_date": "2011-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1131.42,
+      "change_pct": -7.18,
+      "as_of_date": "2011-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1253.3,
+      "change_pct": 10.77,
+      "as_of_date": "2011-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1246.96,
+      "change_pct": -0.51,
+      "as_of_date": "2011-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1257.6,
+      "change_pct": 0.85,
+      "as_of_date": "2011-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1312.41,
+      "change_pct": 4.36,
+      "as_of_date": "2012-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1365.68,
+      "change_pct": 4.06,
+      "as_of_date": "2012-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1408.47,
+      "change_pct": 3.13,
+      "as_of_date": "2012-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1397.91,
+      "change_pct": -0.75,
+      "as_of_date": "2012-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1310.33,
+      "change_pct": -6.27,
+      "as_of_date": "2012-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1362.16,
+      "change_pct": 3.96,
+      "as_of_date": "2012-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1379.32,
+      "change_pct": 1.26,
+      "as_of_date": "2012-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1406.58,
+      "change_pct": 1.98,
+      "as_of_date": "2012-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1440.67,
+      "change_pct": 2.42,
+      "as_of_date": "2012-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1412.16,
+      "change_pct": -1.98,
+      "as_of_date": "2012-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1416.18,
+      "change_pct": 0.28,
+      "as_of_date": "2012-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1426.19,
+      "change_pct": 0.71,
+      "as_of_date": "2012-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1498.11,
+      "change_pct": 5.04,
+      "as_of_date": "2013-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1514.68,
+      "change_pct": 1.11,
+      "as_of_date": "2013-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1569.19,
+      "change_pct": 3.6,
+      "as_of_date": "2013-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1597.57,
+      "change_pct": 1.81,
+      "as_of_date": "2013-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1630.74,
+      "change_pct": 2.08,
+      "as_of_date": "2013-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1606.28,
+      "change_pct": -1.5,
+      "as_of_date": "2013-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1685.73,
+      "change_pct": 4.95,
+      "as_of_date": "2013-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1632.97,
+      "change_pct": -3.13,
+      "as_of_date": "2013-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1681.55,
+      "change_pct": 2.97,
+      "as_of_date": "2013-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1756.54,
+      "change_pct": 4.46,
+      "as_of_date": "2013-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1805.81,
+      "change_pct": 2.8,
+      "as_of_date": "2013-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1848.36,
+      "change_pct": 2.36,
+      "as_of_date": "2013-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1782.59,
+      "change_pct": -3.56,
+      "as_of_date": "2014-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1859.45,
+      "change_pct": 4.31,
+      "as_of_date": "2014-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1872.34,
+      "change_pct": 0.69,
+      "as_of_date": "2014-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1883.95,
+      "change_pct": 0.62,
+      "as_of_date": "2014-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1923.57,
+      "change_pct": 2.1,
+      "as_of_date": "2014-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1960.23,
+      "change_pct": 1.91,
+      "as_of_date": "2014-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1930.67,
+      "change_pct": -1.51,
+      "as_of_date": "2014-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2003.37,
+      "change_pct": 3.77,
+      "as_of_date": "2014-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1972.29,
+      "change_pct": -1.55,
+      "as_of_date": "2014-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2018.05,
+      "change_pct": 2.32,
+      "as_of_date": "2014-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2067.56,
+      "change_pct": 2.45,
+      "as_of_date": "2014-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2058.9,
+      "change_pct": -0.42,
+      "as_of_date": "2014-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1994.99,
+      "change_pct": -3.1,
+      "as_of_date": "2015-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2104.5,
+      "change_pct": 5.49,
+      "as_of_date": "2015-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2067.89,
+      "change_pct": -1.74,
+      "as_of_date": "2015-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2085.51,
+      "change_pct": 0.85,
+      "as_of_date": "2015-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2107.39,
+      "change_pct": 1.05,
+      "as_of_date": "2015-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2063.11,
+      "change_pct": -2.1,
+      "as_of_date": "2015-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2103.84,
+      "change_pct": 1.97,
+      "as_of_date": "2015-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1972.18,
+      "change_pct": -6.26,
+      "as_of_date": "2015-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1920.03,
+      "change_pct": -2.64,
+      "as_of_date": "2015-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2079.36,
+      "change_pct": 8.3,
+      "as_of_date": "2015-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2080.41,
+      "change_pct": 0.05,
+      "as_of_date": "2015-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2043.94,
+      "change_pct": -1.75,
+      "as_of_date": "2015-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1940.24,
+      "change_pct": -5.07,
+      "as_of_date": "2016-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 1932.23,
+      "change_pct": -0.41,
+      "as_of_date": "2016-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2059.74,
+      "change_pct": 6.6,
+      "as_of_date": "2016-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2065.3,
+      "change_pct": 0.27,
+      "as_of_date": "2016-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2096.95,
+      "change_pct": 1.53,
+      "as_of_date": "2016-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2098.86,
+      "change_pct": 0.09,
+      "as_of_date": "2016-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2173.6,
+      "change_pct": 3.56,
+      "as_of_date": "2016-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2170.95,
+      "change_pct": -0.12,
+      "as_of_date": "2016-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2168.27,
+      "change_pct": -0.12,
+      "as_of_date": "2016-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2126.15,
+      "change_pct": -1.94,
+      "as_of_date": "2016-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2198.81,
+      "change_pct": 3.42,
+      "as_of_date": "2016-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2238.83,
+      "change_pct": 1.82,
+      "as_of_date": "2016-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2278.87,
+      "change_pct": 1.79,
+      "as_of_date": "2017-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2363.64,
+      "change_pct": 3.72,
+      "as_of_date": "2017-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2362.72,
+      "change_pct": -0.04,
+      "as_of_date": "2017-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2384.2,
+      "change_pct": 0.91,
+      "as_of_date": "2017-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2411.8,
+      "change_pct": 1.16,
+      "as_of_date": "2017-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2423.41,
+      "change_pct": 0.48,
+      "as_of_date": "2017-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2470.3,
+      "change_pct": 1.93,
+      "as_of_date": "2017-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2471.65,
+      "change_pct": 0.05,
+      "as_of_date": "2017-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2519.36,
+      "change_pct": 1.93,
+      "as_of_date": "2017-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2575.26,
+      "change_pct": 2.22,
+      "as_of_date": "2017-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2647.58,
+      "change_pct": 2.81,
+      "as_of_date": "2017-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2673.61,
+      "change_pct": 0.98,
+      "as_of_date": "2017-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2823.81,
+      "change_pct": 5.62,
+      "as_of_date": "2018-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2713.83,
+      "change_pct": -3.89,
+      "as_of_date": "2018-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2640.87,
+      "change_pct": -2.69,
+      "as_of_date": "2018-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2648.05,
+      "change_pct": 0.27,
+      "as_of_date": "2018-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2705.27,
+      "change_pct": 2.16,
+      "as_of_date": "2018-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2718.37,
+      "change_pct": 0.48,
+      "as_of_date": "2018-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2816.29,
+      "change_pct": 3.6,
+      "as_of_date": "2018-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2901.52,
+      "change_pct": 3.03,
+      "as_of_date": "2018-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2913.98,
+      "change_pct": 0.43,
+      "as_of_date": "2018-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2711.74,
+      "change_pct": -6.94,
+      "as_of_date": "2018-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2760.17,
+      "change_pct": 1.79,
+      "as_of_date": "2018-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2506.85,
+      "change_pct": -9.18,
+      "as_of_date": "2018-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2704.1,
+      "change_pct": 7.87,
+      "as_of_date": "2019-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2784.49,
+      "change_pct": 2.97,
+      "as_of_date": "2019-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2834.4,
+      "change_pct": 1.79,
+      "as_of_date": "2019-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2945.83,
+      "change_pct": 3.93,
+      "as_of_date": "2019-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2752.06,
+      "change_pct": -6.58,
+      "as_of_date": "2019-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2941.76,
+      "change_pct": 6.89,
+      "as_of_date": "2019-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2980.38,
+      "change_pct": 1.31,
+      "as_of_date": "2019-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2926.46,
+      "change_pct": -1.81,
+      "as_of_date": "2019-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2976.74,
+      "change_pct": 1.72,
+      "as_of_date": "2019-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3037.56,
+      "change_pct": 2.04,
+      "as_of_date": "2019-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3140.98,
+      "change_pct": 3.4,
+      "as_of_date": "2019-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3230.78,
+      "change_pct": 2.86,
+      "as_of_date": "2019-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3225.52,
+      "change_pct": -0.16,
+      "as_of_date": "2020-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2954.22,
+      "change_pct": -8.41,
+      "as_of_date": "2020-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2584.59,
+      "change_pct": -12.51,
+      "as_of_date": "2020-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 2912.43,
+      "change_pct": 12.68,
+      "as_of_date": "2020-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3044.31,
+      "change_pct": 4.53,
+      "as_of_date": "2020-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3100.29,
+      "change_pct": 1.84,
+      "as_of_date": "2020-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3271.12,
+      "change_pct": 5.51,
+      "as_of_date": "2020-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3500.31,
+      "change_pct": 7.01,
+      "as_of_date": "2020-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3363.0,
+      "change_pct": -3.92,
+      "as_of_date": "2020-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3269.96,
+      "change_pct": -2.77,
+      "as_of_date": "2020-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3621.63,
+      "change_pct": 10.75,
+      "as_of_date": "2020-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3756.07,
+      "change_pct": 3.71,
+      "as_of_date": "2020-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3714.24,
+      "change_pct": -1.11,
+      "as_of_date": "2021-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3811.15,
+      "change_pct": 2.61,
+      "as_of_date": "2021-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3972.89,
+      "change_pct": 4.24,
+      "as_of_date": "2021-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4181.17,
+      "change_pct": 5.24,
+      "as_of_date": "2021-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4204.11,
+      "change_pct": 0.55,
+      "as_of_date": "2021-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4297.5,
+      "change_pct": 2.22,
+      "as_of_date": "2021-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4395.26,
+      "change_pct": 2.27,
+      "as_of_date": "2021-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4522.68,
+      "change_pct": 2.9,
+      "as_of_date": "2021-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4307.54,
+      "change_pct": -4.76,
+      "as_of_date": "2021-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4605.38,
+      "change_pct": 6.91,
+      "as_of_date": "2021-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4567.0,
+      "change_pct": -0.83,
+      "as_of_date": "2021-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4766.18,
+      "change_pct": 4.36,
+      "as_of_date": "2021-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4515.55,
+      "change_pct": -5.26,
+      "as_of_date": "2022-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4373.94,
+      "change_pct": -3.14,
+      "as_of_date": "2022-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4530.41,
+      "change_pct": 3.58,
+      "as_of_date": "2022-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4131.93,
+      "change_pct": -8.8,
+      "as_of_date": "2022-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4132.15,
+      "change_pct": 0.01,
+      "as_of_date": "2022-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3785.38,
+      "change_pct": -8.39,
+      "as_of_date": "2022-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4130.29,
+      "change_pct": 9.11,
+      "as_of_date": "2022-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3955.0,
+      "change_pct": -4.24,
+      "as_of_date": "2022-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3585.62,
+      "change_pct": -9.34,
+      "as_of_date": "2022-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3871.98,
+      "change_pct": 7.99,
+      "as_of_date": "2022-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4080.11,
+      "change_pct": 5.38,
+      "as_of_date": "2022-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3839.5,
+      "change_pct": -5.9,
+      "as_of_date": "2022-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4076.6,
+      "change_pct": 6.18,
+      "as_of_date": "2023-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 3970.15,
+      "change_pct": -2.61,
+      "as_of_date": "2023-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4109.31,
+      "change_pct": 3.51,
+      "as_of_date": "2023-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4169.48,
+      "change_pct": 1.46,
+      "as_of_date": "2023-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4179.83,
+      "change_pct": 0.25,
+      "as_of_date": "2023-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4450.38,
+      "change_pct": 6.47,
+      "as_of_date": "2023-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4588.96,
+      "change_pct": 3.11,
+      "as_of_date": "2023-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4507.66,
+      "change_pct": -1.77,
+      "as_of_date": "2023-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4288.05,
+      "change_pct": -4.87,
+      "as_of_date": "2023-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4193.8,
+      "change_pct": -2.2,
+      "as_of_date": "2023-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4567.8,
+      "change_pct": 8.92,
+      "as_of_date": "2023-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4769.83,
+      "change_pct": 4.42,
+      "as_of_date": "2023-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 4845.65,
+      "change_pct": 1.59,
+      "as_of_date": "2024-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5096.27,
+      "change_pct": 5.17,
+      "as_of_date": "2024-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5254.35,
+      "change_pct": 3.1,
+      "as_of_date": "2024-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5035.69,
+      "change_pct": -4.16,
+      "as_of_date": "2024-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5277.51,
+      "change_pct": 4.8,
+      "as_of_date": "2024-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5460.48,
+      "change_pct": 3.47,
+      "as_of_date": "2024-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5522.3,
+      "change_pct": 1.13,
+      "as_of_date": "2024-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5648.4,
+      "change_pct": 2.28,
+      "as_of_date": "2024-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5762.48,
+      "change_pct": 2.02,
+      "as_of_date": "2024-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5705.45,
+      "change_pct": -0.99,
+      "as_of_date": "2024-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6032.38,
+      "change_pct": 5.73,
+      "as_of_date": "2024-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5881.63,
+      "change_pct": -2.5,
+      "as_of_date": "2024-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6040.53,
+      "change_pct": 2.7,
+      "as_of_date": "2025-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5954.5,
+      "change_pct": -1.42,
+      "as_of_date": "2025-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5611.85,
+      "change_pct": -5.75,
+      "as_of_date": "2025-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5569.06,
+      "change_pct": -0.76,
+      "as_of_date": "2025-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 5911.69,
+      "change_pct": 6.15,
+      "as_of_date": "2025-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6204.95,
+      "change_pct": 4.96,
+      "as_of_date": "2025-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6339.39,
+      "change_pct": 2.17,
+      "as_of_date": "2025-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6460.26,
+      "change_pct": 1.91,
+      "as_of_date": "2025-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6688.46,
+      "change_pct": 3.53,
+      "as_of_date": "2025-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6840.2,
+      "change_pct": 2.27,
+      "as_of_date": "2025-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6849.09,
+      "change_pct": 0.13,
+      "as_of_date": "2025-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6845.5,
+      "change_pct": -0.05,
+      "as_of_date": "2025-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6939.03,
+      "change_pct": 1.37,
+      "as_of_date": "2026-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6878.88,
+      "change_pct": -0.87,
+      "as_of_date": "2026-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 6528.52,
+      "change_pct": -5.09,
+      "as_of_date": "2026-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7209.01,
+      "change_pct": 10.42,
+      "as_of_date": "2026-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7580.06,
+      "change_pct": 5.15,
+      "as_of_date": "2026-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7499.36,
+      "change_pct": -1.06,
+      "as_of_date": "2026-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7489.72,
+      "change_pct": -0.13,
+      "as_of_date": "2026-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7686.14,
+      "change_pct": 2.62,
+      "as_of_date": "2026-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7651.54,
+      "change_pct": -0.45,
+      "as_of_date": "2026-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7580.07,
+      "change_pct": -0.93,
+      "as_of_date": "2026-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "value": 7344.73,
+      "change_pct": -3.1,
+      "as_of_date": "2026-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2989.29,
+      "change_pct": null,
+      "as_of_date": "2010-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3051.94,
+      "change_pct": 2.1,
+      "as_of_date": "2010-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3109.1,
+      "change_pct": 1.87,
+      "as_of_date": "2010-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2870.61,
+      "change_pct": -7.67,
+      "as_of_date": "2010-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2592.15,
+      "change_pct": -9.7,
+      "as_of_date": "2010-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2398.37,
+      "change_pct": -7.48,
+      "as_of_date": "2010-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2637.5,
+      "change_pct": 9.97,
+      "as_of_date": "2010-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2638.8,
+      "change_pct": 0.05,
+      "as_of_date": "2010-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2655.66,
+      "change_pct": 0.64,
+      "as_of_date": "2010-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2978.83,
+      "change_pct": 12.17,
+      "as_of_date": "2010-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2820.18,
+      "change_pct": -5.33,
+      "as_of_date": "2010-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2808.08,
+      "change_pct": -0.43,
+      "as_of_date": "2010-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2790.69,
+      "change_pct": -0.62,
+      "as_of_date": "2011-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2905.05,
+      "change_pct": 4.1,
+      "as_of_date": "2011-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2928.11,
+      "change_pct": 0.79,
+      "as_of_date": "2011-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2911.51,
+      "change_pct": -0.57,
+      "as_of_date": "2011-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2743.47,
+      "change_pct": -5.77,
+      "as_of_date": "2011-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2762.08,
+      "change_pct": 0.68,
+      "as_of_date": "2011-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2701.73,
+      "change_pct": -2.18,
+      "as_of_date": "2011-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2567.34,
+      "change_pct": -4.97,
+      "as_of_date": "2011-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2359.22,
+      "change_pct": -8.11,
+      "as_of_date": "2011-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2468.25,
+      "change_pct": 4.62,
+      "as_of_date": "2011-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2333.41,
+      "change_pct": -5.46,
+      "as_of_date": "2011-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2199.42,
+      "change_pct": -5.74,
+      "as_of_date": "2011-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2292.61,
+      "change_pct": 4.24,
+      "as_of_date": "2012-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2428.49,
+      "change_pct": 5.93,
+      "as_of_date": "2012-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2262.79,
+      "change_pct": -6.82,
+      "as_of_date": "2012-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2396.32,
+      "change_pct": 5.9,
+      "as_of_date": "2012-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2372.23,
+      "change_pct": -1.0,
+      "as_of_date": "2012-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2225.43,
+      "change_pct": -6.19,
+      "as_of_date": "2012-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2103.64,
+      "change_pct": -5.47,
+      "as_of_date": "2012-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2047.52,
+      "change_pct": -2.67,
+      "as_of_date": "2012-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2086.17,
+      "change_pct": 1.89,
+      "as_of_date": "2012-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2068.88,
+      "change_pct": -0.83,
+      "as_of_date": "2012-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 1980.12,
+      "change_pct": -4.29,
+      "as_of_date": "2012-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2269.13,
+      "change_pct": 14.6,
+      "as_of_date": "2012-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2385.42,
+      "change_pct": 5.13,
+      "as_of_date": "2013-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2365.59,
+      "change_pct": -0.83,
+      "as_of_date": "2013-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2236.62,
+      "change_pct": -5.45,
+      "as_of_date": "2013-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2177.91,
+      "change_pct": -2.62,
+      "as_of_date": "2013-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2300.59,
+      "change_pct": 5.63,
+      "as_of_date": "2013-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 1979.21,
+      "change_pct": -13.97,
+      "as_of_date": "2013-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 1993.8,
+      "change_pct": 0.74,
+      "as_of_date": "2013-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2098.38,
+      "change_pct": 5.25,
+      "as_of_date": "2013-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2174.67,
+      "change_pct": 3.64,
+      "as_of_date": "2013-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2141.61,
+      "change_pct": -1.52,
+      "as_of_date": "2013-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2220.5,
+      "change_pct": 3.68,
+      "as_of_date": "2013-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2115.98,
+      "change_pct": -4.71,
+      "as_of_date": "2013-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2033.08,
+      "change_pct": -3.92,
+      "as_of_date": "2014-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2056.3,
+      "change_pct": 1.14,
+      "as_of_date": "2014-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2033.31,
+      "change_pct": -1.12,
+      "as_of_date": "2014-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2026.36,
+      "change_pct": -0.34,
+      "as_of_date": "2014-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2039.21,
+      "change_pct": 0.63,
+      "as_of_date": "2014-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2048.33,
+      "change_pct": 0.45,
+      "as_of_date": "2014-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2201.56,
+      "change_pct": 7.48,
+      "as_of_date": "2014-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2217.2,
+      "change_pct": 0.71,
+      "as_of_date": "2014-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2363.87,
+      "change_pct": 6.62,
+      "as_of_date": "2014-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2420.18,
+      "change_pct": 2.38,
+      "as_of_date": "2014-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2682.92,
+      "change_pct": 10.86,
+      "as_of_date": "2014-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3234.68,
+      "change_pct": 20.57,
+      "as_of_date": "2014-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3210.36,
+      "change_pct": -0.75,
+      "as_of_date": "2015-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3310.3,
+      "change_pct": 3.11,
+      "as_of_date": "2015-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3747.9,
+      "change_pct": 13.22,
+      "as_of_date": "2015-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4441.65,
+      "change_pct": 18.51,
+      "as_of_date": "2015-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4611.74,
+      "change_pct": 3.83,
+      "as_of_date": "2015-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4277.22,
+      "change_pct": -7.25,
+      "as_of_date": "2015-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3663.73,
+      "change_pct": -14.34,
+      "as_of_date": "2015-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3205.99,
+      "change_pct": -12.49,
+      "as_of_date": "2015-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3052.78,
+      "change_pct": -4.78,
+      "as_of_date": "2015-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3382.56,
+      "change_pct": 10.8,
+      "as_of_date": "2015-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3445.41,
+      "change_pct": 1.86,
+      "as_of_date": "2015-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3539.18,
+      "change_pct": 2.72,
+      "as_of_date": "2015-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2737.6,
+      "change_pct": -22.65,
+      "as_of_date": "2016-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2687.98,
+      "change_pct": -1.81,
+      "as_of_date": "2016-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3003.92,
+      "change_pct": 11.75,
+      "as_of_date": "2016-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2938.32,
+      "change_pct": -2.18,
+      "as_of_date": "2016-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2916.62,
+      "change_pct": -0.74,
+      "as_of_date": "2016-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2929.61,
+      "change_pct": 0.45,
+      "as_of_date": "2016-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2979.34,
+      "change_pct": 1.7,
+      "as_of_date": "2016-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3085.49,
+      "change_pct": 3.56,
+      "as_of_date": "2016-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3004.7,
+      "change_pct": -2.62,
+      "as_of_date": "2016-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3100.49,
+      "change_pct": 3.19,
+      "as_of_date": "2016-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3250.03,
+      "change_pct": 4.82,
+      "as_of_date": "2016-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3103.64,
+      "change_pct": -4.5,
+      "as_of_date": "2016-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3159.17,
+      "change_pct": 1.79,
+      "as_of_date": "2017-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3241.73,
+      "change_pct": 2.61,
+      "as_of_date": "2017-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3222.51,
+      "change_pct": -0.59,
+      "as_of_date": "2017-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3154.66,
+      "change_pct": -2.11,
+      "as_of_date": "2017-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3117.18,
+      "change_pct": -1.19,
+      "as_of_date": "2017-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3192.43,
+      "change_pct": 2.41,
+      "as_of_date": "2017-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3273.03,
+      "change_pct": 2.52,
+      "as_of_date": "2017-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3360.81,
+      "change_pct": 2.68,
+      "as_of_date": "2017-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3348.94,
+      "change_pct": -0.35,
+      "as_of_date": "2017-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3393.34,
+      "change_pct": 1.33,
+      "as_of_date": "2017-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3317.19,
+      "change_pct": -2.24,
+      "as_of_date": "2017-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3307.17,
+      "change_pct": -0.3,
+      "as_of_date": "2017-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3480.83,
+      "change_pct": 5.25,
+      "as_of_date": "2018-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3259.41,
+      "change_pct": -6.36,
+      "as_of_date": "2018-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3168.9,
+      "change_pct": -2.78,
+      "as_of_date": "2018-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3082.23,
+      "change_pct": -2.73,
+      "as_of_date": "2018-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3095.47,
+      "change_pct": 0.43,
+      "as_of_date": "2018-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2847.42,
+      "change_pct": -8.01,
+      "as_of_date": "2018-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2876.4,
+      "change_pct": 1.02,
+      "as_of_date": "2018-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2725.25,
+      "change_pct": -5.25,
+      "as_of_date": "2018-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2821.35,
+      "change_pct": 3.53,
+      "as_of_date": "2018-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2602.78,
+      "change_pct": -7.75,
+      "as_of_date": "2018-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2588.19,
+      "change_pct": -0.56,
+      "as_of_date": "2018-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2493.9,
+      "change_pct": -3.64,
+      "as_of_date": "2018-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2584.57,
+      "change_pct": 3.64,
+      "as_of_date": "2019-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2940.95,
+      "change_pct": 13.79,
+      "as_of_date": "2019-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3090.76,
+      "change_pct": 5.09,
+      "as_of_date": "2019-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3078.34,
+      "change_pct": -0.4,
+      "as_of_date": "2019-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2898.7,
+      "change_pct": -5.84,
+      "as_of_date": "2019-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2978.88,
+      "change_pct": 2.77,
+      "as_of_date": "2019-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2932.51,
+      "change_pct": -1.56,
+      "as_of_date": "2019-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2886.24,
+      "change_pct": -1.58,
+      "as_of_date": "2019-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2905.19,
+      "change_pct": 0.66,
+      "as_of_date": "2019-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2929.06,
+      "change_pct": 0.82,
+      "as_of_date": "2019-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2871.98,
+      "change_pct": -1.95,
+      "as_of_date": "2019-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3050.12,
+      "change_pct": 6.2,
+      "as_of_date": "2019-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2976.53,
+      "change_pct": -2.41,
+      "as_of_date": "2020-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2880.3,
+      "change_pct": -3.23,
+      "as_of_date": "2020-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2750.3,
+      "change_pct": -4.51,
+      "as_of_date": "2020-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2860.08,
+      "change_pct": 3.99,
+      "as_of_date": "2020-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2852.35,
+      "change_pct": -0.27,
+      "as_of_date": "2020-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2984.67,
+      "change_pct": 4.64,
+      "as_of_date": "2020-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3310.01,
+      "change_pct": 10.9,
+      "as_of_date": "2020-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3395.68,
+      "change_pct": 2.59,
+      "as_of_date": "2020-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3218.05,
+      "change_pct": -5.23,
+      "as_of_date": "2020-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3224.53,
+      "change_pct": 0.2,
+      "as_of_date": "2020-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3391.76,
+      "change_pct": 5.19,
+      "as_of_date": "2020-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3473.07,
+      "change_pct": 2.4,
+      "as_of_date": "2020-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3483.07,
+      "change_pct": 0.29,
+      "as_of_date": "2021-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3509.08,
+      "change_pct": 0.75,
+      "as_of_date": "2021-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3441.91,
+      "change_pct": -1.91,
+      "as_of_date": "2021-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3446.86,
+      "change_pct": 0.14,
+      "as_of_date": "2021-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3615.48,
+      "change_pct": 4.89,
+      "as_of_date": "2021-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3591.2,
+      "change_pct": -0.67,
+      "as_of_date": "2021-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3397.36,
+      "change_pct": -5.4,
+      "as_of_date": "2021-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3543.94,
+      "change_pct": 4.31,
+      "as_of_date": "2021-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3568.17,
+      "change_pct": 0.68,
+      "as_of_date": "2021-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3547.34,
+      "change_pct": -0.58,
+      "as_of_date": "2021-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3563.89,
+      "change_pct": 0.47,
+      "as_of_date": "2021-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3639.78,
+      "change_pct": 2.13,
+      "as_of_date": "2021-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3361.44,
+      "change_pct": -7.65,
+      "as_of_date": "2022-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3462.31,
+      "change_pct": 3.0,
+      "as_of_date": "2022-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3252.2,
+      "change_pct": -6.07,
+      "as_of_date": "2022-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3047.06,
+      "change_pct": -6.31,
+      "as_of_date": "2022-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3186.43,
+      "change_pct": 4.57,
+      "as_of_date": "2022-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3398.62,
+      "change_pct": 6.66,
+      "as_of_date": "2022-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3253.24,
+      "change_pct": -4.28,
+      "as_of_date": "2022-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3202.14,
+      "change_pct": -1.57,
+      "as_of_date": "2022-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3024.39,
+      "change_pct": -5.55,
+      "as_of_date": "2022-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2893.48,
+      "change_pct": -4.33,
+      "as_of_date": "2022-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3151.34,
+      "change_pct": 8.91,
+      "as_of_date": "2022-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3089.26,
+      "change_pct": -1.97,
+      "as_of_date": "2022-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3255.67,
+      "change_pct": 5.39,
+      "as_of_date": "2023-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3279.61,
+      "change_pct": 0.74,
+      "as_of_date": "2023-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3272.86,
+      "change_pct": -0.21,
+      "as_of_date": "2023-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3323.27,
+      "change_pct": 1.54,
+      "as_of_date": "2023-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3204.56,
+      "change_pct": -3.57,
+      "as_of_date": "2023-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3202.06,
+      "change_pct": -0.08,
+      "as_of_date": "2023-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3291.04,
+      "change_pct": 2.78,
+      "as_of_date": "2023-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3119.88,
+      "change_pct": -5.2,
+      "as_of_date": "2023-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3110.48,
+      "change_pct": -0.3,
+      "as_of_date": "2023-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3018.77,
+      "change_pct": -2.95,
+      "as_of_date": "2023-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3029.67,
+      "change_pct": 0.36,
+      "as_of_date": "2023-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2974.94,
+      "change_pct": -1.81,
+      "as_of_date": "2023-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2788.55,
+      "change_pct": -6.27,
+      "as_of_date": "2024-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3015.17,
+      "change_pct": 8.13,
+      "as_of_date": "2024-02-29",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3041.17,
+      "change_pct": 0.86,
+      "as_of_date": "2024-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3104.82,
+      "change_pct": 2.09,
+      "as_of_date": "2024-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3086.81,
+      "change_pct": -0.58,
+      "as_of_date": "2024-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2967.4,
+      "change_pct": -3.87,
+      "as_of_date": "2024-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2938.75,
+      "change_pct": -0.97,
+      "as_of_date": "2024-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 2842.21,
+      "change_pct": -3.28,
+      "as_of_date": "2024-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3336.5,
+      "change_pct": 17.39,
+      "as_of_date": "2024-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3279.82,
+      "change_pct": -1.7,
+      "as_of_date": "2024-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3326.46,
+      "change_pct": 1.42,
+      "as_of_date": "2024-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3351.76,
+      "change_pct": 0.76,
+      "as_of_date": "2024-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3250.6,
+      "change_pct": -3.02,
+      "as_of_date": "2025-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3320.9,
+      "change_pct": 2.16,
+      "as_of_date": "2025-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3335.75,
+      "change_pct": 0.45,
+      "as_of_date": "2025-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3279.03,
+      "change_pct": -1.7,
+      "as_of_date": "2025-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3347.49,
+      "change_pct": 2.09,
+      "as_of_date": "2025-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3444.43,
+      "change_pct": 2.9,
+      "as_of_date": "2025-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3573.21,
+      "change_pct": 3.74,
+      "as_of_date": "2025-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3857.93,
+      "change_pct": 7.97,
+      "as_of_date": "2025-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3882.78,
+      "change_pct": 0.64,
+      "as_of_date": "2025-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3954.79,
+      "change_pct": 1.85,
+      "as_of_date": "2025-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3888.6,
+      "change_pct": -1.67,
+      "as_of_date": "2025-11-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3968.84,
+      "change_pct": 2.06,
+      "as_of_date": "2025-12-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4117.95,
+      "change_pct": 3.76,
+      "as_of_date": "2026-01-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4162.88,
+      "change_pct": 1.09,
+      "as_of_date": "2026-02-28",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3891.86,
+      "change_pct": -6.51,
+      "as_of_date": "2026-03-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4112.16,
+      "change_pct": 5.66,
+      "as_of_date": "2026-04-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4068.57,
+      "change_pct": -1.06,
+      "as_of_date": "2026-05-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 4094.4,
+      "change_pct": 0.63,
+      "as_of_date": "2026-06-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3832.26,
+      "change_pct": -6.4,
+      "as_of_date": "2026-07-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3986.3,
+      "change_pct": 4.02,
+      "as_of_date": "2026-08-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3842.2,
+      "change_pct": -3.61,
+      "as_of_date": "2026-09-30",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3599.02,
+      "change_pct": -6.33,
+      "as_of_date": "2026-10-31",
+      "source": "Yahoo Finance"
+    },
+    {
+      "symbol": "SSEC",
+      "name": "上證綜合指數",
+      "value": 3674.49,
+      "change_pct": 2.1,
+      "as_of_date": "2026-11-30",
+      "source": "Yahoo Finance"
+    }
+  ]
+}

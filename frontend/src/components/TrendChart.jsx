@@ -10,19 +10,20 @@ import {
 } from "recharts";
 
 import { DIMENSIONS } from "../lib/dimensions.js";
-
-const OPTIONS = [
-  { key: "total_score", label: "總分" },
-  ...DIMENSIONS.map((dimension) => ({
-    key: dimension.key,
-    label: dimension.label,
-  })),
-  { key: "data_completeness", label: "資料完整度" },
-];
+import { useI18n } from "../lib/i18n.jsx";
 
 export default function TrendChart({ scores }) {
+  const { t } = useI18n();
   const [metric, setMetric] = useState("total_score");
-  const activeOption = OPTIONS.find((option) => option.key === metric) ?? OPTIONS[0];
+  const options = [
+    { key: "total_score", label: t("dimension.total") },
+    ...DIMENSIONS.map((dimension) => ({
+      key: dimension.key,
+      label: t(`dimension.${dimension.key}`),
+    })),
+    { key: "data_completeness", label: t("common.dataCompleteness") },
+  ];
+  const activeOption = options.find((option) => option.key === metric) ?? options[0];
 
   const data = [...(scores ?? [])]
     .sort((a, b) => a.fiscal_year - b.fiscal_year)
@@ -35,13 +36,13 @@ export default function TrendChart({ scores }) {
     <div>
       <div className="mb-3 flex justify-end">
         <label className="text-sm text-slate-600 dark:text-slate-300">
-          指標
+          {t("common.metric")}
           <select
             value={metric}
             onChange={(event) => setMetric(event.target.value)}
             className="ml-2 rounded-lg border border-slate-300 bg-white px-2 py-1 text-sm text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
           >
-            {OPTIONS.map((option) => (
+            {options.map((option) => (
               <option key={option.key} value={option.key}>
                 {option.label}
               </option>

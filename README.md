@@ -3,8 +3,10 @@
 以「長期價值投資」為核心的企業財務評估網站：九大維度評分、財報文字盒、市場與宏觀數據，以及 AI 分析流水線的資料契約。
 
 > ⚠️ 初始 5 家企業為 `data/seed.json` 的**範例資料**；2026-12-30 新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司），整理於 `data/seed-2026-12-30.json`；同日新增美股第一批 24 家與第二批 44 家（含 ADR；CL 已於首批收錄；KO 補 FY2025），分別整理於 `data/seed-us-2026-12-30.json` 與 `data/seed-us-batch2-2026-12-30.json`；同日再新增港股、日股與新加坡股共 42 檔（含 2 檔 ETF），整理於 `data/seed-asia-2026-12-30.json`。全部僅供研究參考，不構成投資建議。
+>
+> 宏觀與市場歷史資料（2010–2026）以 FRED、AkShare、Shiller、Yahoo Finance 整理；部分序列期間較短，來源與限制見 [docs/macro-data-sources.md](docs/macro-data-sources.md)。
 
-**目前進度：Stage 0–2 MVP** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
+**目前進度：Stage 0–2 MVP + 宏觀／市場歷史與雙語介面** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
 
 ![首頁 Dashboard](docs/screenshots/dashboard-light.png)
 
@@ -13,22 +15,26 @@
 ## 已完成功能
 
 - **已收錄標的**：123 個（121 家企業 + 2 檔 ETF；初始 5 家 + 8 家港股／中資 + 68 家新增美股 + 42 檔港股／日股／新加坡股）
-  - 港股（17 檔，含 ETF）：9988.HK、1810.HK、0956.HK、3668.HK、0981.HK、3419.HK、6823.HK、0388.HK、1038.HK、0006.HK、2899.HK、1919.HK、0941.HK、0002.HK、0883.HK、1088.HK、0316.HK
-  - 日股（14 檔，含 ETF）：8058.T、4452.T、8053.T、9983.T、6324.T、6981.T、9101.T、8750.T、2854.T、4689.T、6301.T、8001.T、8002.T、8031.T
-  - 新加坡股（11 檔）：558.SI、O39.SI、S68.SI、D05.SI、S63.SI、U96.SI、K6S.SI、S19.SI、U11.SI、Z74.SI、D01.SI
+  - 初始 5 家：AAPL、MSFT、KO、JNJ、0700.HK
+  - 2026-12-30 港股／中資 8 家：2628.HK、1211.HK、600598.SS、002223.SZ、0016.HK、0005.HK、0576.HK、0066.HK
+  - 港股（亞洲批次 17 檔，含 ETF）：9988.HK、1810.HK、0956.HK、3668.HK、0981.HK、3419.HK、6823.HK、0388.HK、1038.HK、0006.HK、2899.HK、1919.HK、0941.HK、0002.HK、0883.HK、1088.HK、0316.HK
+  - 日股（亞洲批次 14 檔，含 ETF）：8058.T、4452.T、8053.T、9983.T、6324.T、6981.T、9101.T、8750.T、2854.T、4689.T、6301.T、8001.T、8002.T、8031.T
+  - 新加坡股（亞洲批次 11 檔）：558.SI、O39.SI、S68.SI、D05.SI、S63.SI、U96.SI、K6S.SI、S19.SI、U11.SI、Z74.SI、D01.SI
   - 美股第一批（24 家）：LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM（KO 補 FY2025）
   - 美股第二批（44 家）：SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL
-- **資料總量**：123 個標的、248 筆評分、129 份財報文字盒、10 份已發布分析
+- **資料總量**：123 個標的、248 筆評分、129 份財報文字盒、10 份已發布分析、10,140 筆宏觀歷史資料（80 個指標組）、1,015 筆市場指數月線
 - **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
 - **企業 Dashboard**：總分與結論、九大維度雷達圖、年度趨勢（可切換指標）、最新分析稿、估值區間、關鍵指標
 - **財報數據頁**：TXT 偽代碼盒（深色、等寬、複製按鈕、字元數與 SHA-256）、MD 分析稿切換
-- **市場與宏觀頁**：市場指數卡、宏觀指標卡、可切換的時間序列圖
-- **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、版本資訊
-- **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約
-- **測試**：23 個後端測試（API、Schema、評分計算）
+- **市場與宏觀頁**：市場指數卡、80 個宏觀指標組（地區 / 類別 / 搜尋篩選）、10 年以上時間序列圖、最新值與資料來源
+- **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、繁體中文 / English 語言切換、版本資訊
+- **雙語介面**：頁首 `EN` / `中` 切換與設定頁語言選項；導覽、表格、圖表、按鈕、空狀態與錯誤訊息皆支援繁體中文 / English；香港與中國企業提供英文名稱；財報文字盒與分析內容保留原文。
+- **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約、宏觀資料 `category` 欄位與舊資料庫遷移
+- **測試**：24 個後端測試（API、Schema、評分計算、宏觀與市場歷史）
 
 ## 更新紀錄
 
+- **2026-12-30**：新增 2010–2026 年宏觀與市場歷史資料：10,140 筆宏觀（80 個指標組）、1,015 筆市場指數月線；`macro_data` 新增 `category` 欄位與舊資料庫遷移；市場與宏觀頁加入地區 / 類別 / 搜尋篩選與 10 年以上時間序列。新增繁體中文 / English 介面切換（頁首與設定頁），UI 標籤、錯誤訊息與香港 / 中國企業英文名稱均已翻譯；財報與分析內容保留原文。測試增至 24 個。資料來源與限制見 `docs/macro-data-sources.md`。
 - **2026-12-30**：新增 24 家美股（LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM）與 KO FY2025；新增 49 筆評分與 25 份財報文字盒，首頁長條圖改為分數區間分佈圖。
 - **2026-12-30**：新增第二批 44 家美股（SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL；CL 已於首批收錄）；新增 88 筆評分與 44 份財報文字盒；同時修正負債／權益比評分門檻方向並重新產生兩批美股評分。
 - **2026-12-30**：新增港股、日股與新加坡股共 42 檔（40 家企業 + 2 檔 ETF：3419.HK、2854.T），新增 80 筆評分與 42 份財報文字盒；重複的 03419、6981 已去重，039 對應 O39.SI，09988 以 9988.HK 收錄。
@@ -55,6 +61,7 @@ uvicorn app.main:app --reload --port 8002
 - Swagger 文件：<http://127.0.0.1:8002/docs>
 - 資料庫：`data/value_lens.db`（已加入 `.gitignore`）
 - 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json` 與 `data/seed-*.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
+- 本次新增宏觀 / 市場歷史與 `macro_data.category` 欄位；若你的資料庫是舊版，請重新執行 `python -m app.seed --reset` 以匯入新資料。
 
 ### 2. 啟動前端
 
@@ -111,7 +118,7 @@ value-lens/
 │   │   ├── pages/           # Dashboard / Company / Financials / Market / Settings
 │   │   ├── components/      # CodeBox / ScoreRadar / TrendChart / Layout…
 │   │   ├── api/             # fetch client 與 useApi hook
-│   │   └── lib/             # 格式化、維度定義、主題
+│   │   └── lib/             # 格式化、維度定義、主題、i18n、名稱對照
 │   └── package.json
 ├── data/
 │   ├── seed.json            # 初始 5 家企業範例資料
@@ -119,11 +126,14 @@ value-lens/
 │   ├── seed-us-2026-12-30.json # 2026-12-30 第一批 24 家美股與 KO FY2025
 │   ├── seed-us-batch2-2026-12-30.json # 2026-12-30 第二批 44 家美股
 │   ├── seed-asia-2026-12-30.json # 2026-12-30 港股、日股、新加坡股
+│   ├── seed-macro-2026-12-30.json # 2026-12-30 宏觀歷史資料（2010–2026）
+│   ├── seed-market-2026-12-30.json # 2026-12-30 市場指數月線（2010–2026）
 │   └── financials/          # 財報摘要與美股／亞洲年度資料來源
 ├── schemas/
 │   └── analysis.schema.json # LLM 輸出契約
 ├── docs/
 │   ├── plan.md              # 原始計劃書 v1.0
+│   ├── macro-data-sources.md # 宏觀／市場歷史資料來源與限制
 │   └── reference/fin-metric-algorithms.md
 └── pipeline/                # Stage 5 預留
 ```
@@ -157,8 +167,8 @@ value-lens/
 | GET | `/api/companies/{ticker}/analyses` | 已發布分析稿 |
 | GET | `/api/companies/{ticker}/financials` | 財報清單（不含內容） |
 | GET | `/api/companies/{ticker}/financials/{year}/{period}` | 單份財報文字盒；可用 `source` 篩選 |
-| GET | `/api/macro` | 宏觀數據；可用 `region`、`indicator` 篩選 |
-| GET | `/api/market` | 市場數據 |
+| GET | `/api/macro` | 宏觀數據；可用 `region`、`indicator` 篩選；回傳 `category` 與歷史序列 |
+| GET | `/api/market` | 市場數據（含月線歷史） |
 | GET | `/api/dashboard/summary` | 首頁摘要、Top / Bottom、完整度警告、權重 |
 | GET | `/api/export` | 公開資料全量匯出（設定頁備份用） |
 | GET | `/api/agent/schema` | 目前的分析 JSON Schema |
@@ -166,7 +176,7 @@ value-lens/
 錯誤格式統一為：
 
 ```json
-{ "error": { "code": "company_not_found", "message": "找不到企業 NOPE", "details": {} } }
+{ "error": { "code": "company_not_found", "message": "找不到企業 NOPE", "details": { "ticker": "NOPE" } } }
 ```
 
 ## 與計劃書的差異 / 實作備註
@@ -181,12 +191,18 @@ value-lens/
 - **2026-12-30 資料更新（美股第一批）**：新增 24 家美股企業與 KO FY2025，共 49 筆兩年度初步評分與 25 份財報文字盒；年度財務數據與市場估值取自 Yahoo Finance，來源快照存於 `data/financials/us-2026-12-30-source.json`。這批資料同樣未產生 LLM 分析，評分為機械化初步評分，並非完整投資分析。
 - **2026-12-30 資料更新（美股第二批）**：新增 44 家美股企業（含 ADR；CL 已於首批收錄），共 88 筆兩年度初步評分與 44 份財報文字盒；來源快照存於 `data/financials/us-batch2-2026-12-30-source.json`。ADR 財務數字以申報幣別列示，股價與市值以交易幣別列示；市帳率按整理時點匯率換算。
 - **2026-12-30 資料更新（港股／日股／新加坡股）**：新增 42 檔（40 家企業 + 2 檔 ETF），共 80 筆兩年度初步評分與 42 份財報文字盒；來源快照存於 `data/financials/asia-2026-12-30-source.json`。港股以 4 位數代號 + `.HK` 顯示（如 09988→9988.HK、01810→1810.HK），日股為 `.T`，新加坡股為 `.SI`。ETF 僅列市場資料，不提供公司九大維度評分。
+- **宏觀與市場歷史**：以 FRED、AkShare、Shiller 與 Yahoo Finance 整理 2010–2026 年資料；`macro_data` 新增 `category`（growth / inflation / rates / liquidity / credit / valuation / sentiment）。80 個指標組與 1,015 筆市場月線。部分序列較短（例如美國高收益債 OAS 僅 2023-12 起、Shiller 估值至 2024 年、中國北向資金至 2024-08），完整來源與限制見 [docs/macro-data-sources.md](docs/macro-data-sources.md)。
+- **主要寬基指數估值**：S&P 500 與 CSI 300 有歷史 PE / PB（或 CAPE）與 10 年分位；香港、日本、新加坡與美國 NASDAQ 100 為 2026-12-30 最新快照。中國企業 ROE 以 CSI 300 隱含 ROE（PB/PE）呈現。
+- **信用利差**：美國以 Baa 與高收益債 OAS 呈現；中國沒有可直接取得的 10 年以上高收益債利差，改以 CSI 300 股債利差作為股票風險溢價參考。
+- **換手率與北向資金**：換手率以成交量相對 1 年平均作為代理；北向資金為月度淨買入與 3 個月滾動加總。
+- **英語介面**：頁首與設定頁可切換繁體中文 / English；UI 標籤與錯誤訊息雙語化，香港與中國企業有英文顯示名稱。財報文字盒、分析稿與部分資料名稱保留原文；API 錯誤訊息的 `message` 仍為中文，前端依 `code` 轉為當前語言。
+- **市場指數歷史**：SPX、HSI、IXIC、DJI、SSEC 的月線自 2010 年起，最新至 2026-11-30。
 
 ## Roadmap
 
 - [x] Stage 0：repo 結構、JSON Schema、資料表設計
 - [x] Stage 1：FastAPI、SQLite、公開讀取 API（Admin 認證移至 Stage 3）
-- [x] Stage 2：React 前端（首頁、企業、財報、市場宏觀、設定）
+- [x] Stage 2：React 前端（首頁、企業、財報、市場宏觀、設定、雙語介面）
 - [ ] Stage 3：Admin 登入、企業 / 財報 / 評分 CRUD、草稿審核、審計紀錄、匯入
 - [ ] Stage 4：設定頁匯入預覽、清除紀錄（含快照）
 - [ ] Stage 5：Python + LLM 分析流水線、排程
@@ -210,3 +226,4 @@ git push -u origin main
 - [金融指標公式與演算法](docs/reference/fin-metric-algorithms.md)
 - [分析 JSON Schema](schemas/analysis.schema.json)
 - [財報關鍵數據來源](data/financials/README.md)
+- [宏觀與市場歷史資料來源](docs/macro-data-sources.md)

@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import { Link, NavLink, Outlet } from "react-router-dom";
 
 import { useTheme } from "../lib/theme.js";
+import { useI18n } from "../lib/i18n.jsx";
 import { LoadingState } from "./PageFeedback.jsx";
 
 function navClass({ isActive }) {
@@ -66,6 +67,7 @@ function GearIcon() {
 
 export default function Layout() {
   const [theme, setTheme] = useTheme();
+  const { lang, setLang, t } = useI18n();
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
@@ -80,18 +82,27 @@ export default function Layout() {
 
           <nav className="ml-auto flex items-center gap-1">
             <NavLink to="/" end className={navClass}>
-              首頁
+              {t("nav.home")}
             </NavLink>
             <NavLink to="/market" className={navClass}>
-              市場與宏觀
+              {t("nav.market")}
             </NavLink>
           </nav>
 
           <button
             type="button"
+            onClick={() => setLang(lang === "zh" ? "en" : "zh")}
+            className="rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+            aria-label={t("nav.switchLanguage")}
+          >
+            {lang === "zh" ? "EN" : "中"}
+          </button>
+
+          <button
+            type="button"
             onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
             className="rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
-            aria-label={theme === "dark" ? "切換至淺色主題" : "切換至深色主題"}
+            aria-label={theme === "dark" ? t("nav.switchThemeLight") : t("nav.switchThemeDark")}
           >
             {theme === "dark" ? <SunIcon /> : <MoonIcon />}
           </button>
@@ -99,7 +110,7 @@ export default function Layout() {
           <Link
             to="/settings"
             className="rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
-            aria-label="設定"
+            aria-label={t("nav.settings")}
           >
             <GearIcon />
           </Link>
@@ -107,13 +118,13 @@ export default function Layout() {
       </header>
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:py-8">
-        <Suspense fallback={<LoadingState label="載入頁面中…" />}>
+        <Suspense fallback={<LoadingState label={t("common.loadingPage")} />}>
           <Outlet />
         </Suspense>
       </main>
 
       <footer className="border-t border-slate-200 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        ValueLens · 長期價值投資評估 · 目前顯示範例資料，非投資建議
+        {t("nav.footer")}
       </footer>
     </div>
   );

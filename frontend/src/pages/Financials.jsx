@@ -7,12 +7,16 @@ import Card from "../components/Card.jsx";
 import CodeBox from "../components/CodeBox.jsx";
 import { ErrorState, LoadingState } from "../components/PageFeedback.jsx";
 import { formatDateTime } from "../lib/format.js";
+import { apiErrorMessage, useI18n } from "../lib/i18n.jsx";
+import { companyDisplayName } from "../lib/names.js";
 
 function reportKey(report) {
   return `${report.fiscal_year}|${report.period}|${report.source}`;
 }
 
 export default function Financials() {
+  const { lang, t } = useI18n();
+  const locale = lang === "en" ? "en-US" : "zh-TW";
   const { ticker } = useParams();
   const navigate = useNavigate();
 
@@ -44,7 +48,7 @@ export default function Financials() {
   const contentApi = useApi(contentPath);
 
   if (reportsApi.loading && !reportsApi.data) {
-    return <LoadingState label="正在載入財報列表…" />;
+    return <LoadingState label={t("financials.loadingList")} />;
   }
 
   if (reportsApi.error && !reportsApi.data) {
@@ -54,10 +58,10 @@ export default function Financials() {
           to={`/company/${encodeURIComponent(ticker)}`}
           className="text-sm text-blue-600 hover:underline dark:text-blue-400"
         >
-          ← 返回企業概覽
+          {t("financials.back")}
         </Link>
         <div className="mt-4">
-          <ErrorState message={reportsApi.error.message} onRetry={reportsApi.reload} />
+          <ErrorState message={apiErrorMessage(reportsApi.error, t)} onRetry={reportsApi.reload} />
         </div>
       </div>
     );
@@ -69,20 +73,20 @@ export default function Financials() {
         to={`/company/${encodeURIComponent(ticker)}`}
         className="text-sm text-blue-600 hover:underline dark:text-blue-400"
       >
-        ← 返回企業概覽
+        {t("financials.back")}
       </Link>
 
       <div className="mb-6 mt-3">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">財報文字盒</h1>
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("financials.title")}</h1>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          以偽代碼盒展示財報 TXT，可一鍵複製；所有內容皆為已發布資料。
+          {t("financials.subtitle")}
         </p>
       </div>
 
       <Card>
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="text-sm text-slate-600 dark:text-slate-300">
-            企業
+            {t("financials.company")}
             <select
               value={ticker}
               onChange={(event) =>
@@ -92,7 +96,7 @@ export default function Financials() {
             >
               {(companiesApi.data?.items ?? []).map((company) => (
                 <option key={company.ticker} value={company.ticker}>
-                  {company.ticker} · {company.name}
+                  {company.ticker} · {companyDisplayName(company, lang)}
                 </option>
               ))}
               {!companiesApi.data?.items?.some((company) => company.ticker === ticker) && (
@@ -102,7 +106,7 @@ export default function Financials() {
           </label>
 
           <label className="text-sm text-slate-600 dark:text-slate-300">
-            財報年度 / 期間
+            {t("financials.yearPeriod")}
             <select
               value={selectedReport ? reportKey(selectedReport) : ""}
               onChange={(event) => setSelectedKey(event.target.value)}
@@ -118,7 +122,7 @@ export default function Financials() {
         </div>
         {!reports.length && (
           <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
-            此企業尚未有已發布的財報文字盒。
+            {t("financials.noReports")}
           </p>
         )}
       </Card>
@@ -134,7 +138,7 @@ export default function Financials() {
                 : "border border-slate-300 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
             }`}
           >
-            TXT 財報文字盒
+            {t("financials.txtTab")}
           </button>
           <button
             type="button"
@@ -145,7 +149,7 @@ export default function Financials() {
                 : "border border-slate-300 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
             }`}
           >
-            MD 分析稿
+            {t("financials.mdTab")}
           </button>
         </div>
       )}
@@ -153,33 +157,33 @@ export default function Financials() {
       {selectedReport && tab === "txt" && (
         <div className="mt-4">
           {contentApi.loading && !contentApi.data && (
-            <LoadingState label="正在載入財報文字盒…" />
+            <LoadingState label={t("financials.loadingContent")} />
           )}
           {contentApi.error && !contentApi.data && (
-            <ErrorState message={contentApi.error.message} onRetry={contentApi.reload} />
+            <ErrorState message={apiErrorMessage(contentApi.error, t)} onRetry={contentApi.reload} />
           )}
           {contentApi.data && (
             <>
               <CodeBox
                 filename={`${ticker}_${selectedReport.fiscal_year}_${selectedReport.period}.txt`}
                 content={contentApi.data.content_txt}
-                meta={`字元數 ${contentApi.data.char_count} · SHA-256 ${
+                meta={`${t("financials.chars", { count: contentApi.data.char_count })} · SHA-256 ${
                   contentApi.data.content_hash?.slice(0, 16) ?? "—"
                 }…`}
               />
               <Card className="mt-4">
                 <dl className="grid gap-3 text-sm sm:grid-cols-2">
                   <div>
-                    <dt className="text-xs text-slate-500 dark:text-slate-400">來源</dt>
+                    <dt className="text-xs text-slate-500 dark:text-slate-400">{t("financials.source")}</dt>
                     <dd className="mt-0.5">{contentApi.data.source}</dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-slate-500 dark:text-slate-400">最後更新</dt>
-                    <dd className="mt-0.5">{formatDateTime(contentApi.data.updated_at)}</dd>
+                    <dt className="text-xs text-slate-500 dark:text-slate-400">{t("financials.lastUpdated")}</dt>
+                    <dd className="mt-0.5">{formatDateTime(contentApi.data.updated_at, locale)}</dd>
                   </div>
                   <div className="sm:col-span-2">
                     <dt className="text-xs text-slate-500 dark:text-slate-400">
-                      完整內容 SHA-256
+                      {t("financials.fullHash")}
                     </dt>
                     <dd className="mt-0.5 break-all font-mono text-xs text-slate-600 dark:text-slate-300">
                       {contentApi.data.content_hash}
@@ -196,10 +200,14 @@ export default function Financials() {
         <div className="mt-4">
           {matchedAnalysis ? (
             <Card
-              title={`${matchedAnalysis.fiscal_year} ${matchedAnalysis.period} 分析稿`}
-              subtitle={`Schema ${matchedAnalysis.schema_version} · 發布於 ${formatDateTime(
-                matchedAnalysis.published_at,
-              )}`}
+              title={t("financials.analysisTitle", {
+                year: matchedAnalysis.fiscal_year,
+                period: matchedAnalysis.period,
+              })}
+              subtitle={t("financials.analysisPublished", {
+                version: matchedAnalysis.schema_version,
+                date: formatDateTime(matchedAnalysis.published_at, locale),
+              })}
             >
               <div className="md-content">
                 <ReactMarkdown>{matchedAnalysis.md_content}</ReactMarkdown>
@@ -208,7 +216,7 @@ export default function Financials() {
           ) : (
             <Card>
               <p className="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
-                此年度尚未有已發布的 MD 分析稿。
+                {t("financials.noMd")}
               </p>
             </Card>
           )}

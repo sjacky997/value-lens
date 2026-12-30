@@ -281,6 +281,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                     ),
                     "indicator": macro["indicator"],
                     "region": macro["region"],
+                    "category": macro.get("category"),
                     "value": macro["value"],
                     "unit": macro["unit"],
                     "as_of_date": macro["as_of_date"],
