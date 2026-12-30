@@ -197,6 +197,25 @@ def test_asia_companies_loaded(client):
     assert singapore.json()["company"]["currency"] == "SGD"
 
 
+def test_tencent_financial_history_loaded(client):
+    payload = client.get("/api/companies/0700.HK").json()
+    reports = payload["financial_reports"]
+    new_reports = [r for r in reports if "2016–2025" in r["source"]]
+    assert {r["fiscal_year"] for r in new_reports} == {2016, 2021, 2022, 2023, 2024, 2025}
+    assert reports[0]["fiscal_year"] == 2025
+    assert "2016–2025" in reports[0]["source"]
+    sources_2024 = [r["source"] for r in reports if r["fiscal_year"] == 2024]
+    assert "2016–2025" in sources_2024[0]
+    assert "年報（範例）" in sources_2024
+    report = client.get(
+        "/api/companies/0700.HK/financials/2025/FY",
+        params={"source": "2016–2025 年核心財務與關鍵運營數據報告（關鍵數據整理）"},
+    ).json()
+    assert "224,842" in report["content_txt"]
+    assert "微信及 WeChat 合併 MAU: 1,418 百萬" in report["content_txt"]
+    assert "2017–2020" in report["content_txt"]
+
+
 def test_etf_reference_entries(client):
     for ticker in ("3419.HK", "2854.T"):
         response = client.get(f"/api/companies/{ticker}")

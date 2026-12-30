@@ -193,7 +193,7 @@ def company_detail(ticker: str) -> dict[str, Any]:
                 SELECT id, fiscal_year, period, source, content_hash, file_path, published, updated_at
                 FROM financial_reports
                 WHERE company_id = ? AND published = 1
-                ORDER BY fiscal_year DESC, period DESC
+                ORDER BY fiscal_year DESC, period DESC, source
                 """,
                 (company["id"],),
             ).fetchall()
@@ -255,7 +255,7 @@ def company_financials(ticker: str) -> dict[str, Any]:
                 SELECT id, fiscal_year, period, source, content_hash, file_path, published, updated_at
                 FROM financial_reports
                 WHERE company_id = ? AND published = 1
-                ORDER BY fiscal_year DESC, period DESC
+                ORDER BY fiscal_year DESC, period DESC, source
                 """,
                 (company["id"],),
             ).fetchall()

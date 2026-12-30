@@ -4,6 +4,8 @@
 
 > ⚠️ 初始 5 家企業為 `data/seed.json` 的**範例資料**；2026-12-30 新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司），整理於 `data/seed-2026-12-30.json`；同日新增美股第一批 24 家與第二批 44 家（含 ADR；CL 已於首批收錄；KO 補 FY2025），分別整理於 `data/seed-us-2026-12-30.json` 與 `data/seed-us-batch2-2026-12-30.json`；同日再新增港股、日股與新加坡股共 42 檔（含 2 檔 ETF），整理於 `data/seed-asia-2026-12-30.json`。全部僅供研究參考，不構成投資建議。
 >
+> 其中騰訊控股（0700.HK）已補入 2016、2021–2025 年財報文字盒（由使用者提供的 DOCX 報告整理；附件沒有 2017–2020 年數據）；其 2022–2024 年評分與 2023–2024 年分析仍為初始範例資料，2025 年僅新增財報文字盒。
+>
 > 宏觀與市場歷史資料（2010–2026）以 FRED、AkShare、Shiller、Yahoo Finance 整理；部分序列期間較短，來源與限制見 [docs/macro-data-sources.md](docs/macro-data-sources.md)。
 
 **目前進度：Stage 0–2 MVP + 宏觀／市場歷史與雙語介面** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
@@ -22,7 +24,8 @@
   - 新加坡股（亞洲批次 11 檔）：558.SI、O39.SI、S68.SI、D05.SI、S63.SI、U96.SI、K6S.SI、S19.SI、U11.SI、Z74.SI、D01.SI
   - 美股第一批（24 家）：LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM（KO 補 FY2025）
   - 美股第二批（44 家）：SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL
-- **資料總量**：123 個標的、248 筆評分、129 份財報文字盒、10 份已發布分析、10,140 筆宏觀歷史資料（80 個指標組）、1,015 筆市場指數月線
+- **資料總量**：123 個標的、248 筆評分、135 份財報文字盒、10 份已發布分析、10,140 筆宏觀歷史資料（80 個指標組）、1,015 筆市場指數月線
+- **騰訊控股歷史財報**：補入 2016、2021–2025 年財報文字盒（6 份）；附件僅包含 2016、2021–2025 年數據，2017–2020 年未補造。
 - **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
 - **企業 Dashboard**：總分與結論、九大維度雷達圖、年度趨勢（可切換指標）、最新分析稿、估值區間、關鍵指標
 - **財報數據頁**：TXT 偽代碼盒（深色、等寬、複製按鈕、字元數與 SHA-256）、MD 分析稿切換
@@ -30,10 +33,11 @@
 - **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、繁體中文 / English 語言切換、版本資訊
 - **雙語介面**：頁首 `EN` / `中` 切換與設定頁語言選項；導覽、表格、圖表、按鈕、空狀態與錯誤訊息皆支援繁體中文 / English；香港與中國企業提供英文名稱；財報文字盒與分析內容保留原文。
 - **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約、宏觀資料 `category` 欄位與舊資料庫遷移
-- **測試**：24 個後端測試（API、Schema、評分計算、宏觀與市場歷史）
+- **測試**：25 個後端測試（API、Schema、評分計算、宏觀與市場歷史、騰訊歷史財報）
 
 ## 更新紀錄
 
+- **2026-12-30**：新增騰訊控股（0700.HK）2016、2021–2025 年財報文字盒（6 份），來源為使用者提供的 DOCX 報告；附件沒有 2017–2020 年數據，未補造。原有 2023/2024「年報（範例）」仍保留作為獨立來源，新的 2023/2024 報告已排在前面；2023/2024 已發布分析的文字未重寫，但來源 hash 已改指新報告。2025 年僅新增財報文字盒，未新增評分或分析。財報總數 129 → 135，測試 24 → 25。
 - **2026-12-30**：新增 2010–2026 年宏觀與市場歷史資料：10,140 筆宏觀（80 個指標組）、1,015 筆市場指數月線；`macro_data` 新增 `category` 欄位與舊資料庫遷移；市場與宏觀頁加入地區 / 類別 / 搜尋篩選與 10 年以上時間序列。新增繁體中文 / English 介面切換（頁首與設定頁），UI 標籤、錯誤訊息與香港 / 中國企業英文名稱均已翻譯；財報與分析內容保留原文。測試增至 24 個。資料來源與限制見 `docs/macro-data-sources.md`。
 - **2026-12-30**：新增 24 家美股（LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM）與 KO FY2025；新增 49 筆評分與 25 份財報文字盒，首頁長條圖改為分數區間分佈圖。
 - **2026-12-30**：新增第二批 44 家美股（SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL；CL 已於首批收錄）；新增 88 筆評分與 44 份財報文字盒；同時修正負債／權益比評分門檻方向並重新產生兩批美股評分。
@@ -61,7 +65,7 @@ uvicorn app.main:app --reload --port 8002
 - Swagger 文件：<http://127.0.0.1:8002/docs>
 - 資料庫：`data/value_lens.db`（已加入 `.gitignore`）
 - 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json` 與 `data/seed-*.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
-- 本次新增宏觀 / 市場歷史與 `macro_data.category` 欄位；若你的資料庫是舊版，請重新執行 `python -m app.seed --reset` 以匯入新資料。
+- 本次新增宏觀 / 市場歷史、騰訊 2016–2025 報告與 `macro_data.category` 欄位；若你的資料庫是舊版，請重新執行 `python -m app.seed --reset` 以匯入新資料。
 
 ### 2. 啟動前端
 
@@ -128,6 +132,7 @@ value-lens/
 │   ├── seed-asia-2026-12-30.json # 2026-12-30 港股、日股、新加坡股
 │   ├── seed-macro-2026-12-30.json # 2026-12-30 宏觀歷史資料（2010–2026）
 │   ├── seed-market-2026-12-30.json # 2026-12-30 市場指數月線（2010–2026）
+│   ├── seed-tencent-2016-2025-2026-12-30.json # 騰訊 2016、2021–2025 年財報文字盒
 │   └── financials/          # 財報摘要與美股／亞洲年度資料來源
 ├── schemas/
 │   └── analysis.schema.json # LLM 輸出契約
@@ -197,6 +202,7 @@ value-lens/
 - **換手率與北向資金**：換手率以成交量相對 1 年平均作為代理；北向資金為月度淨買入與 3 個月滾動加總。
 - **英語介面**：頁首與設定頁可切換繁體中文 / English；UI 標籤與錯誤訊息雙語化，香港與中國企業有英文顯示名稱。財報文字盒、分析稿與部分資料名稱保留原文；API 錯誤訊息的 `message` 仍為中文，前端依 `code` 轉為當前語言。
 - **市場指數歷史**：SPX、HSI、IXIC、DJI、SSEC 的月線自 2010 年起，最新至 2026-11-30。
+- **騰訊控股歷史財報**：2026-12-30 以使用者提供的 DOCX 報告新增 2016、2021–2025 年財報文字盒；附件無 2017–2020 年數據，未補造。原有 2023/2024「年報（範例）」仍保留，新報告排在前面；2025 年僅新增財報文字盒，未新增評分或分析。2023/2024 已發布分析的文字未重寫，但來源 hash 已改指新報告。
 
 ## Roadmap
 
