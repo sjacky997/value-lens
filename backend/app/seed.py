@@ -204,6 +204,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                 **{dimension: score[dimension] for dimension in DIMENSIONS},
                 "total_score": total,
                 "data_completeness": score["data_completeness"],
+                "data_completeness_note": score.get("data_completeness_note"),
                 "conclusion": score["conclusion"],
                 "published": 1 if score.get("published", True) else 0,
                 "updated_at": timestamp,

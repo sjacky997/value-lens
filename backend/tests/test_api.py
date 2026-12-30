@@ -220,6 +220,8 @@ def test_tencent_financial_history_loaded(client):
     assert {s["fiscal_year"] for s in scores} == {2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025}
     assert payload["latest_score"]["fiscal_year"] == 2025
     assert payload["latest_score"]["data_completeness"] == 95
+    assert "尚缺 5%" in payload["latest_score"]["data_completeness_note"]
+    assert "核數師報告" in payload["latest_score"]["data_completeness_note"]
     assert payload["latest_score"]["total_score"] == 85.2
     assert payload["latest_score"]["conclusion"] == "buy"
     assert payload["latest_analysis"]["fiscal_year"] == 2025

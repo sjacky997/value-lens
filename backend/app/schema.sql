@@ -81,6 +81,7 @@ CREATE TABLE IF NOT EXISTS scores (
     risk               REAL NOT NULL CHECK (risk BETWEEN 0 AND 100),
     total_score        REAL NOT NULL CHECK (total_score BETWEEN 0 AND 100),
     data_completeness  REAL NOT NULL CHECK (data_completeness BETWEEN 0 AND 100),
+    data_completeness_note TEXT,
     conclusion         TEXT NOT NULL CHECK (conclusion IN ('strong_buy', 'buy', 'hold', 'avoid')),
     published          INTEGER NOT NULL DEFAULT 0 CHECK (published IN (0, 1)),
     updated_at         TEXT NOT NULL,
