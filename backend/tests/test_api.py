@@ -109,6 +109,8 @@ def test_hkex_annual_reports_and_analysis(client):
     assert "香港交易所 2025 年報（PDF）" in {r["source"] for r in payload["financial_reports"]}
     assert not any("2016–2025 年度歷史財務數據" in r["source"] for r in payload["financial_reports"])
     assert payload["company"]["references"][0]["url"] == "https://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK"
+    for dim in ["moat", "management", "valuation", "transparency", "risk", "balance_sheet"]:
+        assert len({score[dim] for score in payload["scores"]}) > 1
 
 
 def test_company_detail(client):
