@@ -39,7 +39,7 @@ function SortHeader({ column, label, sortKey, sortDir, onSort, align = "right" }
   const active = sortKey === column;
   return (
     <th
-      className={`whitespace-nowrap px-3 py-2 text-xs font-medium text-slate-500 dark:text-slate-400 ${
+      className={`whitespace-nowrap px-2 py-2 text-xs font-medium text-slate-500 dark:text-slate-400 ${
         align === "left" ? "text-left" : "text-right"
       }`}
     >
@@ -333,7 +333,7 @@ export default function Dashboard() {
                   onSort={handleSort}
                   align="left"
                 />
-                <th className="whitespace-nowrap px-3 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
+                <th className="whitespace-nowrap px-2 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
                   市場 / 行業
                 </th>
                 {SCORE_COLUMNS.map((column) => (
@@ -346,7 +346,7 @@ export default function Dashboard() {
                     onSort={handleSort}
                   />
                 ))}
-                <th className="px-3 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
+                <th className="px-2 py-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400">
                   結論
                 </th>
               </tr>
@@ -357,7 +357,7 @@ export default function Dashboard() {
                   key={company.ticker}
                   className="border-t border-slate-100 transition hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800/50"
                 >
-                  <td className="whitespace-nowrap px-3 py-2.5">
+                  <td className="whitespace-nowrap px-2 py-2.5">
                     <Link
                       to={`/company/${encodeURIComponent(company.ticker)}`}
                       className="font-medium text-blue-600 hover:underline dark:text-blue-400"
@@ -368,13 +368,13 @@ export default function Dashboard() {
                       {company.name}
                     </div>
                   </td>
-                  <td className="whitespace-nowrap px-3 py-2.5 text-xs text-slate-600 dark:text-slate-300">
+                  <td className="max-w-[10rem] truncate whitespace-nowrap px-2 py-2.5 text-xs text-slate-600 dark:text-slate-300" title={`${company.market} · ${company.sector}`}>
                     {company.market} · {company.sector}
                   </td>
                   {SCORE_COLUMNS.map((column) => (
                     <td
                       key={column.key}
-                      className={`whitespace-nowrap px-3 py-2.5 text-right tabular-nums ${
+                      className={`whitespace-nowrap px-2 py-2.5 text-right tabular-nums ${
                         column.key === "total_score"
                           ? "font-semibold text-slate-900 dark:text-white"
                           : "text-slate-600 dark:text-slate-300"
@@ -386,7 +386,7 @@ export default function Dashboard() {
                       )}
                     </td>
                   ))}
-                  <td className="whitespace-nowrap px-3 py-2.5">
+                  <td className="whitespace-nowrap px-2 py-2.5">
                     <ConclusionBadge conclusion={company.latest_score?.conclusion} />
                   </td>
                 </tr>

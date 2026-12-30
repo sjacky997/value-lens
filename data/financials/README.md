@@ -21,3 +21,10 @@
 KO、LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM。
 
 這份快照用於 `data/seed-us-2026-12-30.json` 的財報文字盒與初步評分。資料為整理時點的第三方彙整數據，非公司原始年報；實際數字仍應以 SEC 申報文件與公司公告為準。
+
+## 美股年度資料第二批（2026-12-30）
+
+`us-batch2-2026-12-30-source.json` 涵蓋第二批 44 家美股企業：
+SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL。
+
+其中包含多檔 ADR 與非美國申報公司（如 TM、SIEGY、BAESY、RHHBY、TSM、BABA、FUTU、NTDOY、PBR.A、NDK 等）。來源 JSON 已記錄每檔實際抓取代號、申報幣別與整理時點匯率；`PBR.A` 使用 Yahoo 代號 `PBR-A`，`NDK` 使用東京證交所代號 `6779.T`。

@@ -22,9 +22,9 @@ def test_companies_include_latest_scores(client):
     response = client.get("/api/companies")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 37
+    assert payload["total"] == 81
     tickers = {item["ticker"] for item in payload["items"]}
-    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX"} <= tickers
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA"} <= tickers
     assert all(item["latest_score"] for item in payload["items"])
     totals = [item["latest_score"]["total_score"] for item in payload["items"]]
     assert totals == sorted(totals, reverse=True)
@@ -34,8 +34,8 @@ def test_dashboard_summary(client):
     response = client.get("/api/dashboard/summary")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total_companies"] == 37
-    assert payload["published_scores"] == 80
+    assert payload["total_companies"] == 81
+    assert payload["published_scores"] == 168
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 10
@@ -138,3 +138,23 @@ def test_ko_latest_year_added(client):
     payload = response.json()
     assert len(payload["scores"]) == 4
     assert payload["latest_score"]["fiscal_year"] == 2025
+
+def test_second_us_batch_loaded(client):
+    response = client.get("/api/companies/NVDA")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["company"]["name"] == "NVIDIA Corporation"
+    assert payload["latest_score"]["fiscal_year"] == 2026
+    report = client.get("/api/companies/NVDA/financials/2026/FY")
+    assert report.status_code == 200
+    assert "215,938" in report.json()["content_txt"]
+
+
+def test_adr_and_ndk_loaded(client):
+    pbr = client.get("/api/companies/PBR.A")
+    assert pbr.status_code == 200
+    assert pbr.json()["company"]["currency"] == "USD"
+    ndk = client.get("/api/companies/NDK")
+    assert ndk.status_code == 200
+    assert ndk.json()["company"]["currency"] == "JPY"
+    assert ndk.json()["latest_score"]["fiscal_year"] == 2026
