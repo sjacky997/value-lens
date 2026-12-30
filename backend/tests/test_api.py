@@ -54,7 +54,9 @@ def test_nongfu_annual_reports_and_references(client):
     assert len(payload["scores"]) == 6
     assert len(payload["financial_reports"]) == 6
     assert not any("2016–2025 年度歷史財務數據" in item["source"] for item in payload["financial_reports"])
-    assert "2016–2019 年上市前資料不納入" in payload["latest_score"]["data_completeness_note"]
+    assert payload["latest_score"]["data_completeness"] == 95
+    assert "尚缺 5%" in payload["latest_score"]["data_completeness_note"]
+    assert "2016–2019" not in payload["latest_score"]["data_completeness_note"]
     assert payload["latest_analysis"]["fiscal_year"] == 2025
     assert "2025 年收入 52,553 百萬元" in payload["latest_analysis"]["md_content"]
     assert "本內容由 AI 生成" in payload["latest_analysis"]["md_content"]

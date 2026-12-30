@@ -17,9 +17,9 @@
       "valuation": 65.0,
       "transparency": 78.0,
       "risk": 70.0,
-      "data_completeness": 85.0,
-      "data_completeness_note": "年度覆蓋（2020–2025）：農夫山泉於 2020-09-08 上市，2016–2019 年上市前資料不納入；2021–2025 年報與 2020 年中期報告（未經審核）已由公司 PDF 整合；2020 年年度評分以東方財富資料計算。缺少完整年報附註逐項明細、季度數據與部分營運指標。",
-      "data_completeness_note_en": "Year coverage (2020–2025): Nongfu Spring listed on 2020-09-08; pre-listing 2016–2019 data is excluded. The 2021–2025 annual reports and the 2020 interim report (unaudited) are sourced from the company PDFs; the 2020 annual score uses Eastmoney data. Full note-level annual-report detail, quarterly data and some operating metrics are missing.",
+      "data_completeness": 95,
+      "data_completeness_note": "資料完整度 95%：已覆蓋 2020–2025 年歷史評分、2021–2025 年報、2020 年中期報告、損益表、資產負債表、現金流量表與關鍵比率；2020 年年度評分以東方財富資料計算。尚缺 5%：完整年報附註與核數師報告（2%）、分部經營利潤與費用分攤（1.5%）、完整資產負債表與現金流量表逐項明細（1%）、季度數據（0.5%）。",
+      "data_completeness_note_en": "Data completeness 95%: covers 2020–2025 historical scores, the 2021–2025 annual reports, the 2020 interim report, income statement, balance sheet, cash flow and key ratios; the 2020 annual score uses Eastmoney data. The missing 5%: full annual-report notes and auditor's report (2%), segment operating profit and expense allocation (1.5%), full line-item balance sheet and cash flow detail (1%), quarterly data (0.5%).",
       "conclusion": "strong_buy",
       "published": true
     }
