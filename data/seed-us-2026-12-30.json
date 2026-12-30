@@ -890,42 +890,6 @@
       "published": true
     },
     {
-      "ticker": "SPCX",
-      "fiscal_year": 2025,
-      "period": "FY",
-      "profitability": 30,
-      "growth": 62,
-      "cashflow": 55,
-      "balance_sheet": 80,
-      "moat": 85,
-      "management": 80,
-      "valuation": 34,
-      "transparency": 86,
-      "risk": 62,
-      "data_completeness": 88,
-      "total_score": 61.6,
-      "conclusion": "avoid",
-      "published": true
-    },
-    {
-      "ticker": "SPCX",
-      "fiscal_year": 2024,
-      "period": "FY",
-      "profitability": 41,
-      "growth": 60,
-      "cashflow": 65,
-      "balance_sheet": 80,
-      "moat": 85,
-      "management": 80,
-      "valuation": 34,
-      "transparency": 86,
-      "risk": 62,
-      "data_completeness": 88,
-      "total_score": 64.5,
-      "conclusion": "avoid",
-      "published": true
-    },
-    {
       "ticker": "TSLA",
       "fiscal_year": 2025,
       "period": "FY",
@@ -1304,15 +1268,6 @@
       "published": true,
       "file_path": "data/financials/us-2026-12-30-source.json",
       "content_txt": "Tesla, Inc.（TSLA）2025 年度關鍵財務數據\n來源：Yahoo Finance 年度財務資料（整理）\n報告期：截至 2025-12-31 | 幣別：USD | 單位：百萬美元\n交易所：NASDAQ | 行業：Auto Manufacturers\n（本文字盒為年度財務數據摘要，非完整年報；僅供研究參考，不構成投資建議。）\n\n[損益]\n營業收入            94,827\n毛利                17,094\n營業利益            4,849\n淨利                3,794\n稀釋每股收益（美元） 1.08\n2024 年營業收入     97,690（2025 年同比 -2.9%）\n2024 年淨利         7,130（-46.8%）\n\n[資產負債]\n總資產              137,806\n總負債              54,941\n股東權益            82,137\n總債務              14,719\n現金及等價物        16,513\n\n[現金流]\n經營活動現金流      14,747\n資本支出            -8,527\n自由現金流          6,220\n\n[關鍵比率]\n毛利率 18.0% | 淨利率 4.0% | ROE 4.9%\n負債 / 權益 0.18x | 流動比率 2.16\n\n[市場估值參考（2026-12-30）]\n股價（美元） 384.24 | 市值（十億美元） 1,518.8\n市盈率（TTM） 422.2 | 預估市盈率 177.9 | 市帳率 17.0\n目前年化股息（美元） — | 股息率 0.0%\n52 週區間（美元） 297.38–463.12\n\n[備註]\n- 金額單位為百萬美元；每股與股價數據為美元。\n- 比率以期末資產負債表計算；股東權益極低或為負時，ROE 與負債比率可能失真。\n- 金融類企業之毛利率、自由現金流與流動比率可能不適用。\n- 市場估值為 2026-12-30 整理時點；資料來源為 Yahoo Finance。"
-    },
-    {
-      "ticker": "SPCX",
-      "fiscal_year": 2025,
-      "period": "FY",
-      "source": "Yahoo Finance 年度財務資料（整理）",
-      "published": true,
-      "file_path": "data/financials/us-2026-12-30-source.json",
-      "content_txt": "SpaceX（SPCX）2025 年度關鍵財務數據\n來源：Yahoo Finance 年度財務資料（整理）\n報告期：截至 2025-12-31 | 幣別：USD | 單位：百萬美元\n交易所：NASDAQ | 行業：Aerospace & Defense\n（本文字盒為年度財務數據摘要，非完整年報；僅供研究參考，不構成投資建議。）\n\n[損益]\n營業收入            18,674\n毛利                9,223\n營業利益            -2,064\n淨利                -4,937\n稀釋每股收益（美元） -0.51\n2024 年營業收入     14,015（2025 年同比 +33.2%）\n2024 年淨利         21（轉虧）\n\n[資產負債]\n總資產              92,079\n總負債              50,754\n股東權益            41,325\n總債務              23,318\n現金及等價物        24,747\n\n[現金流]\n經營活動現金流      6,785\n資本支出            -20,906\n自由現金流          -14,121\n\n[關鍵比率]\n毛利率 49.4% | 淨利率 -26.4% | ROE -14.7%\n負債 / 權益 0.56x | 流動比率 1.45\n\n[市場估值參考（2026-12-30）]\n股價（美元） 154.50 | 市值（十億美元） 2,098.3\n市盈率（TTM） 671.7 | 預估市盈率 46.9 | 市帳率 11.9\n目前年化股息（美元） — | 股息率 0.0%\n52 週區間（美元） 104.83–225.64\n\n[備註]\n- 金額單位為百萬美元；每股與股價數據為美元。\n- 比率以期末資產負債表計算；股東權益極低或為負時，ROE 與負債比率可能失真。\n- 金融類企業之毛利率、自由現金流與流動比率可能不適用。\n- 市場估值為 2026-12-30 整理時點；資料來源為 Yahoo Finance。"
     },
     {
       "ticker": "WMT",

@@ -25,7 +25,7 @@ def test_companies_include_latest_scores(client):
     assert payload["total"] == 166
     tickers = {item["ticker"] for item in payload["items"]}
     assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA", "9988.HK", "0388.HK", "8058.T", "D05.SI", "3419.HK", "2854.T", "0178.HK", "0823.HK", "8306.T"} <= tickers
-    assert all(item["latest_score"] for item in payload["items"] if item["sector"] != "ETF")
+    assert all(item["latest_score"] for item in payload["items"] if item["sector"] != "ETF" and item["ticker"] != "SPCX")
     assert sum(1 for item in payload["items"] if item["sector"] == "ETF") == 2
     totals = [item["latest_score"]["total_score"] for item in payload["items"] if item["latest_score"]]
     assert totals == sorted(totals, reverse=True)
@@ -36,7 +36,7 @@ def test_dashboard_summary(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["total_companies"] == 166
-    assert payload["published_scores"] == 1352
+    assert payload["published_scores"] == 1311
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 12
@@ -51,9 +51,10 @@ def test_nongfu_annual_reports_and_references(client):
     payload = client.get("/api/companies/9633.HK").json()
     assert len(payload["company"]["references"]) == 1
     assert payload["company"]["references"][0]["url"] == "https://www.nongfuspring.com/hk/financialinfo.html"
+    assert len(payload["scores"]) == 6
     assert len(payload["financial_reports"]) == 6
     assert not any("2016–2025 年度歷史財務數據" in item["source"] for item in payload["financial_reports"])
-    assert "2016–2019 年年度報告未提供" in payload["latest_score"]["data_completeness_note"]
+    assert "2016–2019 年上市前資料不納入" in payload["latest_score"]["data_completeness_note"]
     assert payload["latest_analysis"]["fiscal_year"] == 2025
     assert "2025 年收入 52,553 百萬元" in payload["latest_analysis"]["md_content"]
     assert "本內容由 AI 生成" in payload["latest_analysis"]["md_content"]
