@@ -22,9 +22,9 @@ def test_companies_include_latest_scores(client):
     response = client.get("/api/companies")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 5
+    assert payload["total"] == 13
     tickers = {item["ticker"] for item in payload["items"]}
-    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK"} <= tickers
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK"} <= tickers
     assert all(item["latest_score"] for item in payload["items"])
     totals = [item["latest_score"]["total_score"] for item in payload["items"]]
     assert totals == sorted(totals, reverse=True)
@@ -34,11 +34,11 @@ def test_dashboard_summary(client):
     response = client.get("/api/dashboard/summary")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total_companies"] == 5
-    assert payload["published_scores"] == 15
+    assert payload["total_companies"] == 13
+    assert payload["published_scores"] == 31
     assert len(payload["top"]) == 3
-    # 5 家企業時，Bottom 榜排除 Top 3 後仍有 2 家
-    assert len(payload["bottom"]) == 2
+    assert len(payload["bottom"]) == 3
+    assert payload["published_analyses"] == 10
     top_tickers = {item["ticker"] for item in payload["top"]}
     bottom_tickers = {item["ticker"] for item in payload["bottom"]}
     assert top_tickers.isdisjoint(bottom_tickers)
@@ -95,3 +95,26 @@ def test_agent_schema_endpoint(client):
     payload = client.get("/api/agent/schema").json()
     assert payload["$schema"].startswith("https://json-schema.org/")
     assert "scores" in payload["properties"]
+
+def test_new_company_data_loaded(client):
+    response = client.get("/api/companies/1211.HK")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["company"]["name"] == "比亞迪股份"
+    assert len(payload["scores"]) == 2
+    assert payload["latest_score"]["fiscal_year"] == 2025
+    report = client.get("/api/companies/1211.HK/financials/2025/FY")
+    assert report.status_code == 200
+    assert "803,964,958" in report.json()["content_txt"]
+    assert report.json()["file_path"].endswith("1211.HK_2025_FY_source.txt")
+
+
+def test_financial_company_report_loaded(client):
+    response = client.get("/api/companies/0005.HK")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["latest_score"]["fiscal_year"] == 2025
+    assert len(payload["scores"]) == 2
+    report = client.get("/api/companies/0005.HK/financials/2025/FY")
+    assert report.status_code == 200
+    assert "3,233,034" in report.json()["content_txt"]

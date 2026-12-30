@@ -100,7 +100,13 @@ export default function CompanyDashboard() {
         <StatCard
           label="投資結論"
           value={<ConclusionBadge conclusion={latest?.conclusion} />}
-          hint={latest ? `${latest.fiscal_year} ${latest.period} 已發布` : "尚未發布"}
+          hint={
+            latest
+              ? analysis
+                ? `${latest.fiscal_year} ${latest.period} 已發布`
+                : "評分已發布；分析待補"
+              : "尚未發布"
+          }
         />
         <StatCard
           label="資料完整度"
@@ -114,7 +120,7 @@ export default function CompanyDashboard() {
               ? `${Math.round(structured.llm_confidence * 100)}%`
               : "—"
           }
-          hint="LLM 自評信心"
+          hint={analysis ? "LLM 自評信心" : "尚無已發布分析"}
         />
       </div>
 
@@ -145,9 +151,17 @@ export default function CompanyDashboard() {
               <ReactMarkdown>{analysis.md_content}</ReactMarkdown>
             </div>
           ) : (
-            <p className="py-12 text-center text-sm text-slate-500 dark:text-slate-400">
-              此企業尚未有已發布的 LLM 分析
-            </p>
+            <div className="py-12 text-center">
+              <p className="text-sm text-slate-500 dark:text-slate-400">
+                此企業尚未有已發布的 LLM 分析；目前顯示的是已整理的財報關鍵數據與初步評分。
+              </p>
+              <Link
+                to={`/company/${encodeURIComponent(company.ticker)}/financials`}
+                className="mt-4 inline-flex items-center rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                查看財報關鍵數據
+              </Link>
+            </div>
           )}
         </Card>
 

@@ -20,7 +20,8 @@ from . import db
 from .scoring import DIMENSIONS, DIMENSION_LABELS, compute_total_score
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-SEED_PATH = REPO_ROOT / "data" / "seed.json"
+SEED_DIR = REPO_ROOT / "data"
+SEED_PATH = SEED_DIR / "seed.json"
 
 
 def _slug(value: str) -> str:
@@ -97,9 +98,31 @@ def _build_md(item: dict[str, Any], score: dict[str, Any], source_hash: str) -> 
     return "\n".join(lines)
 
 
-def load_seed_data(path: str | Path | None = None) -> dict[str, list[dict[str, Any]]]:
-    with open(path or SEED_PATH, encoding="utf-8") as handle:
+def _read_seed_file(path: str | Path) -> dict[str, Any]:
+    with open(path, encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def load_seed_data(path: str | Path | None = None) -> dict[str, list[dict[str, Any]]]:
+    """載入 seed.json，並合併 data/seed-*.json 的增量資料。"""
+    if path is not None:
+        return _read_seed_file(path)
+
+    merged: dict[str, list[dict[str, Any]]] = {
+        "companies": [],
+        "scores": [],
+        "financial_reports": [],
+        "analyses": [],
+        "macro": [],
+        "market": [],
+    }
+    for seed_path in [SEED_PATH, *sorted(SEED_DIR.glob("seed-*.json"))]:
+        if not seed_path.exists():
+            continue
+        data = _read_seed_file(seed_path)
+        for key in merged:
+            merged[key].extend(data.get(key, []))
+    return merged
 
 
 def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None = None) -> dict[str, int]:
@@ -159,7 +182,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                     "source": report["source"],
                     "content_txt": content,
                     "content_hash": content_hash,
-                    "file_path": None,
+                    "file_path": report.get("file_path"),
                     "published": 1 if report.get("published", True) else 0,
                     "created_at": timestamp,
                     "updated_at": timestamp,

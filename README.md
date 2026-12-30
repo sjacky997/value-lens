@@ -2,7 +2,7 @@
 
 以「長期價值投資」為核心的企業財務評估網站：九大維度評分、財報文字盒、市場與宏觀數據，以及 AI 分析流水線的資料契約。
 
-> ⚠️ 目前所有資料都是 `data/seed.json` 內的**範例資料**，只用來驗證畫面與流程，不構成投資建議。
+> ⚠️ 初始 5 家企業為 `data/seed.json` 的**範例資料**；2026-12-30 新增 8 家企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司），資料來自使用者提供的財報摘要，整理於 `data/seed-2026-12-30.json`。全部僅供研究參考，不構成投資建議。
 
 **目前進度：Stage 0–2 MVP** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
 
@@ -12,13 +12,14 @@
 
 ## 已完成功能
 
+- **已收錄企業**：13 家（5 家範例 + 8 家財報關鍵數據），每家含最新評分與兩年度評分
 - **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
 - **企業 Dashboard**：總分與結論、九大維度雷達圖、年度趨勢（可切換指標）、最新分析稿、估值區間、關鍵指標
 - **財報數據頁**：TXT 偽代碼盒（深色、等寬、複製按鈕、字元數與 SHA-256）、MD 分析稿切換
 - **市場與宏觀頁**：市場指數卡、宏觀指標卡、可切換的時間序列圖
 - **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、版本資訊
 - **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約
-- **測試**：15 個後端測試（API、Schema、評分計算）
+- **測試**：17 個後端測試（API、Schema、評分計算）
 
 ## 快速開始
 
@@ -38,7 +39,7 @@ uvicorn app.main:app --reload --port 8002
 - API：<http://127.0.0.1:8002>
 - Swagger 文件：<http://127.0.0.1:8002/docs>
 - 資料庫：`data/value_lens.db`（已加入 `.gitignore`）
-- 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
+- 若資料庫沒有企業資料，服務啟動時會自動匯入 `data/seed.json` 與 `data/seed-*.json`；設 `VALUE_LENS_AUTO_SEED=0` 可關閉。
 
 ### 2. 啟動前端
 
@@ -85,7 +86,7 @@ value-lens/
 │   │   ├── db.py            # SQLite 連線與初始化
 │   │   ├── schema.sql       # 資料表定義
 │   │   ├── scoring.py       # 九大維度權重與總分
-│   │   ├── seed.py          # 範例資料匯入 / MD 產生
+│   │   ├── seed.py          # 種子資料匯入 / MD 產生
 │   │   └── routes/public.py # 公開唯讀 API
 │   ├── tests/
 │   ├── requirements.txt
@@ -98,7 +99,9 @@ value-lens/
 │   │   └── lib/             # 格式化、維度定義、主題
 │   └── package.json
 ├── data/
-│   └── seed.json            # 範例資料（5 家企業、15 筆評分、10 份財報與分析）
+│   ├── seed.json            # 初始 5 家企業範例資料
+│   ├── seed-2026-12-30.json # 2026-12-30 新增 8 家企業資料
+│   └── financials/          # 8 份財報摘要來源檔
 ├── schemas/
 │   └── analysis.schema.json # LLM 輸出契約
 ├── docs/
@@ -156,6 +159,7 @@ value-lens/
 - **SQLite 使用標準庫 `sqlite3`**：未引入 ORM，減少 MVP 依賴；後期可平移到 SQLAlchemy / Postgres。
 - **額外公開端點**：`/api/companies/{ticker}/analyses`、`/api/export`、`/api/agent/schema` 是為了支撐目前畫面與備份而新增，不在原計劃書的端點表內。
 - **草稿 / 發布分離**：公開 API 查詢一律加上 `published = 1`；`analysis_drafts`、`audit_logs` 不會出現在公開匯出。
+- **2026-12-30 資料更新**：新增 8 家企業、16 筆兩年度初步評分與 8 份財報文字盒；來源摘要存於 `data/financials/`。由於尚未取得市場價格資料，這 8 家暫未產生 LLM 分析與估值區間，`conclusion` 先設為 `hold`，待後續分析流程更新。
 
 ## Roadmap
 
@@ -184,3 +188,4 @@ git push -u origin main
 - [計劃書](docs/plan.md)
 - [金融指標公式與演算法](docs/reference/fin-metric-algorithms.md)
 - [分析 JSON Schema](schemas/analysis.schema.json)
+- [財報關鍵數據來源](data/financials/README.md)
