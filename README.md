@@ -22,6 +22,13 @@
 - **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約
 - **測試**：19 個後端測試（API、Schema、評分計算）
 
+## 更新紀錄
+
+- **2026-12-30**：新增 24 家美股（LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM）與 KO FY2025；新增 49 筆評分與 25 份財報文字盒，首頁長條圖改為分數區間分佈圖。
+- **2026-12-30**：新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司）；新增 16 筆評分與 8 份財報文字盒。
+- **2026-12-29**：後端預設埠改為 8002；Vite 開發伺服器改為綁定 `127.0.0.1`。
+- **2026-12-28**：完成 Stage 0–2 MVP（FastAPI + SQLite、React 前端、範例資料、JSON Schema）。
+
 ## 快速開始
 
 需求：Python 3.11+、Node.js 20+、npm。
