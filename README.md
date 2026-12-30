@@ -2,7 +2,7 @@
 
 以「長期價值投資」為核心的企業財務評估網站：九大維度評分、財報文字盒、市場與宏觀數據，以及 AI 分析流水線的資料契約。
 
-> ⚠️ 初始 5 家企業為 `data/seed.json` 的**範例資料**；2026-12-30 新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司），整理於 `data/seed-2026-12-30.json`；同日新增美股第一批 24 家與第二批 44 家（含 ADR；CL 已於首批收錄；KO 補 FY2025），分別整理於 `data/seed-us-2026-12-30.json` 與 `data/seed-us-batch2-2026-12-30.json`。全部僅供研究參考，不構成投資建議。
+> ⚠️ 初始 5 家企業為 `data/seed.json` 的**範例資料**；2026-12-30 新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司），整理於 `data/seed-2026-12-30.json`；同日新增美股第一批 24 家與第二批 44 家（含 ADR；CL 已於首批收錄；KO 補 FY2025），分別整理於 `data/seed-us-2026-12-30.json` 與 `data/seed-us-batch2-2026-12-30.json`；同日再新增港股、日股與新加坡股共 42 檔（含 2 檔 ETF），整理於 `data/seed-asia-2026-12-30.json`。全部僅供研究參考，不構成投資建議。
 
 **目前進度：Stage 0–2 MVP** — 公開唯讀網站已可跑。Admin 後台、寫入 API 與 Python + LLM pipeline 排在下一階段。
 
@@ -12,22 +12,26 @@
 
 ## 已完成功能
 
-- **已收錄企業**：81 家（初始 5 家 + 8 家港股／中資 + 68 家新增美股），每家含最新評分與兩年度評分
+- **已收錄標的**：123 個（121 家企業 + 2 檔 ETF；初始 5 家 + 8 家港股／中資 + 68 家新增美股 + 42 檔港股／日股／新加坡股）
+  - 港股（17 檔，含 ETF）：9988.HK、1810.HK、0956.HK、3668.HK、0981.HK、3419.HK、6823.HK、0388.HK、1038.HK、0006.HK、2899.HK、1919.HK、0941.HK、0002.HK、0883.HK、1088.HK、0316.HK
+  - 日股（14 檔，含 ETF）：8058.T、4452.T、8053.T、9983.T、6324.T、6981.T、9101.T、8750.T、2854.T、4689.T、6301.T、8001.T、8002.T、8031.T
+  - 新加坡股（11 檔）：558.SI、O39.SI、S68.SI、D05.SI、S63.SI、U96.SI、K6S.SI、S19.SI、U11.SI、Z74.SI、D01.SI
   - 美股第一批（24 家）：LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM（KO 補 FY2025）
   - 美股第二批（44 家）：SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL
-- **資料總量**：81 家企業、168 筆評分、87 份財報文字盒、10 份已發布分析
+- **資料總量**：123 個標的、248 筆評分、129 份財報文字盒、10 份已發布分析
 - **首頁 Dashboard**：摘要卡、Top / Bottom 企業、資料完整度警告、總分分佈圖、可排序 / 搜尋 / 行業篩選的評分表
 - **企業 Dashboard**：總分與結論、九大維度雷達圖、年度趨勢（可切換指標）、最新分析稿、估值區間、關鍵指標
 - **財報數據頁**：TXT 偽代碼盒（深色、等寬、複製按鈕、字元數與 SHA-256）、MD 分析稿切換
 - **市場與宏觀頁**：市場指數卡、宏觀指標卡、可切換的時間序列圖
 - **設定頁**：全量匯出 JSON（只含已發布資料）、深色 / 淺色主題、版本資訊
 - **後端**：FastAPI + SQLite、公開唯讀 API、統一錯誤格式、JSON Schema 契約
-- **測試**：21 個後端測試（API、Schema、評分計算）
+- **測試**：23 個後端測試（API、Schema、評分計算）
 
 ## 更新紀錄
 
 - **2026-12-30**：新增 24 家美股（LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM）與 KO FY2025；新增 49 筆評分與 25 份財報文字盒，首頁長條圖改為分數區間分佈圖。
 - **2026-12-30**：新增第二批 44 家美股（SHOP、DG、UNH、META、ADC、TM、CAT、SIEGY、DELL、PANW、AMD、WDC、ARM、PBR.A、ESLT、GILD、ABBV、LMT、NDK、ADP、IBKR、AWR、CME、BAESY、RHHBY、GE、NYT、TSM、CINF、IBM、MCD、QCOM、LOW、BAC、NVDA、NFLX、ORCL、BABA、FUTU、ADBE、UBER、AXP、NTDOY、GOOGL；CL 已於首批收錄）；新增 88 筆評分與 44 份財報文字盒；同時修正負債／權益比評分門檻方向並重新產生兩批美股評分。
+- **2026-12-30**：新增港股、日股與新加坡股共 42 檔（40 家企業 + 2 檔 ETF：3419.HK、2854.T），新增 80 筆評分與 42 份財報文字盒；重複的 03419、6981 已去重，039 對應 O39.SI，09988 以 9988.HK 收錄。
 - **2026-12-30**：新增 8 家港股／中資企業（中國人壽、比亞迪、北大荒、魚躍醫療、新鴻基地產、匯豐控股、浙江滬杭甬、港鐵公司）；新增 16 筆評分與 8 份財報文字盒。
 - **2026-12-29**：後端預設埠改為 8002；Vite 開發伺服器改為綁定 `127.0.0.1`。
 - **2026-12-28**：完成 Stage 0–2 MVP（FastAPI + SQLite、React 前端、範例資料、JSON Schema）。
@@ -114,7 +118,8 @@ value-lens/
 │   ├── seed-2026-12-30.json # 2026-12-30 新增 8 家企業資料
 │   ├── seed-us-2026-12-30.json # 2026-12-30 第一批 24 家美股與 KO FY2025
 │   ├── seed-us-batch2-2026-12-30.json # 2026-12-30 第二批 44 家美股
-│   └── financials/          # 財報摘要與美股年度資料來源
+│   ├── seed-asia-2026-12-30.json # 2026-12-30 港股、日股、新加坡股
+│   └── financials/          # 財報摘要與美股／亞洲年度資料來源
 ├── schemas/
 │   └── analysis.schema.json # LLM 輸出契約
 ├── docs/
@@ -175,6 +180,7 @@ value-lens/
 - **2026-12-30 資料更新（港股／中資）**：新增 8 家企業、16 筆兩年度初步評分與 8 份財報文字盒；來源摘要存於 `data/financials/`。由於尚未取得市場價格資料，這 8 家暫未產生 LLM 分析與估值區間，`conclusion` 先設為 `hold`，待後續分析流程更新。
 - **2026-12-30 資料更新（美股第一批）**：新增 24 家美股企業與 KO FY2025，共 49 筆兩年度初步評分與 25 份財報文字盒；年度財務數據與市場估值取自 Yahoo Finance，來源快照存於 `data/financials/us-2026-12-30-source.json`。這批資料同樣未產生 LLM 分析，評分為機械化初步評分，並非完整投資分析。
 - **2026-12-30 資料更新（美股第二批）**：新增 44 家美股企業（含 ADR；CL 已於首批收錄），共 88 筆兩年度初步評分與 44 份財報文字盒；來源快照存於 `data/financials/us-batch2-2026-12-30-source.json`。ADR 財務數字以申報幣別列示，股價與市值以交易幣別列示；市帳率按整理時點匯率換算。
+- **2026-12-30 資料更新（港股／日股／新加坡股）**：新增 42 檔（40 家企業 + 2 檔 ETF），共 80 筆兩年度初步評分與 42 份財報文字盒；來源快照存於 `data/financials/asia-2026-12-30-source.json`。港股以 4 位數代號 + `.HK` 顯示（如 09988→9988.HK、01810→1810.HK），日股為 `.T`，新加坡股為 `.SI`。ETF 僅列市場資料，不提供公司九大維度評分。
 
 ## Roadmap
 

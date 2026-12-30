@@ -22,11 +22,12 @@ def test_companies_include_latest_scores(client):
     response = client.get("/api/companies")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 81
+    assert payload["total"] == 123
     tickers = {item["ticker"] for item in payload["items"]}
-    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA"} <= tickers
-    assert all(item["latest_score"] for item in payload["items"])
-    totals = [item["latest_score"]["total_score"] for item in payload["items"]]
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX", "NVDA", "TSM", "PBR.A", "NDK", "GOOGL", "BABA", "9988.HK", "0388.HK", "8058.T", "D05.SI", "3419.HK", "2854.T"} <= tickers
+    assert all(item["latest_score"] for item in payload["items"] if item["sector"] != "ETF")
+    assert sum(1 for item in payload["items"] if item["sector"] == "ETF") == 2
+    totals = [item["latest_score"]["total_score"] for item in payload["items"] if item["latest_score"]]
     assert totals == sorted(totals, reverse=True)
 
 
@@ -34,8 +35,8 @@ def test_dashboard_summary(client):
     response = client.get("/api/dashboard/summary")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total_companies"] == 81
-    assert payload["published_scores"] == 168
+    assert payload["total_companies"] == 123
+    assert payload["published_scores"] == 248
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 10
@@ -158,3 +159,34 @@ def test_adr_and_ndk_loaded(client):
     assert ndk.status_code == 200
     assert ndk.json()["company"]["currency"] == "JPY"
     assert ndk.json()["latest_score"]["fiscal_year"] == 2026
+
+def test_asia_companies_loaded(client):
+    hkex = client.get("/api/companies/0388.HK")
+    assert hkex.status_code == 200
+    payload = hkex.json()
+    assert payload["company"]["name"] == "香港交易所"
+    assert payload["latest_score"]["fiscal_year"] == 2025
+    assert len(payload["scores"]) == 2
+    report = client.get("/api/companies/0388.HK/financials/2025/FY")
+    assert report.status_code == 200
+    assert "23,745" in report.json()["content_txt"]
+
+    japan = client.get("/api/companies/8058.T")
+    assert japan.status_code == 200
+    assert japan.json()["company"]["currency"] == "JPY"
+    assert japan.json()["latest_score"]["fiscal_year"] == 2026
+
+    singapore = client.get("/api/companies/D05.SI")
+    assert singapore.status_code == 200
+    assert singapore.json()["company"]["currency"] == "SGD"
+
+
+def test_etf_reference_entries(client):
+    for ticker in ("3419.HK", "2854.T"):
+        response = client.get(f"/api/companies/{ticker}")
+        assert response.status_code == 200
+        payload = response.json()
+        assert payload["company"]["sector"] == "ETF"
+        assert payload["latest_score"] is None
+        assert payload["scores"] == []
+        assert len(payload["financial_reports"]) == 1

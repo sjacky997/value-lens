@@ -110,7 +110,11 @@ export default function CompanyDashboard() {
         />
         <StatCard
           label="資料完整度"
-          value={`${formatScore(latest?.data_completeness)}%`}
+          value={
+            latest?.data_completeness != null
+              ? `${formatScore(latest.data_completeness)}%`
+              : "—"
+          }
           hint="低於 70 會在首頁警示"
         />
         <StatCard
