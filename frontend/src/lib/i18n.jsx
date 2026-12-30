@@ -176,6 +176,8 @@ const MESSAGES = {
     "financials.analysisPublished": "Schema {version} · 發布於 {date}",
     "financials.chars": "字元數 {count}",
     "financials.hashMeta": "SHA-256 {hash}…",
+    "financials.references": "References",
+    "financials.referencesSubtitle": "財報來源連結",
 
     "market.title": "市場與宏觀",
     "market.subtitle": "市場指數與宏觀指標的最新快照；點選宏觀指標卡片可查看時間序列。",
@@ -415,6 +417,8 @@ const MESSAGES = {
     "financials.analysisPublished": "Schema {version} · Published {date}",
     "financials.chars": "{count} characters",
     "financials.hashMeta": "SHA-256 {hash}…",
+    "financials.references": "References",
+    "financials.referencesSubtitle": "Financial report source links",
 
     "market.title": "Market & Macro",
     "market.subtitle": "Latest snapshots of market indices and macro indicators. Click a macro card to view its time series.",

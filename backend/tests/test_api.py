@@ -47,6 +47,27 @@ def test_dashboard_summary(client):
     assert not any(item["ticker"] == "0700.HK" for item in payload["completeness_warnings"])
 
 
+def test_nongfu_annual_reports_and_references(client):
+    payload = client.get("/api/companies/9633.HK").json()
+    assert payload["company"]["references"][0]["url"] == "https://www.nongfuspring.com/hk/financialinfo.html"
+    assert len(payload["financial_reports"]) == 11
+    assert "2021–2025 年報" in payload["latest_score"]["data_completeness_note"]
+
+    report = client.get(
+        "/api/companies/9633.HK/financials/2025/FY",
+        params={"source": "農夫山泉 2025 年報（PDF）"},
+    ).json()
+    assert "52,552,910" in report["content_txt"]
+    assert "15,868,274" in report["content_txt"]
+
+    interim = client.get(
+        "/api/companies/9633.HK/financials/2020/Q2",
+        params={"source": "農夫山泉 2020 年中期報告（PDF）"},
+    ).json()
+    assert "11,544,593" in interim["content_txt"]
+    assert "未經審核" in interim["content_txt"]
+
+
 def test_new_hk_jp_companies_loaded(client):
     hk = client.get("/api/companies/0178.HK").json()
     assert hk["company"]["name"] == "莎莎國際"

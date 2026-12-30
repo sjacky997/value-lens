@@ -28,6 +28,10 @@ export default function Financials() {
   const [tab, setTab] = useState("txt");
 
   const reports = reportsApi.data?.items ?? [];
+  const currentCompany = (companiesApi.data?.items ?? []).find(
+    (company) => company.ticker === ticker,
+  );
+  const references = currentCompany?.references ?? [];
   const selectedReport =
     reports.find((report) => reportKey(report) === selectedKey) ?? reports[0];
 
@@ -194,6 +198,25 @@ export default function Financials() {
             </>
           )}
         </div>
+      )}
+
+      {references.length > 0 && (
+        <Card className="mt-4" title={t("financials.references")} subtitle={t("financials.referencesSubtitle")}>
+          <ul className="space-y-2 text-sm">
+            {references.map((reference, index) => (
+              <li key={`${reference.url}-${index}`}>
+                <a
+                  href={reference.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-blue-600 hover:underline dark:text-blue-400"
+                >
+                  {lang === "en" ? reference.label_en || reference.label : reference.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Card>
       )}
 
       {selectedReport && tab === "md" && (

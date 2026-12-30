@@ -35,6 +35,12 @@ def _rows(rows: Any) -> list[dict[str, Any]]:
     return [dict(row) for row in rows]
 
 
+def _parse_company(company: dict[str, Any]) -> dict[str, Any]:
+    raw = company.pop("references_json", None)
+    company["references"] = json.loads(raw) if raw else []
+    return company
+
+
 def _company_or_404(conn: Any, ticker: str) -> dict[str, Any]:
     row = conn.execute("SELECT * FROM companies WHERE ticker = ?", (ticker,)).fetchone()
     if row is None:
@@ -44,7 +50,7 @@ def _company_or_404(conn: Any, ticker: str) -> dict[str, Any]:
             f"找不到企業 {ticker}",
             {"ticker": ticker},
         )
-    return dict(row)
+    return _parse_company(dict(row))
 
 
 def _latest_score(conn: Any, company_id: str) -> dict[str, Any] | None:
@@ -66,6 +72,7 @@ def _companies_with_latest(conn: Any) -> list[dict[str, Any]]:
     )
     items: list[dict[str, Any]] = []
     for company in companies:
+        company = _parse_company(company)
         company["latest_score"] = _latest_score(conn, company["id"])
         items.append(company)
     items.sort(

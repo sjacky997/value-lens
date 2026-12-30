@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS companies (
     sector      TEXT NOT NULL,
     currency    TEXT NOT NULL,
     status      TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'archived')),
+    references_json TEXT,
     created_at  TEXT NOT NULL,
     updated_at  TEXT NOT NULL
 );

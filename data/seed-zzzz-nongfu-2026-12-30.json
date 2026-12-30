@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "note": "農夫山泉 2021–2025 年報與 2020 年中期報告 PDF 整合；2021–2025 年度報告取代自動歷史報告。",
+    "retrieved_at": "2026-12-30"
+  },
+  "scores": [
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "profitability": 100.0,
+      "growth": 100.0,
+      "cashflow": 100.0,
+      "balance_sheet": 66.3,
+      "moat": 80.0,
+      "management": 75.0,
+      "valuation": 65.0,
+      "transparency": 78.0,
+      "risk": 70.0,
+      "data_completeness": 85.0,
+      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 2021–2025 年報與 2020 年中期報告已由公司 PDF 整合；2016–2020 年則以東方財富財報補齊；2020 年中期報告為未經審核。缺少完整年報附註逐項明細、季度數據與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The 2021–2025 annual reports and the 2020 interim report are sourced from the company PDFs; 2016–2020 data uses Eastmoney statements; the 2020 interim figures are unaudited. Full note-level annual-report detail, quarterly data and some operating metrics are missing.",
+      "conclusion": "strong_buy",
+      "published": true
+    }
+  ],
+  "financial_reports": [
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2020,
+      "period": "Q2",
+      "source": "農夫山泉 2020 年中期報告（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2020_interim_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2020 年中期報告文字盒\n來源：農夫山泉 2020 年中期報告（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n（未經審核；截至 2020 年 6 月 30 日止六個月）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 11,544,593\n銷售成本: (4,634,251)\n毛利: 6,910,342\n毛利率: 59.9%\n除稅前溢利: 3,795,295\n所得稅開支: (930,797)\n期內溢利: 2,864,498\n歸母淨利潤: 2,864,498\n每股基本盈利 (元): 0.27\n\n[資產負債表]\n總資產: 22,718,193\n總負債: 10,151,401\n總權益: 12,566,792\n現金及銀行結餘: 5,662,342\n\n[現金流量表]\n經營活動現金淨額: 4,504,242\n購買物業、廠房及設備: (1,270,725)\n購買無形資產: (3,327)\n自由現金流: 3,230,190\n\n[關鍵比率]\n毛利率: 59.9%\n淨利率: 24.8%\nROE: 22.8%\n總負債 / 總權益: 0.81\n流動比率: 0.90\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    },
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2021,
+      "period": "FY",
+      "source": "農夫山泉 2021 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2021 年報文字盒\n來源：農夫山泉 2021 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 29,696,406\n銷售成本: (12,040,188)\n毛利: 17,656,218\n毛利率: 59.5%\n除稅前溢利: 9,354,300\n所得稅開支: (2,192,506)\n年度溢利: 7,161,794\n歸母淨利潤: 7,161,794\n每股基本盈利 (元): 0.64\n\n[資產負債表]\n總資產: 32,896,096\n總負債: 12,154,462\n總權益: 20,741,634\n現金及銀行結餘: 14,783,577\n\n[現金流量表]\n經營活動現金淨額: 11,400,270\n購買物業、廠房及設備: (2,462,418)\n購買無形資產: (15,199)\n自由現金流: 8,922,653\n\n[關鍵比率]\n毛利率: 59.5%\n淨利率: 24.1%\nROE: 34.5%\n總負債 / 總權益: 0.59\n流動比率: 1.54\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    },
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "source": "農夫山泉 2022 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2022 年報文字盒\n來源：農夫山泉 2022 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 33,239,187\n銷售成本: (14,143,776)\n毛利: 19,095,411\n毛利率: 57.4%\n除稅前溢利: 11,050,332\n所得稅開支: (2,555,082)\n年度溢利: 8,495,250\n歸母淨利潤: 8,495,250\n每股基本盈利 (元): 0.76\n\n[資產負債表]\n總資產: 39,254,841\n總負債: 15,170,765\n總權益: 24,084,076\n現金及銀行結餘: 15,211,156\n\n[現金流量表]\n經營活動現金淨額: 12,041,510\n購買物業、廠房及設備: (4,193,347)\n購買無形資產: (1,720)\n自由現金流: 7,846,443\n\n[關鍵比率]\n毛利率: 57.4%\n淨利率: 25.6%\nROE: 35.3%\n總負債 / 總權益: 0.63\n流動比率: 1.26\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    },
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "農夫山泉 2023 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2023 年報文字盒\n來源：農夫山泉 2023 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 42,667,221\n銷售成本: (17,260,392)\n毛利: 25,406,829\n毛利率: 59.5%\n除稅前溢利: 15,688,202\n所得稅開支: (3,608,704)\n年度溢利: 12,079,498\n歸母淨利潤: 12,079,498\n每股基本盈利 (元): 1.07\n\n[資產負債表]\n總資產: 49,137,130\n總負債: 20,566,225\n總權益: 28,570,905\n現金及銀行結餘: 24,125,210\n\n[現金流量表]\n經營活動現金淨額: 17,304,937\n購買物業、廠房及設備: (4,714,113)\n購買無形資產: (27,776)\n自由現金流: 12,563,048\n\n[關鍵比率]\n毛利率: 59.5%\n淨利率: 28.3%\nROE: 42.3%\n總負債 / 總權益: 0.72\n流動比率: 1.43\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    },
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "農夫山泉 2024 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2024 年報文字盒\n來源：農夫山泉 2024 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 42,895,992\n銷售成本: (17,980,277)\n毛利: 24,915,715\n毛利率: 58.1%\n除稅前溢利: 15,787,858\n所得稅開支: (3,664,554)\n年度溢利: 12,123,304\n歸母淨利潤: 12,123,304\n每股基本盈利 (元): 1.078\n\n[資產負債表]\n總資產: 53,160,312\n總負債: 20,873,148\n總權益: 32,287,164\n現金及銀行結餘: 10,722,048\n\n[現金流量表]\n經營活動現金淨額: 11,022,144\n購買物業、廠房及設備: (6,405,992)\n購買無形資產: (8,633)\n自由現金流: 4,607,519\n\n[關鍵比率]\n毛利率: 58.1%\n淨利率: 28.3%\nROE: 37.5%\n總負債 / 總權益: 0.65\n流動比率: 0.95\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    },
+    {
+      "ticker": "9633.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "source": "農夫山泉 2025 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/9633.HK_2021-2025_annual_reports_source.md",
+      "content_txt": "農夫山泉股份有限公司（9633.HK）2025 年報文字盒\n來源：農夫山泉 2025 年報（PDF）\n幣別：CNY | 單位：人民幣千元（除另有註明）\n資料來源：使用者提供的農夫山泉年報／中期報告 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n營業收入: 52,552,910\n銷售成本: (20,744,806)\n毛利: 31,808,104\n毛利率: 60.5%\n除稅前溢利: 20,917,593\n所得稅開支: (5,049,319)\n年度溢利: 15,868,274\n歸母淨利潤: 15,868,274\n每股基本盈利 (元): 1.411\n\n[資產負債表]\n總資產: 65,169,128\n總負債: 25,699,148\n總權益: 39,469,980\n現金及銀行結餘: 11,177,574\n\n[現金流量表]\n經營活動現金淨額: 21,141,652\n購買物業、廠房及設備: (6,481,304)\n購買無形資產: (28,353)\n自由現金流: 14,631,995\n\n[關鍵比率]\n毛利率: 60.5%\n淨利率: 30.2%\nROE: 40.2%\n總負債 / 總權益: 0.65\n流動比率: 1.07\n\n[References]\nhttps://www.nongfuspring.com/hk/financialinfo.html\n"
+    }
+  ]
+}

@@ -210,6 +210,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                     "sector": company["sector"],
                     "currency": company["currency"],
                     "status": company.get("status", "active"),
+                    "references_json": json.dumps(company["references"], ensure_ascii=False) if company.get("references") else None,
                     "created_at": timestamp,
                     "updated_at": timestamp,
                 },

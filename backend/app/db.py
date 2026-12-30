@@ -67,6 +67,9 @@ def init_db(db_path: str | Path | None = None, reset: bool = False) -> None:
         columns = {row[1] for row in conn.execute("PRAGMA table_info(macro_data)")}
         if columns and "category" not in columns:
             conn.execute("ALTER TABLE macro_data ADD COLUMN category TEXT")
+        company_columns = {row[1] for row in conn.execute("PRAGMA table_info(companies)")}
+        if company_columns and "references_json" not in company_columns:
+            conn.execute("ALTER TABLE companies ADD COLUMN references_json TEXT")
         score_columns = {row[1] for row in conn.execute("PRAGMA table_info(scores)")}
         if score_columns and "data_completeness_note" not in score_columns:
             conn.execute("ALTER TABLE scores ADD COLUMN data_completeness_note TEXT")
