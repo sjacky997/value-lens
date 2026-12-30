@@ -210,7 +210,11 @@ export default function Financials() {
               })}
             >
               <div className="md-content">
-                <ReactMarkdown>{matchedAnalysis.md_content}</ReactMarkdown>
+                <ReactMarkdown>
+                  {lang === "en"
+                    ? matchedAnalysis.md_content_en || matchedAnalysis.md_content
+                    : matchedAnalysis.md_content}
+                </ReactMarkdown>
               </div>
             </Card>
           ) : (

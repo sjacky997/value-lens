@@ -70,6 +70,11 @@ def init_db(db_path: str | Path | None = None, reset: bool = False) -> None:
         score_columns = {row[1] for row in conn.execute("PRAGMA table_info(scores)")}
         if score_columns and "data_completeness_note" not in score_columns:
             conn.execute("ALTER TABLE scores ADD COLUMN data_completeness_note TEXT")
+        if score_columns and "data_completeness_note_en" not in score_columns:
+            conn.execute("ALTER TABLE scores ADD COLUMN data_completeness_note_en TEXT")
+        analysis_columns = {row[1] for row in conn.execute("PRAGMA table_info(analysis_published)")}
+        if analysis_columns and "md_content_en" not in analysis_columns:
+            conn.execute("ALTER TABLE analysis_published ADD COLUMN md_content_en TEXT")
 
 
 def table_counts(db_path: str | Path | None = None) -> dict[str, int]:

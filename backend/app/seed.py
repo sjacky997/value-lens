@@ -98,6 +98,63 @@ def _build_md(item: dict[str, Any], score: dict[str, Any], source_hash: str) -> 
     return "\n".join(lines)
 
 
+DIMENSION_LABELS_EN = {
+    "profitability": "Profitability",
+    "growth": "Growth Quality",
+    "cashflow": "Cash Flow",
+    "balance_sheet": "Balance Sheet",
+    "moat": "Moat",
+    "management": "Management",
+    "valuation": "Valuation",
+    "transparency": "Disclosure Transparency",
+    "risk": "Risk Resilience",
+}
+
+
+def _build_md_en(item: dict[str, Any], score: dict[str, Any], source_hash: str) -> str:
+    currency = item["valuation_range"]["currency"]
+    lines = [
+        f"# {item['ticker']} {item['fiscal_year']} {item['period']} Analysis Summary",
+        "",
+        item["summary_en"],
+        "",
+        "## Strengths",
+        "",
+        *[f"- {point}" for point in item["strengths_en"]],
+        "",
+        "## Risks",
+        "",
+        *[f"- {point}" for point in item["risks_en"]],
+        "",
+        "## Valuation Range",
+        "",
+        f"- Low: {_fmt_num(item['valuation_range']['low'])} {currency}",
+        f"- Mid: {_fmt_num(item['valuation_range']['mid'])} {currency}",
+        f"- High: {_fmt_num(item['valuation_range']['high'])} {currency}",
+        "",
+        "## Key Metrics",
+        "",
+        f"- Revenue: {_fmt_num(item['key_metrics']['revenue'])}",
+        f"- Net Income: {_fmt_num(item['key_metrics']['net_income'])}",
+        f"- Free Cash Flow: {_fmt_num(item['key_metrics']['free_cash_flow'])}",
+        f"- ROE: {_fmt_num(item['key_metrics']['roe'])}%",
+        f"- Debt / Equity: {_fmt_num(item['key_metrics']['debt_to_equity'])}x",
+        "",
+        "## Scores",
+        "",
+        *[f"- {DIMENSION_LABELS_EN[d]}: {_fmt_num(score[d])}" for d in DIMENSIONS],
+        f"- Total Score: {_fmt_num(score['total_score'])}",
+        f"- Data Completeness: {_fmt_num(score['data_completeness'])}",
+        "",
+        "## Basis",
+        "",
+        f"- Financial report SHA-256: `{source_hash}`",
+        f"- Schema version: {item.get('schema_version', '1.0')}",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 def _read_seed_file(path: str | Path) -> dict[str, Any]:
     with open(path, encoding="utf-8") as handle:
         return json.load(handle)
@@ -205,6 +262,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                 "total_score": total,
                 "data_completeness": score["data_completeness"],
                 "data_completeness_note": score.get("data_completeness_note"),
+                "data_completeness_note_en": score.get("data_completeness_note_en"),
                 "conclusion": score["conclusion"],
                 "published": 1 if score.get("published", True) else 0,
                 "updated_at": timestamp,
@@ -251,6 +309,11 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
             }
             structured_json = json.dumps(structured, ensure_ascii=False)
             md_content = _build_md(item, score, source_hash)
+            md_content_en = (
+                _build_md_en(item, score, source_hash)
+                if item.get("summary_en")
+                else None
+            )
             content_hash = hashlib.sha256(structured_json.encode("utf-8")).hexdigest()
 
             _upsert(
@@ -262,6 +325,7 @@ def seed(db_path: str | Path | None = None, reset: bool = False, now: str | None
                     "fiscal_year": item["fiscal_year"],
                     "period": item["period"],
                     "md_content": md_content,
+                    "md_content_en": md_content_en,
                     "structured_json": structured_json,
                     "schema_version": structured["schema_version"],
                     "content_hash": content_hash,

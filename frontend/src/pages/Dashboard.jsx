@@ -93,6 +93,7 @@ export default function Dashboard() {
 
   const [query, setQuery] = useState("");
   const [sector, setSector] = useState("all");
+  const [region, setRegion] = useState("all");
   const [sortKey, setSortKey] = useState("total_score");
   const [sortDir, setSortDir] = useState("desc");
 
@@ -115,10 +116,19 @@ export default function Dashboard() {
 
   const rows = useMemo(() => {
     const keyword = query.trim().toLowerCase();
+    const regionForMarket = (market) => {
+      if (["NASDAQ", "NYSE", "OTC"].includes(market)) return "US";
+      if (market === "HKEX") return "HK";
+      if (["SSE", "SZSE"].includes(market)) return "CN";
+      if (market === "TSE") return "JP";
+      if (market === "SGX") return "SG";
+      return "OTHER";
+    };
     return companies
       .filter(
         (company) =>
           (sector === "all" || company.sector === sector) &&
+          (region === "all" || regionForMarket(company.market) === region) &&
           (!keyword ||
             company.ticker.toLowerCase().includes(keyword) ||
             company.name.toLowerCase().includes(keyword) ||
@@ -137,7 +147,7 @@ export default function Dashboard() {
         }
         return sortDir === "asc" ? left - right : right - left;
       });
-  }, [companies, query, sector, sortKey, sortDir]);
+  }, [companies, query, sector, region, sortKey, sortDir]);
 
   function handleSort(key) {
     if (sortKey === key) {
@@ -325,6 +335,19 @@ export default function Dashboard() {
               {sectors.map((item) => (
                 <option key={item} value={item}>
                   {item}
+                </option>
+              ))}
+            </select>
+            <select
+              value={region}
+              onChange={(event) => setRegion(event.target.value)}
+              aria-label={t("dashboard.regionFilter")}
+              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            >
+              <option value="all">{t("region.ALL")}</option>
+              {["US", "HK", "CN", "JP", "SG"].map((item) => (
+                <option key={item} value={item}>
+                  {t(`region.${item}`)}
                 </option>
               ))}
             </select>

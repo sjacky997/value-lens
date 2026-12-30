@@ -55,6 +55,8 @@ def test_company_detail(client):
     assert len(payload["scores"]) == 10
     assert len(payload["analyses"]) == 2
     assert payload["latest_analysis"]["structured"]["ticker"] == "AAPL"
+    assert payload["latest_analysis"]["md_content_en"].startswith("# AAPL 2024 FY Analysis Summary")
+    assert "Hardware growth is slowing" in payload["latest_analysis"]["md_content_en"]
     assert len(payload["financial_reports"]) == 10
 
 
@@ -221,11 +223,14 @@ def test_tencent_financial_history_loaded(client):
     assert payload["latest_score"]["fiscal_year"] == 2025
     assert payload["latest_score"]["data_completeness"] == 95
     assert "尚缺 5%" in payload["latest_score"]["data_completeness_note"]
+    assert "Data completeness 95%" in payload["latest_score"]["data_completeness_note_en"]
     assert "核數師報告" in payload["latest_score"]["data_completeness_note"]
     assert payload["latest_score"]["total_score"] == 85.2
     assert payload["latest_score"]["conclusion"] == "buy"
     assert payload["latest_analysis"]["fiscal_year"] == 2025
     assert payload["latest_analysis"]["structured"]["key_metrics"]["free_cash_flow"] == 223854
+    assert payload["latest_analysis"]["md_content_en"].startswith("# 0700.HK 2025 FY Analysis Summary")
+    assert "2025 revenue was RMB 751,766 million" in payload["latest_analysis"]["md_content_en"]
 
 
 def test_etf_reference_entries(client):

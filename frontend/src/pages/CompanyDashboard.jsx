@@ -143,7 +143,11 @@ export default function CompanyDashboard() {
       {latest?.data_completeness_note && (
         <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 text-xs leading-6 text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
           <p className="font-medium text-slate-700 dark:text-slate-200">{t("company.completenessDetail")}</p>
-          <p className="mt-1">{latest.data_completeness_note}</p>
+          <p className="mt-1">
+            {lang === "en"
+              ? latest.data_completeness_note_en || latest.data_completeness_note
+              : latest.data_completeness_note}
+          </p>
         </div>
       )}
 
@@ -175,7 +179,9 @@ export default function CompanyDashboard() {
         >
           {analysis ? (
             <div className="md-content">
-              <ReactMarkdown>{analysis.md_content}</ReactMarkdown>
+              <ReactMarkdown>
+                {lang === "en" ? analysis.md_content_en || analysis.md_content : analysis.md_content}
+              </ReactMarkdown>
             </div>
           ) : (
             <div className="py-12 text-center">

@@ -198,7 +198,8 @@
       "data_completeness": 95,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "資料完整度 95%：已覆蓋 2016–2025 損益表、2025 資產負債表、現金流量表、分部收入與毛利率、MAU、費用結構、投資組合、股東回報、Q4 簡況與關鍵比率。尚缺 5%：完整年報附註與核數師報告（2%）、完整資產負債表與現金流量表逐項明細（1.5%）、分部經營利潤與費用分攤（1%）、Q4 完整財務報表與分部明細（0.5%）。"
+      "data_completeness_note": "資料完整度 95%：已覆蓋 2016–2025 損益表、2025 資產負債表、現金流量表、分部收入與毛利率、MAU、費用結構、投資組合、股東回報、Q4 簡況與關鍵比率。尚缺 5%：完整年報附註與核數師報告（2%）、完整資產負債表與現金流量表逐項明細（1.5%）、分部經營利潤與費用分攤（1%）、Q4 完整財務報表與分部明細（0.5%）。",
+      "data_completeness_note_en": "Data completeness 95%: covers 2016–2025 income statements, 2025 balance sheet, cash flow, segment revenue and gross margin, MAU, expense structure, investment portfolio, shareholder returns, Q4 summary and key ratios. The missing 5%: full annual-report notes and auditor's report (2%), full line-item balance sheet and cash flow detail (1.5%), segment operating profit and expense allocation (1%), full Q4 financial statements and segment detail (0.5%)."
     },
     {
       "ticker": "0700.HK",
@@ -300,7 +301,20 @@
         "high": 610,
         "currency": "HKD"
       },
-      "llm_confidence": 0.76
+      "llm_confidence": 0.76,
+      "summary_en": "2025 revenue was RMB 751,766 million (+13.9%) and attributable net profit RMB 224,842 million (+15.9%), with a 56.2% gross margin, 32.1% operating margin and 21.1% ROE. Free cash flow was RMB 223,854 million and net cash RMB 107,145 million; WeChat and Weixin combined MAU reached 1,418 million. The valuation range is a mechanical extension of the 2024 range and 2025 EPS growth, not a full DCF.",
+      "strengths_en": [
+        "WeChat and Weixin combined MAU of 1,418 million",
+        "Growth across gaming, advertising and fintech/business services",
+        "Continued improvement in gross and operating margins",
+        "Net cash of RMB 107,145 million and capital-return capacity"
+      ],
+      "risks_en": [
+        "Regulatory policy changes",
+        "Volatility in macro consumption and advertising demand",
+        "AI and new-business capex",
+        "Investment portfolio valuation volatility"
+      ]
     }
   ]
 }

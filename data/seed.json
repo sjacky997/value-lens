@@ -52,202 +52,690 @@
   ],
   "scores": [
     {
-      "ticker": "AAPL", "fiscal_year": 2022, "period": "FY",
-      "profitability": 88, "growth": 72, "cashflow": 93, "balance_sheet": 76,
-      "moat": 94, "management": 85, "valuation": 58, "transparency": 90, "risk": 78,
-      "data_completeness": 92, "conclusion": "hold", "published": true
+      "ticker": "AAPL",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "profitability": 88,
+      "growth": 72,
+      "cashflow": 93,
+      "balance_sheet": 76,
+      "moat": 94,
+      "management": 85,
+      "valuation": 58,
+      "transparency": 90,
+      "risk": 78,
+      "data_completeness": 92,
+      "conclusion": "hold",
+      "published": true
     },
     {
-      "ticker": "AAPL", "fiscal_year": 2023, "period": "FY",
-      "profitability": 87, "growth": 68, "cashflow": 92, "balance_sheet": 74,
-      "moat": 94, "management": 86, "valuation": 55, "transparency": 90, "risk": 80,
-      "data_completeness": 95, "conclusion": "buy", "published": true
+      "ticker": "AAPL",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "profitability": 87,
+      "growth": 68,
+      "cashflow": 92,
+      "balance_sheet": 74,
+      "moat": 94,
+      "management": 86,
+      "valuation": 55,
+      "transparency": 90,
+      "risk": 80,
+      "data_completeness": 95,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "AAPL", "fiscal_year": 2024, "period": "FY",
-      "profitability": 86, "growth": 70, "cashflow": 91, "balance_sheet": 73,
-      "moat": 93, "management": 87, "valuation": 56, "transparency": 90, "risk": 80,
-      "data_completeness": 96, "conclusion": "buy", "published": true
+      "ticker": "AAPL",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "profitability": 86,
+      "growth": 70,
+      "cashflow": 91,
+      "balance_sheet": 73,
+      "moat": 93,
+      "management": 87,
+      "valuation": 56,
+      "transparency": 90,
+      "risk": 80,
+      "data_completeness": 96,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2022, "period": "FY",
-      "profitability": 90, "growth": 82, "cashflow": 94, "balance_sheet": 85,
-      "moat": 92, "management": 88, "valuation": 55, "transparency": 92, "risk": 82,
-      "data_completeness": 93, "conclusion": "buy", "published": true
+      "ticker": "MSFT",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "profitability": 90,
+      "growth": 82,
+      "cashflow": 94,
+      "balance_sheet": 85,
+      "moat": 92,
+      "management": 88,
+      "valuation": 55,
+      "transparency": 92,
+      "risk": 82,
+      "data_completeness": 93,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2023, "period": "FY",
-      "profitability": 91, "growth": 86, "cashflow": 95, "balance_sheet": 86,
-      "moat": 92, "management": 89, "valuation": 58, "transparency": 92, "risk": 83,
-      "data_completeness": 96, "conclusion": "buy", "published": true
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "profitability": 91,
+      "growth": 86,
+      "cashflow": 95,
+      "balance_sheet": 86,
+      "moat": 92,
+      "management": 89,
+      "valuation": 58,
+      "transparency": 92,
+      "risk": 83,
+      "data_completeness": 96,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2024, "period": "FY",
-      "profitability": 90, "growth": 88, "cashflow": 95, "balance_sheet": 85,
-      "moat": 93, "management": 90, "valuation": 52, "transparency": 92, "risk": 84,
-      "data_completeness": 97, "conclusion": "buy", "published": true
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "profitability": 90,
+      "growth": 88,
+      "cashflow": 95,
+      "balance_sheet": 85,
+      "moat": 93,
+      "management": 90,
+      "valuation": 52,
+      "transparency": 92,
+      "risk": 84,
+      "data_completeness": 97,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "KO", "fiscal_year": 2022, "period": "FY",
-      "profitability": 80, "growth": 58, "cashflow": 85, "balance_sheet": 62,
-      "moat": 91, "management": 78, "valuation": 70, "transparency": 85, "risk": 74,
-      "data_completeness": 88, "conclusion": "hold", "published": true
+      "ticker": "KO",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "profitability": 80,
+      "growth": 58,
+      "cashflow": 85,
+      "balance_sheet": 62,
+      "moat": 91,
+      "management": 78,
+      "valuation": 70,
+      "transparency": 85,
+      "risk": 74,
+      "data_completeness": 88,
+      "conclusion": "hold",
+      "published": true
     },
     {
-      "ticker": "KO", "fiscal_year": 2023, "period": "FY",
-      "profitability": 81, "growth": 60, "cashflow": 86, "balance_sheet": 63,
-      "moat": 91, "management": 79, "valuation": 68, "transparency": 86, "risk": 75,
-      "data_completeness": 90, "conclusion": "buy", "published": true
+      "ticker": "KO",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "profitability": 81,
+      "growth": 60,
+      "cashflow": 86,
+      "balance_sheet": 63,
+      "moat": 91,
+      "management": 79,
+      "valuation": 68,
+      "transparency": 86,
+      "risk": 75,
+      "data_completeness": 90,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "KO", "fiscal_year": 2024, "period": "FY",
-      "profitability": 82, "growth": 62, "cashflow": 87, "balance_sheet": 64,
-      "moat": 92, "management": 80, "valuation": 71, "transparency": 87, "risk": 76,
-      "data_completeness": 91, "conclusion": "buy", "published": true
+      "ticker": "KO",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "profitability": 82,
+      "growth": 62,
+      "cashflow": 87,
+      "balance_sheet": 64,
+      "moat": 92,
+      "management": 80,
+      "valuation": 71,
+      "transparency": 87,
+      "risk": 76,
+      "data_completeness": 91,
+      "conclusion": "buy",
+      "published": true
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2022, "period": "FY",
-      "profitability": 82, "growth": 55, "cashflow": 85, "balance_sheet": 70,
-      "moat": 82, "management": 76, "valuation": 66, "transparency": 84, "risk": 58,
-      "data_completeness": 85, "conclusion": "hold", "published": true
+      "ticker": "JNJ",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "profitability": 82,
+      "growth": 55,
+      "cashflow": 85,
+      "balance_sheet": 70,
+      "moat": 82,
+      "management": 76,
+      "valuation": 66,
+      "transparency": 84,
+      "risk": 58,
+      "data_completeness": 85,
+      "conclusion": "hold",
+      "published": true
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2023, "period": "FY",
-      "profitability": 83, "growth": 57, "cashflow": 86, "balance_sheet": 71,
-      "moat": 82, "management": 77, "valuation": 64, "transparency": 85, "risk": 60,
-      "data_completeness": 87, "conclusion": "hold", "published": true
+      "ticker": "JNJ",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "profitability": 83,
+      "growth": 57,
+      "cashflow": 86,
+      "balance_sheet": 71,
+      "moat": 82,
+      "management": 77,
+      "valuation": 64,
+      "transparency": 85,
+      "risk": 60,
+      "data_completeness": 87,
+      "conclusion": "hold",
+      "published": true
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2024, "period": "FY",
-      "profitability": 80, "growth": 54, "cashflow": 84, "balance_sheet": 70,
-      "moat": 81, "management": 75, "valuation": 68, "transparency": 84, "risk": 55,
-      "data_completeness": 88, "conclusion": "hold", "published": true
+      "ticker": "JNJ",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "profitability": 80,
+      "growth": 54,
+      "cashflow": 84,
+      "balance_sheet": 70,
+      "moat": 81,
+      "management": 75,
+      "valuation": 68,
+      "transparency": 84,
+      "risk": 55,
+      "data_completeness": 88,
+      "conclusion": "hold",
+      "published": true
     }
   ],
   "financial_reports": [
     {
-      "ticker": "AAPL", "fiscal_year": 2024, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "AAPL",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "APPLE INC.（AAPL）2024 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入        391,035\n營業成本        220,960\n毛利            170,075\n營業費用         57,467\n營業利益        112,608\n淨利            101,453\n\n[資產負債表]\n總資產          344,085\n總負債          290,000\n股東權益         56,950\n\n[現金流量表]\n營業活動現金流  118,254\n資本支出         -9,447\n自由現金流      108,807\n\n[關鍵比率]\n毛利率 43.5% | 淨利率 25.9% | ROE 157.0% | 負債比 84.3%"
     },
     {
-      "ticker": "AAPL", "fiscal_year": 2023, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "AAPL",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "APPLE INC.（AAPL）2023 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入        383,285\n營業成本        214,137\n毛利            169,148\n營業費用         54,847\n營業利益        114,301\n淨利             96,995\n\n[資產負債表]\n總資產          352,583\n總負債          290,437\n股東權益         62,146\n\n[現金流量表]\n營業活動現金流  110,543\n資本支出        -10,959\n自由現金流       99,584\n\n[關鍵比率]\n毛利率 44.1% | 淨利率 25.3% | ROE 147.9% | 負債比 82.4%"
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2024, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "MICROSOFT CORPORATION（MSFT）2024 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入        245,122\n營業成本         74,114\n毛利            171,008\n營業費用         47,295\n營業利益        109,433\n淨利             88,136\n\n[資產負債表]\n總資產          512,163\n總負債          243,700\n股東權益        268,463\n\n[現金流量表]\n營業活動現金流  118,548\n資本支出        -44,477\n自由現金流       74,071\n\n[關鍵比率]\n毛利率 69.8% | 淨利率 36.0% | ROE 32.8% | 負債比 47.6%"
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2023, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "MICROSOFT CORPORATION（MSFT）2023 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入        211,915\n營業成本         66,300\n毛利            145,615\n營業費用         46,000\n營業利益         99,615\n淨利             72,361\n\n[資產負債表]\n總資產          411,976\n總負債          205,753\n股東權益        206,223\n\n[現金流量表]\n營業活動現金流   87,582\n資本支出        -28,107\n自由現金流       59,475\n\n[關鍵比率]\n毛利率 68.7% | 淨利率 34.1% | ROE 35.1% | 負債比 49.9%"
     },
     {
-      "ticker": "KO", "fiscal_year": 2024, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "KO",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "THE COCA-COLA COMPANY（KO）2024 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入         46,766\n營業成本         18,000\n毛利             28,766\n營業費用         15,000\n營業利益         13,766\n淨利             10,631\n\n[資產負債表]\n總資產          100,549\n總負債           76,153\n股東權益         24,396\n\n[現金流量表]\n營業活動現金流   11,399\n資本支出         -1,948\n自由現金流        9,451\n\n[關鍵比率]\n毛利率 61.5% | 淨利率 22.7% | ROE 43.6% | 負債比 75.7%"
     },
     {
-      "ticker": "KO", "fiscal_year": 2023, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "KO",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "THE COCA-COLA COMPANY（KO）2023 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入         45,754\n營業成本         17,800\n毛利             27,954\n營業費用         15,000\n營業利益         12,954\n淨利             10,714\n\n[資產負債表]\n總資產           97,703\n總負債           73,388\n股東權益         24,315\n\n[現金流量表]\n營業活動現金流   11,599\n資本支出         -1,852\n自由現金流        9,747\n\n[關鍵比率]\n毛利率 61.1% | 淨利率 23.4% | ROE 44.1% | 負債比 75.1%"
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2024, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "JNJ",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "JOHNSON & JOHNSON（JNJ）2024 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n\n[損益表]\n營業收入         88,821\n營業成本         28,000\n毛利             60,821\n營業費用         38,000\n營業利益         22,821\n淨利             14,066\n\n[資產負債表]\n總資產          180,104\n總負債          107,395\n股東權益         72,709\n\n[現金流量表]\n營業活動現金流   24,266\n資本支出         -4,349\n自由現金流       19,917\n\n[關鍵比率]\n毛利率 68.5% | 淨利率 15.8% | ROE 19.3% | 負債比 59.6%"
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2023, "period": "FY", "source": "10-K（範例）", "published": true,
+      "ticker": "JNJ",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "10-K（範例）",
+      "published": true,
       "content_txt": "JOHNSON & JOHNSON（JNJ）2023 財年財報文字盒\n來源：10-K（範例） | 幣別：USD | 單位：百萬美元\n（範例資料，僅供介面展示，非投資建議）\n註：2023 年淨利包含一次性收益，不宜直接與常年比較。\n\n[損益表]\n營業收入         85,159\n營業成本         27,000\n毛利             58,159\n營業費用         36,000\n營業利益         22,159\n淨利             35,153\n\n[資產負債表]\n總資產          167,558\n總負債           98,829\n股東權益         68,729\n\n[現金流量表]\n營業活動現金流   22,899\n資本支出         -3,950\n自由現金流       18,949\n\n[關鍵比率]\n毛利率 68.3% | 淨利率 41.3% | ROE 51.1% | 負債比 59.0%"
     }
   ],
   "analyses": [
     {
-      "ticker": "AAPL", "fiscal_year": 2024, "period": "FY",
+      "ticker": "AAPL",
+      "fiscal_year": 2024,
+      "period": "FY",
       "summary": "硬體成長放緩，但服務業務、龐大自由現金流與持續回購支撐每股價值。品牌與生態系護城河穩固；目前估值已反映不少樂觀預期，較適合以長期持有角度看。",
-      "strengths": ["品牌與生態系帶來高轉換成本，用戶黏性強", "自由現金流充沛，資本配置以回購與股息為主", "高 ROE 與穩定淨利率，財務彈性佳"],
-      "risks": ["硬體需求週期與換機周期拉長", "服務業務面臨監管與平台費率壓力", "高估值對利率與成長預期敏感"],
-      "key_metrics": {"revenue": 391035, "net_income": 101453, "free_cash_flow": 108807, "roe": 157.0, "debt_to_equity": 5.1},
-      "valuation_range": {"low": 180, "mid": 215, "high": 250, "currency": "USD"},
-      "llm_confidence": 0.82
+      "strengths": [
+        "品牌與生態系帶來高轉換成本，用戶黏性強",
+        "自由現金流充沛，資本配置以回購與股息為主",
+        "高 ROE 與穩定淨利率，財務彈性佳"
+      ],
+      "risks": [
+        "硬體需求週期與換機周期拉長",
+        "服務業務面臨監管與平台費率壓力",
+        "高估值對利率與成長預期敏感"
+      ],
+      "key_metrics": {
+        "revenue": 391035,
+        "net_income": 101453,
+        "free_cash_flow": 108807,
+        "roe": 157.0,
+        "debt_to_equity": 5.1
+      },
+      "valuation_range": {
+        "low": 180,
+        "mid": 215,
+        "high": 250,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.82,
+      "summary_en": "Hardware growth is slowing, but services, substantial free cash flow and continued buybacks support per-share value. The brand and ecosystem moat is strong; the current valuation already reflects considerable optimism and may suit a long-term holding perspective.",
+      "strengths_en": [
+        "High switching costs and user stickiness from the brand and ecosystem",
+        "Abundant free cash flow, with buybacks and dividends as the main capital allocation",
+        "High ROE and stable net margin provide financial flexibility"
+      ],
+      "risks_en": [
+        "Hardware demand cycle and longer replacement cycles",
+        "Services face regulatory and platform-fee pressure",
+        "High valuation is sensitive to interest rates and growth expectations"
+      ]
     },
     {
-      "ticker": "AAPL", "fiscal_year": 2023, "period": "FY",
+      "ticker": "AAPL",
+      "fiscal_year": 2023,
+      "period": "FY",
       "summary": "服務業務與回購支撐資本回報，硬體需求處於溫和復甦。財務體質穩健，但估值仍不便宜，安全邊際有限。",
-      "strengths": ["服務收入佔比提升，帶動毛利率", "自由現金流強勁，持續回購股份", "品牌與生態系轉換成本高"],
-      "risks": ["高基期下成長放緩", "中國市場需求與地緣政治風險", "估值對利率變化敏感"],
-      "key_metrics": {"revenue": 383285, "net_income": 96995, "free_cash_flow": 99584, "roe": 147.9, "debt_to_equity": 4.7},
-      "valuation_range": {"low": 160, "mid": 195, "high": 230, "currency": "USD"},
-      "llm_confidence": 0.83
+      "strengths": [
+        "服務收入佔比提升，帶動毛利率",
+        "自由現金流強勁，持續回購股份",
+        "品牌與生態系轉換成本高"
+      ],
+      "risks": [
+        "高基期下成長放緩",
+        "中國市場需求與地緣政治風險",
+        "估值對利率變化敏感"
+      ],
+      "key_metrics": {
+        "revenue": 383285,
+        "net_income": 96995,
+        "free_cash_flow": 99584,
+        "roe": 147.9,
+        "debt_to_equity": 4.7
+      },
+      "valuation_range": {
+        "low": 160,
+        "mid": 195,
+        "high": 230,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.83,
+      "summary_en": "Services and buybacks support capital returns, while hardware demand is in a mild recovery. The balance sheet is strong, but valuation is not cheap and the margin of safety is limited.",
+      "strengths_en": [
+        "Rising services mix supports gross margin",
+        "Strong free cash flow and continued buybacks",
+        "High switching costs from the brand and ecosystem"
+      ],
+      "risks_en": [
+        "Growth decelerates from a high base",
+        "China demand and geopolitical risk",
+        "Valuation sensitivity to interest rates"
+      ]
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2024, "period": "FY",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "period": "FY",
       "summary": "Azure 與企業軟體維持高品質增長，AI 相關資本開支正在轉化為長期能力。現金流與資產負債表強健，但估值已處於較高區間。",
-      "strengths": ["Azure 與企業軟體的高轉換成本", "雲端與 AI 資本開支轉化為長期增長", "強勁現金流與穩健資產負債表"],
-      "risks": ["AI 資本開支的回報需時間驗證", "雲端市場競爭與價格壓力", "高估值對執行風險敏感"],
-      "key_metrics": {"revenue": 245122, "net_income": 88136, "free_cash_flow": 74071, "roe": 32.8, "debt_to_equity": 0.9},
-      "valuation_range": {"low": 360, "mid": 430, "high": 500, "currency": "USD"},
-      "llm_confidence": 0.80
+      "strengths": [
+        "Azure 與企業軟體的高轉換成本",
+        "雲端與 AI 資本開支轉化為長期增長",
+        "強勁現金流與穩健資產負債表"
+      ],
+      "risks": [
+        "AI 資本開支的回報需時間驗證",
+        "雲端市場競爭與價格壓力",
+        "高估值對執行風險敏感"
+      ],
+      "key_metrics": {
+        "revenue": 245122,
+        "net_income": 88136,
+        "free_cash_flow": 74071,
+        "roe": 32.8,
+        "debt_to_equity": 0.9
+      },
+      "valuation_range": {
+        "low": 360,
+        "mid": 430,
+        "high": 500,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.8,
+      "summary_en": "Azure and enterprise software maintain high-quality growth, while AI-related capex is converting into long-term capability. Cash flow and the balance sheet are strong, but valuation is in a high range.",
+      "strengths_en": [
+        "High switching costs of Azure and enterprise software",
+        "Cloud and AI capex converting into long-term growth",
+        "Strong cash flow and a solid balance sheet"
+      ],
+      "risks_en": [
+        "Returns on AI capex need time to prove",
+        "Cloud market competition and pricing pressure",
+        "High valuation is sensitive to execution risk"
+      ]
     },
     {
-      "ticker": "MSFT", "fiscal_year": 2023, "period": "FY",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "period": "FY",
       "summary": "企業軟體與雲端需求具韌性，獲利與現金流維持高檔。估值合理偏高，需要持續的雙位數增長來支撐。",
-      "strengths": ["企業客戶黏性與雲端遷移趨勢", "高毛利率與穩定自由現金流", "資本配置紀律良好"],
-      "risks": ["估值對增長放緩敏感", "雲端資本開支上升", "宏觀 IT 預算可能緊縮"],
-      "key_metrics": {"revenue": 211915, "net_income": 72361, "free_cash_flow": 59475, "roe": 35.1, "debt_to_equity": 1.0},
-      "valuation_range": {"low": 280, "mid": 330, "high": 380, "currency": "USD"},
-      "llm_confidence": 0.81
+      "strengths": [
+        "企業客戶黏性與雲端遷移趨勢",
+        "高毛利率與穩定自由現金流",
+        "資本配置紀律良好"
+      ],
+      "risks": [
+        "估值對增長放緩敏感",
+        "雲端資本開支上升",
+        "宏觀 IT 預算可能緊縮"
+      ],
+      "key_metrics": {
+        "revenue": 211915,
+        "net_income": 72361,
+        "free_cash_flow": 59475,
+        "roe": 35.1,
+        "debt_to_equity": 1.0
+      },
+      "valuation_range": {
+        "low": 280,
+        "mid": 330,
+        "high": 380,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.81,
+      "summary_en": "Enterprise software and cloud demand remain resilient, with high profitability and cash flow. Valuation is fair to high and requires sustained double-digit growth to support.",
+      "strengths_en": [
+        "Enterprise customer stickiness and the cloud migration trend",
+        "High gross margin and stable free cash flow",
+        "Good capital-allocation discipline"
+      ],
+      "risks_en": [
+        "Valuation sensitivity to a growth slowdown",
+        "Rising cloud capex",
+        "Macro IT budget tightening"
+      ]
     },
     {
-      "ticker": "KO", "fiscal_year": 2024, "period": "FY",
+      "ticker": "KO",
+      "fiscal_year": 2024,
+      "period": "FY",
       "summary": "全球品牌與裝瓶網絡帶來穩定現金流與定價能力，股息紀錄長。增長空間有限，估值大致合理，屬於防禦型配置。",
-      "strengths": ["全球品牌與裝瓶網絡", "穩定股息與現金流", "廣闊分銷與定價能力"],
-      "risks": ["健康趨勢與產品組合轉變", "匯率與新興市場波動", "負債水平偏高"],
-      "key_metrics": {"revenue": 46766, "net_income": 10631, "free_cash_flow": 9451, "roe": 43.6, "debt_to_equity": 3.1},
-      "valuation_range": {"low": 52, "mid": 60, "high": 68, "currency": "USD"},
-      "llm_confidence": 0.78
+      "strengths": [
+        "全球品牌與裝瓶網絡",
+        "穩定股息與現金流",
+        "廣闊分銷與定價能力"
+      ],
+      "risks": [
+        "健康趨勢與產品組合轉變",
+        "匯率與新興市場波動",
+        "負債水平偏高"
+      ],
+      "key_metrics": {
+        "revenue": 46766,
+        "net_income": 10631,
+        "free_cash_flow": 9451,
+        "roe": 43.6,
+        "debt_to_equity": 3.1
+      },
+      "valuation_range": {
+        "low": 52,
+        "mid": 60,
+        "high": 68,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.78,
+      "summary_en": "Global brands and the bottling network provide stable cash flow and pricing power, with a long dividend record. Growth headroom is limited and valuation is broadly fair, making this a defensive allocation.",
+      "strengths_en": [
+        "Global brand and bottling network",
+        "Stable dividend and cash flow",
+        "Broad distribution and pricing power"
+      ],
+      "risks_en": [
+        "Health trends and portfolio shifts",
+        "FX and emerging-market volatility",
+        "Relatively high leverage"
+      ]
     },
     {
-      "ticker": "KO", "fiscal_year": 2023, "period": "FY",
+      "ticker": "KO",
+      "fiscal_year": 2023,
+      "period": "FY",
       "summary": "提價與產品組合優化支撐盈利，現金流穩定。增長率低但可預測性高，適合作為防禦型持有。",
-      "strengths": ["品牌與分銷網絡", "穩定自由現金流", "股息連續增長紀錄"],
-      "risks": ["需求對價格調整的敏感度", "新興市場匯率風險", "負債水平"],
-      "key_metrics": {"revenue": 45754, "net_income": 10714, "free_cash_flow": 9747, "roe": 44.1, "debt_to_equity": 3.0},
-      "valuation_range": {"low": 48, "mid": 56, "high": 64, "currency": "USD"},
-      "llm_confidence": 0.79
+      "strengths": [
+        "品牌與分銷網絡",
+        "穩定自由現金流",
+        "股息連續增長紀錄"
+      ],
+      "risks": [
+        "需求對價格調整的敏感度",
+        "新興市場匯率風險",
+        "負債水平"
+      ],
+      "key_metrics": {
+        "revenue": 45754,
+        "net_income": 10714,
+        "free_cash_flow": 9747,
+        "roe": 44.1,
+        "debt_to_equity": 3.0
+      },
+      "valuation_range": {
+        "low": 48,
+        "mid": 56,
+        "high": 64,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.79,
+      "summary_en": "Pricing and mix optimization support earnings, with stable cash flow. Growth is low but predictable, making it suitable as a defensive holding.",
+      "strengths_en": [
+        "Brand and distribution network",
+        "Stable free cash flow",
+        "Consecutive dividend-growth record"
+      ],
+      "risks_en": [
+        "Demand sensitivity to price adjustments",
+        "Emerging-market currency risk",
+        "Leverage"
+      ]
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2024, "period": "FY",
+      "ticker": "JNJ",
+      "fiscal_year": 2024,
+      "period": "FY",
       "summary": "多元化醫療保健組合與穩定現金流提供防禦性，但滑石粉訴訟與藥品專利到期帶來不確定性。估值合理，風險折讓屬合理。",
-      "strengths": ["多元化醫療保健組合", "穩定現金流與股息紀錄", "研發與品牌壁壘"],
-      "risks": ["滑石粉相關訴訟不確定性", "專利到期與藥價壓力", "併購整合風險"],
-      "key_metrics": {"revenue": 88821, "net_income": 14066, "free_cash_flow": 19917, "roe": 19.3, "debt_to_equity": 1.5},
-      "valuation_range": {"low": 140, "mid": 158, "high": 176, "currency": "USD"},
-      "llm_confidence": 0.75
+      "strengths": [
+        "多元化醫療保健組合",
+        "穩定現金流與股息紀錄",
+        "研發與品牌壁壘"
+      ],
+      "risks": [
+        "滑石粉相關訴訟不確定性",
+        "專利到期與藥價壓力",
+        "併購整合風險"
+      ],
+      "key_metrics": {
+        "revenue": 88821,
+        "net_income": 14066,
+        "free_cash_flow": 19917,
+        "roe": 19.3,
+        "debt_to_equity": 1.5
+      },
+      "valuation_range": {
+        "low": 140,
+        "mid": 158,
+        "high": 176,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.75,
+      "summary_en": "The diversified healthcare portfolio and stable cash flow provide defensiveness, but talc litigation and patent expiries create uncertainty. Valuation is reasonable, and the risk discount is justified.",
+      "strengths_en": [
+        "Diversified healthcare portfolio",
+        "Stable cash flow and dividend record",
+        "R&D and brand barriers"
+      ],
+      "risks_en": [
+        "Uncertainty from talc-related litigation",
+        "Patent expiries and drug-pricing pressure",
+        "M&A integration risk"
+      ]
     },
     {
-      "ticker": "JNJ", "fiscal_year": 2023, "period": "FY",
+      "ticker": "JNJ",
+      "fiscal_year": 2023,
+      "period": "FY",
       "summary": "2023 年淨利含一次性收益，常態盈利需調整後觀察。核心製藥與醫療器械業務穩定，訴訟風險仍是主要折價因素。",
-      "strengths": ["多元化業務與穩定現金流", "穩健股息紀錄", "研發管線具長期價值"],
-      "risks": ["一次性收益使淨利失真", "訴訟與合規風險", "專利懸崖"],
-      "key_metrics": {"revenue": 85159, "net_income": 35153, "free_cash_flow": 18949, "roe": 51.1, "debt_to_equity": 1.4},
-      "valuation_range": {"low": 135, "mid": 155, "high": 175, "currency": "USD"},
-      "llm_confidence": 0.74
+      "strengths": [
+        "多元化業務與穩定現金流",
+        "穩健股息紀錄",
+        "研發管線具長期價值"
+      ],
+      "risks": [
+        "一次性收益使淨利失真",
+        "訴訟與合規風險",
+        "專利懸崖"
+      ],
+      "key_metrics": {
+        "revenue": 85159,
+        "net_income": 35153,
+        "free_cash_flow": 18949,
+        "roe": 51.1,
+        "debt_to_equity": 1.4
+      },
+      "valuation_range": {
+        "low": 135,
+        "mid": 155,
+        "high": 175,
+        "currency": "USD"
+      },
+      "llm_confidence": 0.74,
+      "summary_en": "2023 net income included one-off gains, so normalized earnings need adjustment. The core pharmaceutical and medical-device businesses are stable; litigation risk remains the main discount factor.",
+      "strengths_en": [
+        "Diversified business and stable cash flow",
+        "Solid dividend record",
+        "R&D pipeline has long-term value"
+      ],
+      "risks_en": [
+        "One-off gains distort net income",
+        "Litigation and compliance risk",
+        "Patent cliff"
+      ]
     },
     {
-      "ticker": "0700.HK", "fiscal_year": 2024, "period": "FY",
+      "ticker": "0700.HK",
+      "fiscal_year": 2024,
+      "period": "FY",
       "summary": "微信生態與遊戲業務現金流強勁，廣告與金融科技復甦；2024 年收入 660,257 百萬元、歸母淨利潤 194,073 百萬元，毛利率 52.9%、經營利潤率 31.5%、ROE 21.8%，自由現金流 181,761 百萬元，淨現金 76,798 百萬元。估值區間仍為初步參考。",
-      "strengths": ["微信與社交生態的高黏性", "遊戲與廣告業務現金流強", "淨現金與資本回報能力", "投資組合提供額外價值"],
-      "risks": ["監管政策變化", "宏觀消費與廣告需求波動", "AI 與新業務資本開支", "投資組合估值波動"],
-      "key_metrics": {"revenue": 660257, "net_income": 194073, "free_cash_flow": 181761, "roe": 21.8, "debt_to_equity": 0.69},
-      "valuation_range": {"low": 380, "mid": 450, "high": 520, "currency": "HKD"},
-      "llm_confidence": 0.70
+      "strengths": [
+        "微信與社交生態的高黏性",
+        "遊戲與廣告業務現金流強",
+        "淨現金與資本回報能力",
+        "投資組合提供額外價值"
+      ],
+      "risks": [
+        "監管政策變化",
+        "宏觀消費與廣告需求波動",
+        "AI 與新業務資本開支",
+        "投資組合估值波動"
+      ],
+      "key_metrics": {
+        "revenue": 660257,
+        "net_income": 194073,
+        "free_cash_flow": 181761,
+        "roe": 21.8,
+        "debt_to_equity": 0.69
+      },
+      "valuation_range": {
+        "low": 380,
+        "mid": 450,
+        "high": 520,
+        "currency": "HKD"
+      },
+      "llm_confidence": 0.7,
+      "summary_en": "The WeChat ecosystem and gaming cash flows remained strong, while advertising and fintech/business services recovered. 2024 revenue was RMB 660,257 million and attributable net profit RMB 194,073 million, with a 52.9% gross margin, 31.5% operating margin and 21.8% ROE. Free cash flow was RMB 181,761 million and net cash RMB 76,798 million. The valuation range remains preliminary.",
+      "strengths_en": [
+        "High stickiness of WeChat and the social ecosystem",
+        "Strong gaming and advertising cash flows",
+        "Net cash and capital-return capacity",
+        "Investment portfolio provides additional value"
+      ],
+      "risks_en": [
+        "Regulatory policy changes",
+        "Volatility in macro consumption and advertising demand",
+        "AI and new-business capex",
+        "Investment portfolio valuation volatility"
+      ]
     },
     {
-      "ticker": "0700.HK", "fiscal_year": 2023, "period": "FY",
+      "ticker": "0700.HK",
+      "fiscal_year": 2023,
+      "period": "FY",
       "summary": "遊戲業務恢復增長，成本控制帶動利潤率回升。估值仍具吸引力，但監管與宏觀不確定性需要安全邊際。",
-      "strengths": ["社交生態與用戶規模", "遊戲與廣告現金流", "成本控制改善"],
-      "risks": ["監管政策變化", "宏觀消費疲弱", "投資組合估值波動"],
-      "key_metrics": {"revenue": 609015, "net_income": 115216, "free_cash_flow": 191000, "roe": 12.0, "debt_to_equity": 0.65},
-      "valuation_range": {"low": 300, "mid": 360, "high": 420, "currency": "HKD"},
-      "llm_confidence": 0.74
+      "strengths": [
+        "社交生態與用戶規模",
+        "遊戲與廣告現金流",
+        "成本控制改善"
+      ],
+      "risks": [
+        "監管政策變化",
+        "宏觀消費疲弱",
+        "投資組合估值波動"
+      ],
+      "key_metrics": {
+        "revenue": 609015,
+        "net_income": 115216,
+        "free_cash_flow": 191000,
+        "roe": 12.0,
+        "debt_to_equity": 0.65
+      },
+      "valuation_range": {
+        "low": 300,
+        "mid": 360,
+        "high": 420,
+        "currency": "HKD"
+      },
+      "llm_confidence": 0.74,
+      "summary_en": "Gaming resumed growth and cost control lifted margins. Valuation remains attractive, but regulatory and macro uncertainty require a margin of safety.",
+      "strengths_en": [
+        "Social ecosystem and user scale",
+        "Gaming and advertising cash flows",
+        "Improved cost control"
+      ],
+      "risks_en": [
+        "Regulatory policy changes",
+        "Weak macro consumption",
+        "Investment portfolio valuation volatility"
+      ]
     }
   ],
   "macro": [],

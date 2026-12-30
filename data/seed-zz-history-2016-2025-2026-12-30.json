@@ -156,7 +156,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0005.HK",
@@ -310,7 +311,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0006.HK",
@@ -464,7 +466,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0016.HK",
@@ -601,7 +604,8 @@
       "data_completeness": 85,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0066.HK",
@@ -755,7 +759,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0316.HK",
@@ -909,7 +914,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0388.HK",
@@ -1063,7 +1069,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0576.HK",
@@ -1217,7 +1224,8 @@
       "data_completeness": 84.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0883.HK",
@@ -1371,7 +1379,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0941.HK",
@@ -1525,7 +1534,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0956.HK",
@@ -1679,7 +1689,8 @@
       "data_completeness": 86.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "avoid",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "0981.HK",
@@ -1833,7 +1844,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "1038.HK",
@@ -1987,7 +1999,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "1088.HK",
@@ -2141,7 +2154,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "1211.HK",
@@ -2295,7 +2309,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "1810.HK",
@@ -2449,7 +2464,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "1919.HK",
@@ -2603,7 +2619,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "2628.HK",
@@ -2740,7 +2757,8 @@
       "data_completeness": 85,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "2899.HK",
@@ -2894,7 +2912,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "3668.HK",
@@ -3048,7 +3067,8 @@
       "data_completeness": 86.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "avoid",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "6823.HK",
@@ -3202,7 +3222,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "9988.HK",
@@ -3373,7 +3394,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 港股以東方財富三大報表補齊；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. HK data uses Eastmoney three financial statements; full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AAPL",
@@ -3493,7 +3515,8 @@
       "data_completeness": 75,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ADBE",
@@ -3647,7 +3670,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ADP",
@@ -3818,7 +3842,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AMD",
@@ -3972,7 +3997,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AMGN",
@@ -4126,7 +4152,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AMZN",
@@ -4280,7 +4307,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ARM",
@@ -4366,7 +4394,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ASML",
@@ -4520,7 +4549,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AVGO",
@@ -4674,7 +4704,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CINF",
@@ -4726,7 +4757,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CME",
@@ -4880,7 +4912,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "COST",
@@ -5051,7 +5084,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CSCO",
@@ -5222,7 +5256,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CSX",
@@ -5376,7 +5411,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ESLT",
@@ -5530,7 +5566,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "FUTU",
@@ -5684,7 +5721,8 @@
       "data_completeness": 86.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "GILD",
@@ -5838,7 +5876,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "GOOGL",
@@ -5992,7 +6031,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "IBKR",
@@ -6061,7 +6101,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "INTC",
@@ -6215,7 +6256,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "avoid",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "META",
@@ -6369,7 +6411,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "MRNA",
@@ -6523,7 +6566,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "avoid",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "MSFT",
@@ -6643,7 +6687,8 @@
       "data_completeness": 75,
       "conclusion": "strong_buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "NFLX",
@@ -6797,7 +6842,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "NVDA",
@@ -6968,7 +7014,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "strong_buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "PANW",
@@ -7139,7 +7186,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "QCOM",
@@ -7310,7 +7358,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "SBUX",
@@ -7481,7 +7530,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "SHOP",
@@ -7635,7 +7685,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "SNDK",
@@ -7704,7 +7755,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "SPCX",
@@ -7739,7 +7791,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "avoid",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "TSLA",
@@ -7893,7 +7946,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "TXN",
@@ -8047,7 +8101,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "WDC",
@@ -8218,7 +8273,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ABBV",
@@ -8372,7 +8428,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ADC",
@@ -8441,7 +8498,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AWR",
@@ -8595,7 +8653,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "AXP",
@@ -8664,7 +8723,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "BABA",
@@ -8835,7 +8895,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "BAC",
@@ -8904,7 +8965,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CAT",
@@ -9058,7 +9120,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CL",
@@ -9212,7 +9275,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "CVX",
@@ -9366,7 +9430,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "DELL",
@@ -9537,7 +9602,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "DG",
@@ -9708,7 +9774,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "DIS",
@@ -9879,7 +9946,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "GE",
@@ -10033,7 +10101,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "IBM",
@@ -10187,7 +10256,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "JNJ",
@@ -10290,7 +10360,8 @@
       "data_completeness": 75,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：缺 2020 年。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：缺 2020 年。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2020. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "KO",
@@ -10410,7 +10481,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "LLY",
@@ -10564,7 +10636,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "LMT",
@@ -10718,7 +10791,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "LOW",
@@ -10889,7 +10963,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "MA",
@@ -11043,7 +11118,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "MCD",
@@ -11197,7 +11273,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "NYT",
@@ -11351,7 +11428,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "ORCL",
@@ -11522,7 +11600,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "PBR.A",
@@ -11591,7 +11670,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "PG",
@@ -11762,7 +11842,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "RTX",
@@ -11916,7 +11997,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "TM",
@@ -12087,7 +12169,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "TSM",
@@ -12241,7 +12324,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "UBER",
@@ -12395,7 +12479,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "UNH",
@@ -12549,7 +12634,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "V",
@@ -12720,7 +12806,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "WM",
@@ -12874,7 +12961,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "WMT",
@@ -13045,7 +13133,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 最新 2026 年度沿用原評分。 美股以東方財富主要財務指標補齊損益與主要比率；現金流量表與完整資產負債表未提供，現金流與部分資產負債分數沿用最新年度；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. The latest 2026 score is retained. US data uses Eastmoney main financial indicators for income and key ratios; cash-flow statements and full balance sheets are not provided, and cash-flow and some balance-sheet scores are carried forward from the latest year. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "BAESY",
@@ -13097,7 +13186,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "NTDOY",
@@ -13149,7 +13239,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "RHHBY",
@@ -13218,7 +13309,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "SIEGY",
@@ -13287,7 +13379,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 美股以 Yahoo Finance 補齊；現金流量表與資產負債表部分可得，但年度較少；缺少完整年報附註、季度與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. US data uses Yahoo Finance as a fallback; cash-flow and balance-sheet data are partially available but cover fewer years. Full annual-report notes, quarterly data and some operating metrics are missing."
     },
     {
       "ticker": "558.SI",
@@ -13356,7 +13449,8 @@
       "data_completeness": 84.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "D01.SI",
@@ -13425,7 +13519,8 @@
       "data_completeness": 86.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "D05.SI",
@@ -13477,7 +13572,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "K6S.SI",
@@ -13546,7 +13642,8 @@
       "data_completeness": 86.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "O39.SI",
@@ -13615,7 +13712,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "S19.SI",
@@ -13667,7 +13765,8 @@
       "data_completeness": 82.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "S63.SI",
@@ -13719,7 +13818,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "S68.SI",
@@ -13788,7 +13888,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "U11.SI",
@@ -13857,7 +13958,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "U96.SI",
@@ -13909,7 +14011,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "Z74.SI",
@@ -13978,7 +14081,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "002223.SZ",
@@ -14132,7 +14236,8 @@
       "data_completeness": 92.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 A 股以新浪財經財務摘要補齊；缺少完整三大報表逐項明細與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. A-share data uses Sina financial summary; detailed line items for the three statements and some operating metrics are missing."
     },
     {
       "ticker": "4452.T",
@@ -14184,7 +14289,8 @@
       "data_completeness": 70,
       "conclusion": "buy",
       "published": true,
-      "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。"
+      "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "4689.T",
@@ -14253,7 +14359,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "6301.T",
@@ -14305,7 +14412,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "6324.T",
@@ -14357,7 +14465,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "6981.T",
@@ -14426,7 +14535,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8001.T",
@@ -14495,7 +14605,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8002.T",
@@ -14547,7 +14658,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8031.T",
@@ -14599,7 +14711,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8053.T",
@@ -14668,7 +14781,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8058.T",
@@ -14720,7 +14834,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "8750.T",
@@ -14789,7 +14904,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "9101.T",
@@ -14858,7 +14974,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "9983.T",
@@ -14910,7 +15027,8 @@
       "data_completeness": 90.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021 年。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "buy",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "NDK",
@@ -14962,7 +15080,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：缺 2016, 2017, 2018, 2019, 2020, 2021, 2022 年。 最新 2026 年度沿用原評分。 日股／新加坡股以 Yahoo Finance 補齊可得年度（多數為 2021–2025，部分公司較短）；2016–2020 年來源未提供；缺少完整年報附註與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): missing 2016, 2017, 2018, 2019, 2020, 2021, 2022. The latest 2026 score is retained. Japan/Singapore data uses Yahoo Finance for available years (mostly 2021–2025; some companies are shorter); 2016–2020 is not available. Full annual-report notes and some operating metrics are missing."
     },
     {
       "ticker": "600598.SS",
@@ -15116,7 +15235,8 @@
       "data_completeness": 88.0,
       "data_completeness_note": "年度覆蓋（2016–2025）：已齊全。 A 股以新浪財經財務摘要補齊；缺少完整三大報表逐項明細與部分營運指標。",
       "conclusion": "hold",
-      "published": true
+      "published": true,
+      "data_completeness_note_en": "Year coverage (2016–2025): complete. A-share data uses Sina financial summary; detailed line items for the three statements and some operating metrics are missing."
     }
   ],
   "financial_reports": [
