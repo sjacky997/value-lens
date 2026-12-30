@@ -44357,15 +44357,6 @@
       "category": "valuation"
     },
     {
-      "indicator": "Japan Equity Dividend Yield",
-      "region": "JP",
-      "value": 3.95,
-      "unit": "%",
-      "as_of_date": "2026-12-30",
-      "source": "Yahoo Finance EWJ",
-      "category": "valuation"
-    },
-    {
       "indicator": "Japan Equity P/B",
       "region": "JP",
       "value": 1.33,
@@ -44381,33 +44372,6 @@
       "unit": "x",
       "as_of_date": "2026-12-30",
       "source": "Yahoo Finance EWJ",
-      "category": "valuation"
-    },
-    {
-      "indicator": "Nikkei 225 Dividend Yield",
-      "region": "JP",
-      "value": 1.3,
-      "unit": "%",
-      "as_of_date": "2026-12-30",
-      "source": "Yahoo Finance 1321.T",
-      "category": "valuation"
-    },
-    {
-      "indicator": "Nikkei 225 PE",
-      "region": "JP",
-      "value": 21.68,
-      "unit": "x",
-      "as_of_date": "2026-12-30",
-      "source": "Yahoo Finance 1321.T",
-      "category": "valuation"
-    },
-    {
-      "indicator": "Singapore STI Dividend Yield",
-      "region": "SG",
-      "value": 3.5,
-      "unit": "%",
-      "as_of_date": "2026-12-30",
-      "source": "Yahoo Finance ES3.SI",
       "category": "valuation"
     },
     {

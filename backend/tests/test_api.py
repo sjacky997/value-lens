@@ -143,9 +143,13 @@ def test_not_found_uses_error_contract(client):
 
 def test_macro_and_market(client):
     macro = client.get("/api/macro").json()
-    assert macro["total"] == 10140
+    assert macro["total"] == 11838
     assert any(item["category"] is not None for item in macro["items"])
     assert any(item["indicator"] == "US Real GDP YoY" for item in macro["items"])
+    jp = client.get("/api/macro", params={"region": "JP"}).json()
+    sg = client.get("/api/macro", params={"region": "SG"}).json()
+    assert jp["total"] > 1000
+    assert sg["total"] > 300
     market = client.get("/api/market").json()
     assert market["total"] == 1015
     assert any(item["symbol"] == "SPX" for item in market["items"])

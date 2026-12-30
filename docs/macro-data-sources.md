@@ -4,7 +4,7 @@
 
 資料檔：
 
-- `data/seed-macro-2026-12-30.json`：10,140 筆宏觀資料，80 個「指標 × 地區」組合。
+- `data/seed-macro-2026-12-30.json`：11,838 筆宏觀資料，91 個「指標 × 地區」組合（含 2026-12-30 新增的日本與新加坡歷史系列，存於 `seed-macro-jp-sg-history-2026-12-30.json`）。
 - `data/seed-market-2026-12-30.json`：1,015 筆市場指數月線（SPX、HSI、IXIC、DJI、SSEC）。
 
 大部分序列自 2010-01-01 起，至 2026-12-30。部分序列因原始資料限制而較短或較晚，詳見下方「期間與限制」。所有資料僅供研究參考，不構成投資建議。
@@ -66,13 +66,28 @@
 | 恒生指數 PB / 股息率 | Yahoo Finance `2800.HK` |
 | 香港寬基 PE / PB / 股息率 | Yahoo Finance `EWH`（MSCI Hong Kong） |
 
-## 日本、新加坡與其他指數估值快照
+## 日本
 
-| 指標 | 來源 |
+| 指標 | 來源 / 序列 |
 | --- | --- |
-| 日本寬基 PE / PB / 股息率 | Yahoo Finance `EWJ`（MSCI Japan） |
-| 日經 225 PE / 股息率 | Yahoo Finance `1321.T` |
-| 新加坡 STI PE / 股息率 | Yahoo Finance `ES3.SI` |
+| CPI 年增、核心 CPI 年增 | AkShare `macro_japan_cpi_yoy`、`macro_japan_core_cpi_yoy`（2010–2026，月度） |
+| 失業率 | AkShare `macro_japan_unemployment_rate`（2010–2026，月度） |
+| BOJ 政策利率 | AkShare `macro_japan_bank_rate`（2010–2026，月度） |
+| 領先指標 | AkShare `macro_japan_leading_indicator`（2010–2026，月度） |
+| MSCI Japan 價格（EWJ）、日經 225 價格 | Yahoo Finance `EWJ`、`^N225`（2016–2026，月末） |
+| Japan Equity Dividend Yield（EWJ） | Yahoo Finance `EWJ` 股息資料 / 月末價格，TTM（2016–2026） |
+| 日經 225 P/E | Siblis Research：Nikkei 225 trailing P/E（2016–2026，年度／最新） |
+| 日經 225 股息率 | Siblis Research：Dividend Yields by Country（2016–2026，年度／最新） |
+| MSCI Japan PE、P/B | Yahoo Finance `EWJ`（2026-12-30 最新快照；長期歷史尚未取得） |
+
+## 新加坡
+
+| 指標 | 來源 / 序列 |
+| --- | --- |
+| GDP 年增、CPI 年增、失業率 | World Bank WDI `NY.GDP.MKTP.KD.ZG`、`FP.CPI.TOTL.ZG`、`SL.UEM.TOTL.ZS`（2010–2025，年度） |
+| STI 價格 | Yahoo Finance `^STI`（2016–2026，月末） |
+| STI 股息率 | Yahoo Finance `ES3.SI` 股息資料 / 月末價格，TTM（2016–2026） |
+| STI PE | Yahoo Finance `ES3.SI`（2026-12-30 最新快照；長期歷史尚未取得） |
 | 中國 CSI 300 最新股息率 | AkShare `index_value_csindex` |
 
 ## 市場指數月線
@@ -102,7 +117,8 @@ Yahoo Finance 月線，2010-01-01 至 2026-11-30：
 - 中國北向資金資料至 2024-08（其後上游停止公布日淨買入）。
 - 香港 CPI 至 2022-04；香港 3M HIBOR 自 2017-03；香港最優惠利率僅有 2026 年 3 個季度快照。
 - 中國 CSI 300 PE / PB 歷史分位自 2015-03 起；成交量歷史分位自 2015-11 起；50ETF QVIX 自 2015-02 起。
-- 主要寬基指數的歷史 PE / PB 僅有 S&P 500 與 CSI 300；其餘市場為 2026-12-30 最新快照。
+- 主要寬基指數的歷史 PE / PB 目前有 S&P 500、CSI 300 與日經 225 P/E；MSCI Japan PE / P/B 及新加坡 STI PE 仍為 2026-12-30 最新快照，長期歷史尚未取得。日本與新加坡的宏觀、價格與股息率已補上 2010–2026 年歷史。
+- 日本 Equity Dividend Yield 採 EWJ TTM 股息 / 月末價格；2026-12 因 2025-12 的大額分派滾出 TTM，讀數降至 0.948%，屬 TTM 計算效果，不是資料錯誤。
 - 中國 CSI 300 隱含 ROE 為指數層級（PB/PE），非全體企業 ROE；中國股債利差為股票風險溢價，不是信用利差。
 - 中國與香港的「換手率」以成交量相對 1 年平均的代理指標呈現，並非交易所官方換手率。
 - 公司財報與評分資料仍受原始來源限制（多數為 2–5 年），本次 10 年以上歷史資料主要用於宏觀與市場序列。
