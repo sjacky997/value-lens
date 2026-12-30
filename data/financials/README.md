@@ -14,3 +14,10 @@
 | `0066.HK_2025_FY_source.txt` | 港鐵公司 | 2025 年度 |
 
 這些檔案是從使用者提供的報告摘要轉存／整理而來，並非完整年報或經審計財務報表。網站顯示的「財報文字盒」為關鍵數據摘錄，完整內容仍以公司原始公告為準。
+
+## 美股年度資料（2026-12-30）
+
+`us-2026-12-30-source.json` 是以 yfinance 從 Yahoo Finance 取得的年度財務資料與市場估值快照，涵蓋：
+KO、LLY、MRNA、SNDK、CSCO、TXN、INTC、AMGN、CVX、CSX、SBUX、ASML、V、COST、PG、CL、DIS、MA、AMZN、AVGO、RTX、TSLA、SPCX、WMT、WM。
+
+這份快照用於 `data/seed-us-2026-12-30.json` 的財報文字盒與初步評分。資料為整理時點的第三方彙整數據，非公司原始年報；實際數字仍應以 SEC 申報文件與公司公告為準。

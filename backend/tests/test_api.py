@@ -22,9 +22,9 @@ def test_companies_include_latest_scores(client):
     response = client.get("/api/companies")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 13
+    assert payload["total"] == 37
     tickers = {item["ticker"] for item in payload["items"]}
-    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK"} <= tickers
+    assert {"AAPL", "MSFT", "KO", "JNJ", "0700.HK", "2628.HK", "1211.HK", "0005.HK", "LLY", "ASML", "AMZN", "SPCX"} <= tickers
     assert all(item["latest_score"] for item in payload["items"])
     totals = [item["latest_score"]["total_score"] for item in payload["items"]]
     assert totals == sorted(totals, reverse=True)
@@ -34,8 +34,8 @@ def test_dashboard_summary(client):
     response = client.get("/api/dashboard/summary")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total_companies"] == 13
-    assert payload["published_scores"] == 31
+    assert payload["total_companies"] == 37
+    assert payload["published_scores"] == 80
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 10
@@ -118,3 +118,23 @@ def test_financial_company_report_loaded(client):
     report = client.get("/api/companies/0005.HK/financials/2025/FY")
     assert report.status_code == 200
     assert "3,233,034" in report.json()["content_txt"]
+
+def test_us_company_data_loaded(client):
+    response = client.get("/api/companies/ASML")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["company"]["name"] == "ASML Holding N.V."
+    assert len(payload["scores"]) == 2
+    assert payload["latest_score"]["fiscal_year"] == 2025
+    report = client.get("/api/companies/ASML/financials/2025/FY")
+    assert report.status_code == 200
+    assert "32,667" in report.json()["content_txt"]
+    assert report.json()["file_path"].endswith("us-2026-12-30-source.json")
+
+
+def test_ko_latest_year_added(client):
+    response = client.get("/api/companies/KO")
+    assert response.status_code == 200
+    payload = response.json()
+    assert len(payload["scores"]) == 4
+    assert payload["latest_score"]["fiscal_year"] == 2025

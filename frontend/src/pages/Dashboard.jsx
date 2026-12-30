@@ -27,6 +27,14 @@ const SCORE_COLUMNS = [
   { key: "data_completeness", label: "完整度" },
 ];
 
+const SCORE_BANDS = [
+  { label: "90–100", min: 90, max: 100.01 },
+  { label: "80–89", min: 80, max: 90 },
+  { label: "70–79", min: 70, max: 80 },
+  { label: "60–69", min: 60, max: 70 },
+  { label: "低於 60", min: Number.NEGATIVE_INFINITY, max: 60 },
+];
+
 function SortHeader({ column, label, sortKey, sortDir, onSort, align = "right" }) {
   const active = sortKey === column;
   return (
@@ -143,9 +151,12 @@ export default function Dashboard() {
     );
   }
 
-  const chartData = rows.map((company) => ({
-    ticker: company.ticker,
-    total: company.latest_score?.total_score ?? 0,
+  const chartData = SCORE_BANDS.map((band) => ({
+    band: band.label,
+    count: rows.filter((company) => {
+      const total = company.latest_score?.total_score;
+      return total != null && total >= band.min && total < band.max;
+    }).length,
   }));
 
   return (
@@ -186,7 +197,7 @@ export default function Dashboard() {
         <Card title="Top 3 企業">
           <RankList items={summary?.top} emptyText="尚未有評分" />
         </Card>
-        <Card title="Bottom 企業" subtitle="Top 3 以外的企業">
+        <Card title="Bottom 企業" subtitle="Top 3 以外的最低分企業">
           <RankList items={summary?.bottom} emptyText="尚未有評分" />
         </Card>
         <Card title="資料完整度警告" subtitle="最新評分完整度低於 70">
@@ -215,8 +226,8 @@ export default function Dashboard() {
       </div>
 
       <div className="mt-4 grid gap-4 lg:grid-cols-5">
-        <Card title="評分分佈" subtitle="各企業最新總分 (0–100)" className="lg:col-span-3">
-          {chartData.length ? (
+        <Card title="評分分佈" subtitle="各企業最新總分區間" className="lg:col-span-3">
+          {rows.length ? (
             <div className="h-72 w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData} margin={{ top: 8, right: 8, bottom: 0, left: -16 }}>
@@ -226,12 +237,12 @@ export default function Dashboard() {
                     vertical={false}
                   />
                   <XAxis
-                    dataKey="ticker"
+                    dataKey="band"
                     tick={{ fill: "var(--chart-axis)", fontSize: 12 }}
                     tickLine={false}
                   />
                   <YAxis
-                    domain={[0, 100]}
+                    allowDecimals={false}
                     tick={{ fill: "var(--chart-axis)", fontSize: 12 }}
                     tickLine={false}
                   />
@@ -243,10 +254,10 @@ export default function Dashboard() {
                       fontSize: 12,
                     }}
                     labelStyle={{ color: "var(--chart-axis)" }}
-                    formatter={(value) => [formatScore(value, 1), "總分"]}
+                    formatter={(value) => [value, "企業數"]}
                   />
                   <Bar
-                    dataKey="total"
+                    dataKey="count"
                     fill="#2563eb"
                     radius={[6, 6, 0, 0]}
                     maxBarSize={56}
