@@ -36,7 +36,7 @@ def test_dashboard_summary(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["total_companies"] == 123
-    assert payload["published_scores"] == 251
+    assert payload["published_scores"] == 255
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
     assert payload["published_analyses"] == 11
@@ -202,6 +202,8 @@ def test_tencent_financial_history_loaded(client):
     reports = payload["financial_reports"]
     new_reports = [r for r in reports if "2016–2025" in r["source"]]
     assert {r["fiscal_year"] for r in new_reports} == {2016, 2021, 2022, 2023, 2024, 2025}
+    assert {2017, 2018, 2019, 2020} <= {r["fiscal_year"] for r in reports}
+    assert len(reports) == 10
     assert reports[0]["fiscal_year"] == 2025
     assert "2016–2025" in reports[0]["source"]
     sources_2024 = [r["source"] for r in reports if r["fiscal_year"] == 2024]
@@ -215,7 +217,7 @@ def test_tencent_financial_history_loaded(client):
     assert "微信及 WeChat 合併 MAU: 1,418 百萬" in report["content_txt"]
     assert "2017–2020" in report["content_txt"]
     scores = payload["scores"]
-    assert {s["fiscal_year"] for s in scores} == {2016, 2021, 2022, 2023, 2024, 2025}
+    assert {s["fiscal_year"] for s in scores} == {2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025}
     assert payload["latest_score"]["fiscal_year"] == 2025
     assert payload["latest_score"]["data_completeness"] == 95
     assert payload["latest_score"]["total_score"] == 85.2

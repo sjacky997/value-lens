@@ -57,8 +57,9 @@ export default function TrendChart({ scores }) {
             <CartesianGrid stroke="var(--chart-grid)" strokeDasharray="4 4" vertical={false} />
             <XAxis
               dataKey="label"
-              tick={{ fill: "var(--chart-axis)", fontSize: 12 }}
+              tick={{ fill: "var(--chart-axis)", fontSize: 10 }}
               tickLine={false}
+              interval={0}
             />
             <YAxis
               domain={[0, 100]}
