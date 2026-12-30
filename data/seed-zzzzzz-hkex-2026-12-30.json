@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "note": "香港交易所 2016–2025 年報整合；取代原本的自動歷史報告。",
+    "retrieved_at": "2026-12-30"
+  },
+  "scores": [
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "profitability": 90.0,
+      "growth": 90.0,
+      "cashflow": 92.0,
+      "balance_sheet": 92.0,
+      "moat": 90.0,
+      "management": 85.0,
+      "valuation": 70.0,
+      "transparency": 92.0,
+      "risk": 80.0,
+      "data_completeness": 95,
+      "data_completeness_note": "資料完整度 95%：已覆蓋 2016–2025 年報、綜合收益表、綜合財務狀況表、綜合現金流量表、關鍵比率與 2016–2025 年年度評分。尚缺 5%：完整年報附註與核數師報告（2%）、分部經營利潤與費用分攤（1.5%）、完整資產負債表與現金流量表逐項明細（1%）、季度數據（0.5%）。",
+      "data_completeness_note_en": "Data completeness 95%: covers the 2016–2025 annual reports, consolidated income statement, consolidated statement of financial position, consolidated cash flow statement, key ratios and 2016–2025 annual scores. The missing 5%: full annual-report notes and auditor's report (2%), segment operating profit and expense allocation (1.5%), full line-item balance sheet and cash flow detail (1%), quarterly data (0.5%).",
+      "conclusion": "buy",
+      "published": true
+    }
+  ],
+  "analyses": [
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "summary": "2025 年收入 23,745 百萬元（+36.9%），收入及其他收益 29,161 百萬元（+30.3%），營運溢利 21,228 百萬元，歸母淨利潤 17,754 百萬元（+36.0%），每股基本盈利 14.05 港元（+36.1%），ROE 31.7%。現貨市場成交活躍、IPO 復甦與投資收益帶動盈利；現金流強勁，資產負債表穩健。估值區間以 2025 EPS 與 25–34 倍 P/E 作初步參考，非完整 DCF。",
+      "strengths": [
+        "香港交易所的市場地位與流動性網絡",
+        "交易、結算、上市與市場數據的多元化收入",
+        "2025 年現貨成交與 IPO 復甦帶動盈利增長",
+        "強勁現金流與穩健資本結構"
+      ],
+      "risks": [
+        "市場成交與 IPO 周期波動",
+        "監管政策與地緣政治風險",
+        "科技競爭與交易平台替代",
+        "高估值對市場情緒敏感"
+      ],
+      "key_metrics": {
+        "revenue": 23745,
+        "net_income": 17754,
+        "free_cash_flow": 23894,
+        "roe": 31.7,
+        "debt_to_equity": 0.01
+      },
+      "valuation_range": {
+        "low": 360,
+        "mid": 420,
+        "high": 480,
+        "currency": "HKD"
+      },
+      "llm_confidence": 0.78,
+      "summary_en": "2025 revenue was HK$23,745 million (+36.9%) and total income and other gains HK$29,161 million (+30.3%); operating profit was HK$21,228 million, attributable net profit HK$17,754 million (+36.0%), basic EPS HK$14.05 (+36.1%) and ROE 31.7%. Active cash-market turnover, an IPO recovery and investment income drove earnings; cash flow was strong and the balance sheet remains solid. The valuation range is a preliminary reference based on 2025 EPS and a 25–34x P/E, not a full DCF.",
+      "strengths_en": [
+        "HKEX market position and liquidity network",
+        "Diversified revenue from trading, clearing, listing and market data",
+        "2025 cash-market and IPO recovery drove earnings growth",
+        "Strong cash flow and solid capital structure"
+      ],
+      "risks_en": [
+        "Market turnover and IPO cyclicality",
+        "Regulatory and geopolitical risk",
+        "Technology competition and alternative trading platforms",
+        "High valuation sensitive to market sentiment"
+      ]
+    }
+  ],
+  "financial_reports": [
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2016,
+      "period": "FY",
+      "source": "香港交易所 2016 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2016 年度報告文字盒\n來源：香港交易所 2016 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 10,398\n收入及其他收益: 11,116\n營運溢利: 6,890\n除稅前溢利: 6,799\n年度溢利: 5,741\n歸母淨利潤: 5,769\n每股基本盈利 (港元): 4.76\n\n[資產負債表]\n總資產: 247,318\n總負債: 214,934\n總權益: 32,384\n現金及等同現金項目: 115,723\n\n[現金流量表]\n經營活動現金流: 3,098\n資本開支: (555)\n自由現金流: 2,543\n\n[關鍵比率]\n淨利率: 55.5%\nROE: 18.5%\n總負債 / 總權益: 6.64\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2017,
+      "period": "FY",
+      "source": "香港交易所 2017 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2017 年度報告文字盒\n來源：香港交易所 2017 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 11,574\n收入及其他收益: 13,180\n營運溢利: 8,756\n除稅前溢利: 8,610\n年度溢利: 7,355\n歸母淨利潤: 7,404\n每股基本盈利 (港元): 6.03\n\n[資產負債表]\n總資產: 317,604\n總負債: 280,229\n總權益: 37,375\n現金及等同現金項目: 155,660\n\n[現金流量表]\n經營活動現金流: 6,197\n資本開支: (575)\n自由現金流: 5,621\n\n[關鍵比率]\n淨利率: 64.0%\nROE: 21.2%\n總負債 / 總權益: 7.50\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2018,
+      "period": "FY",
+      "source": "香港交易所 2018 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2018 年度報告文字盒\n來源：香港交易所 2018 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 14,252\n收入及其他收益: 15,867\n營運溢利: 10,995\n除稅前溢利: 10,883\n年度溢利: 9,291\n歸母淨利潤: 9,312\n每股基本盈利 (港元): 7.50\n\n[資產負債表]\n總資產: 255,948\n總負債: 215,045\n總權益: 40,903\n現金及等同現金項目: 121,196\n\n[現金流量表]\n經營活動現金流: 8,306\n資本開支: (754)\n自由現金流: 7,553\n\n[關鍵比率]\n淨利率: 65.3%\nROE: 23.8%\n總負債 / 總權益: 5.26\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2019,
+      "period": "FY",
+      "source": "香港交易所 2019 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2019 年度報告文字盒\n來源：香港交易所 2019 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 13,565\n收入及其他收益: 16,311\n營運溢利: 11,219\n除稅前溢利: 10,951\n年度溢利: 9,390\n歸母淨利潤: 9,391\n每股基本盈利 (港元): 7.49\n\n[資產負債表]\n總資產: 279,051\n總負債: 238,156\n總權益: 40,895\n現金及等同現金項目: 128,152\n\n[現金流量表]\n經營活動現金流: 9,013\n資本開支: (977)\n自由現金流: 8,036\n\n[關鍵比率]\n淨利率: 69.2%\nROE: 23.0%\n總負債 / 總權益: 5.82\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2020,
+      "period": "FY",
+      "source": "香港交易所 2020 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2020 年度報告文字盒\n來源：香港交易所 2020 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 16,835\n收入及其他收益: 19,190\n營運溢利: 13,444\n除稅前溢利: 13,332\n年度溢利: 11,487\n歸母淨利潤: 11,505\n每股基本盈利 (港元): 9.11\n\n[資產負債表]\n總資產: 399,106\n總負債: 354,605\n總權益: 44,501\n現金及等同現金項目: 157,996\n\n[現金流量表]\n經營活動現金流: 12,430\n資本開支: (1,137)\n自由現金流: 11,293\n\n[關鍵比率]\n淨利率: 68.3%\nROE: 26.9%\n總負債 / 總權益: 7.97\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2021,
+      "period": "FY",
+      "source": "香港交易所 2021 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2021 年度報告文字盒\n來源：香港交易所 2021 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 19,471\n收入及其他收益: 20,950\n營運溢利: 14,915\n除稅前溢利: 14,841\n年度溢利: 12,498\n歸母淨利潤: 12,535\n每股基本盈利 (港元): 9.91\n\n[資產負債表]\n總資產: 399,304\n總負債: 350,068\n總權益: 49,236\n現金及等同現金項目: 181,361\n\n[現金流量表]\n經營活動現金流: 10,089\n資本開支: (875)\n自由現金流: 9,214\n\n[關鍵比率]\n淨利率: 64.4%\nROE: 26.7%\n總負債 / 總權益: 7.11\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2022,
+      "period": "FY",
+      "source": "香港交易所 2022 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2022 年度報告文字盒\n來源：香港交易所 2022 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 16,934\n收入及其他收益: 18,456\n營運溢利: 11,726\n除稅前溢利: 11,659\n年度溢利: 10,095\n歸母淨利潤: 10,078\n每股基本盈利 (港元): 7.96\n\n[資產負債表]\n總資產: 406,051\n總負債: 356,141\n總權益: 49,910\n現金及等同現金項目: 184,965\n\n[現金流量表]\n經營活動現金流: 13,360\n資本開支: (1,147)\n自由現金流: 12,213\n\n[關鍵比率]\n淨利率: 59.5%\nROE: 20.3%\n總負債 / 總權益: 7.14\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2023,
+      "period": "FY",
+      "source": "香港交易所 2023 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2023 年度報告文字盒\n來源：香港交易所 2023 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 15,445\n收入及其他收益: 20,516\n營運溢利: 13,385\n除稅前溢利: 13,332\n年度溢利: 11,981\n歸母淨利潤: 11,862\n每股基本盈利 (港元): 9.37\n\n[資產負債表]\n總資產: 341,179\n總負債: 291,080\n總權益: 50,099\n現金及等同現金項目: 125,107\n\n[現金流量表]\n經營活動現金流: 10,422\n資本開支: (1,256)\n自由現金流: 9,166\n\n[關鍵比率]\n淨利率: 76.8%\nROE: 23.7%\n總負債 / 總權益: 5.81\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2024,
+      "period": "FY",
+      "source": "香港交易所 2024 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2024 年度報告文字盒\n來源：香港交易所 2024 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 17,346\n收入及其他收益: 22,374\n營運溢利: 14,879\n除稅前溢利: 14,853\n年度溢利: 13,155\n歸母淨利潤: 13,050\n每股基本盈利 (港元): 10.32\n\n[資產負債表]\n總資產: 381,629\n總負債: 327,222\n總權益: 54,407\n現金及等同現金項目: 134,365\n\n[現金流量表]\n經營活動現金流: 11,829\n資本開支: (1,485)\n自由現金流: 10,344\n\n[關鍵比率]\n淨利率: 75.2%\nROE: 25.0%\n總負債 / 總權益: 6.01\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    },
+    {
+      "ticker": "0388.HK",
+      "fiscal_year": 2025,
+      "period": "FY",
+      "source": "香港交易所 2025 年報（PDF）",
+      "published": true,
+      "file_path": "data/financials/0388.HK_2016-2025_annual_reports_source.md",
+      "content_txt": "香港交易所（0388.HK）2025 年度報告文字盒\n來源：香港交易所 2025 年報（PDF）\n幣別：HKD | 單位：百萬港元（除另有註明）\n資料來源：使用者提供的 2016–2025 年報及相關年度賬目 PDF。\n僅供研究參考，不構成投資建議。\n\n[損益表]\n收入: 23,745\n收入及其他收益: 29,161\n營運溢利: 21,228\n除稅前溢利: 21,158\n年度溢利: 17,837\n歸母淨利潤: 17,754\n每股基本盈利 (港元): 14.05\n\n[資產負債表]\n總資產: 580,775\n總負債: 522,046\n總權益: 58,729\n現金及等同現金項目: 182,724\n\n[現金流量表]\n經營活動現金流: 25,627\n資本開支: (1,733)\n自由現金流: 23,894\n\n[關鍵比率]\n淨利率: 74.8%\nROE: 31.4%\n總負債 / 總權益: 8.89\n\n[References]\nhttps://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK\n"
+    }
+  ]
+}

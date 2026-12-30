@@ -39,7 +39,7 @@ def test_dashboard_summary(client):
     assert payload["published_scores"] == 1311
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
-    assert payload["published_analyses"] == 12
+    assert payload["published_analyses"] == 13
     top_tickers = {item["ticker"] for item in payload["top"]}
     bottom_tickers = {item["ticker"] for item in payload["bottom"]}
     assert top_tickers.isdisjoint(bottom_tickers)
@@ -96,6 +96,19 @@ def test_new_hk_jp_companies_loaded(client):
     assert jp["latest_score"]["fiscal_year"] == 2025
     assert "缺 2016, 2017, 2018, 2019, 2020, 2021 年" in jp["latest_score"]["data_completeness_note"]
     assert "Japan data uses Yahoo Finance" in jp["latest_score"]["data_completeness_note_en"]
+
+
+def test_hkex_annual_reports_and_analysis(client):
+    payload = client.get("/api/companies/0388.HK").json()
+    assert len(payload["financial_reports"]) == 10
+    assert payload["latest_score"]["data_completeness"] == 95
+    assert "尚缺 5%" in payload["latest_score"]["data_completeness_note"]
+    assert payload["latest_analysis"]["fiscal_year"] == 2025
+    assert "2025 年收入 23,745 百萬元" in payload["latest_analysis"]["md_content"]
+    assert "本內容由 AI 生成" in payload["latest_analysis"]["md_content"]
+    assert "香港交易所 2025 年報（PDF）" in {r["source"] for r in payload["financial_reports"]}
+    assert not any("2016–2025 年度歷史財務數據" in r["source"] for r in payload["financial_reports"])
+    assert payload["company"]["references"][0]["url"] == "https://www.hkexgroup.com/Investor-Relations/Financial-Results-and-Presentations?sc_lang=zh-HK"
 
 
 def test_company_detail(client):
