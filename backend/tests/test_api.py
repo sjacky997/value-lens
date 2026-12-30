@@ -206,7 +206,7 @@ def test_tencent_financial_history_loaded(client):
     assert "2016–2025" in reports[0]["source"]
     sources_2024 = [r["source"] for r in reports if r["fiscal_year"] == 2024]
     assert "2016–2025" in sources_2024[0]
-    assert "年報（範例）" in sources_2024
+    assert "年報（範例）" not in sources_2024
     report = client.get(
         "/api/companies/0700.HK/financials/2025/FY",
         params={"source": "2016–2025 年核心財務與關鍵運營數據報告（關鍵數據整理）"},
