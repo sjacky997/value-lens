@@ -122,24 +122,6 @@
       "profitability": 80, "growth": 54, "cashflow": 84, "balance_sheet": 70,
       "moat": 81, "management": 75, "valuation": 68, "transparency": 84, "risk": 55,
       "data_completeness": 88, "conclusion": "hold", "published": true
-    },
-    {
-      "ticker": "0700.HK", "fiscal_year": 2022, "period": "FY",
-      "profitability": 80, "growth": 60, "cashflow": 82, "balance_sheet": 80,
-      "moat": 86, "management": 76, "valuation": 70, "transparency": 80, "risk": 62,
-      "data_completeness": 72, "conclusion": "hold", "published": true
-    },
-    {
-      "ticker": "0700.HK", "fiscal_year": 2023, "period": "FY",
-      "profitability": 82, "growth": 66, "cashflow": 84, "balance_sheet": 81,
-      "moat": 87, "management": 78, "valuation": 72, "transparency": 81, "risk": 66,
-      "data_completeness": 78, "conclusion": "buy", "published": true
-    },
-    {
-      "ticker": "0700.HK", "fiscal_year": 2024, "period": "FY",
-      "profitability": 84, "growth": 68, "cashflow": 86, "balance_sheet": 82,
-      "moat": 88, "management": 80, "valuation": 68, "transparency": 82, "risk": 68,
-      "data_completeness": 68, "conclusion": "buy", "published": true
     }
   ],
   "financial_reports": [
@@ -251,10 +233,10 @@
     },
     {
       "ticker": "0700.HK", "fiscal_year": 2024, "period": "FY",
-      "summary": "微信生態與遊戲業務現金流強勁，廣告與金融科技逐步復甦，利潤率改善。財務數字以人民幣百萬計，股價區間以港元計；部分業務披露較粗，資料完整度需留意。",
-      "strengths": ["微信與社交生態的高黏性", "遊戲與廣告業務現金流強", "投資組合提供額外價值"],
-      "risks": ["監管政策變化", "宏觀消費與廣告需求波動", "部分業務披露較粗，資料完整度較低"],
-      "key_metrics": {"revenue": 660257, "net_income": 194073, "free_cash_flow": 218000, "roe": 18.0, "debt_to_equity": 0.6},
+      "summary": "微信生態與遊戲業務現金流強勁，廣告與金融科技復甦；2024 年收入 660,257 百萬元、歸母淨利潤 194,073 百萬元，毛利率 52.9%、經營利潤率 31.5%、ROE 21.8%，自由現金流 181,761 百萬元，淨現金 76,798 百萬元。估值區間仍為初步參考。",
+      "strengths": ["微信與社交生態的高黏性", "遊戲與廣告業務現金流強", "淨現金與資本回報能力", "投資組合提供額外價值"],
+      "risks": ["監管政策變化", "宏觀消費與廣告需求波動", "AI 與新業務資本開支", "投資組合估值波動"],
+      "key_metrics": {"revenue": 660257, "net_income": 194073, "free_cash_flow": 181761, "roe": 21.8, "debt_to_equity": 0.69},
       "valuation_range": {"low": 380, "mid": 450, "high": 520, "currency": "HKD"},
       "llm_confidence": 0.70
     },

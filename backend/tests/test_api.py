@@ -36,15 +36,15 @@ def test_dashboard_summary(client):
     assert response.status_code == 200
     payload = response.json()
     assert payload["total_companies"] == 123
-    assert payload["published_scores"] == 248
+    assert payload["published_scores"] == 251
     assert len(payload["top"]) == 3
     assert len(payload["bottom"]) == 3
-    assert payload["published_analyses"] == 10
+    assert payload["published_analyses"] == 11
     top_tickers = {item["ticker"] for item in payload["top"]}
     bottom_tickers = {item["ticker"] for item in payload["bottom"]}
     assert top_tickers.isdisjoint(bottom_tickers)
-    # 0700.HK 2024 的資料完整度低於 70，應出現在警告中
-    assert any(item["ticker"] == "0700.HK" for item in payload["completeness_warnings"])
+    # 騰訊 2025 年資料完整度已提升，不應再出現在低完整度警告
+    assert not any(item["ticker"] == "0700.HK" for item in payload["completeness_warnings"])
 
 
 def test_company_detail(client):
@@ -214,6 +214,14 @@ def test_tencent_financial_history_loaded(client):
     assert "224,842" in report["content_txt"]
     assert "微信及 WeChat 合併 MAU: 1,418 百萬" in report["content_txt"]
     assert "2017–2020" in report["content_txt"]
+    scores = payload["scores"]
+    assert {s["fiscal_year"] for s in scores} == {2016, 2021, 2022, 2023, 2024, 2025}
+    assert payload["latest_score"]["fiscal_year"] == 2025
+    assert payload["latest_score"]["data_completeness"] == 95
+    assert payload["latest_score"]["total_score"] == 85.2
+    assert payload["latest_score"]["conclusion"] == "buy"
+    assert payload["latest_analysis"]["fiscal_year"] == 2025
+    assert payload["latest_analysis"]["structured"]["key_metrics"]["free_cash_flow"] == 223854
 
 
 def test_etf_reference_entries(client):

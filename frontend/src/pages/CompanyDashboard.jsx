@@ -46,6 +46,13 @@ export default function CompanyDashboard() {
   const { company, latest_score: latest, analyses, financial_reports: reports } = data;
   const analysis = data.latest_analysis;
   const structured = analysis?.structured;
+  const matchingAnalysis =
+    analysis &&
+    latest &&
+    analysis.fiscal_year === latest.fiscal_year &&
+    analysis.period === latest.period
+      ? analysis
+      : null;
 
   return (
     <div>
@@ -107,7 +114,7 @@ export default function CompanyDashboard() {
           value={<ConclusionBadge conclusion={latest?.conclusion} />}
           hint={
             latest
-              ? analysis
+              ? matchingAnalysis
                 ? t("company.publishedOn", { year: latest.fiscal_year, period: latest.period })
                 : t("company.scorePublishedPendingAnalysis")
               : t("company.notPublished")
@@ -125,11 +132,11 @@ export default function CompanyDashboard() {
         <StatCard
           label={t("company.analysisConfidence")}
           value={
-            structured?.llm_confidence != null
-              ? `${Math.round(structured.llm_confidence * 100)}%`
+            matchingAnalysis?.structured?.llm_confidence != null
+              ? `${Math.round(matchingAnalysis.structured.llm_confidence * 100)}%`
               : "—"
           }
-          hint={analysis ? t("company.llmConfidence") : t("company.noAnalysisYet")}
+          hint={matchingAnalysis ? t("company.llmConfidence") : t("company.noAnalysisYet")}
         />
       </div>
 
@@ -179,7 +186,10 @@ export default function CompanyDashboard() {
         </Card>
 
         <div className="space-y-4">
-          <Card title={t("company.valuationRange")}>
+          <Card
+            title={t("company.valuationRange")}
+            subtitle={analysis ? `${analysis.fiscal_year} ${analysis.period}` : undefined}
+          >
             {structured?.valuation_range ? (
               <div className="grid grid-cols-3 gap-2 text-center">
                 {[
@@ -208,7 +218,12 @@ export default function CompanyDashboard() {
             )}
           </Card>
 
-          <Card title={t("company.keyMetrics")} subtitle={t("company.keyMetricsNote")}>
+          <Card
+            title={t("company.keyMetrics")}
+            subtitle={analysis
+              ? `${analysis.fiscal_year} ${analysis.period} · ${t("company.keyMetricsNote")}`
+              : t("company.keyMetricsNote")}
+          >
             {structured?.key_metrics ? (
               <dl className="space-y-2 text-sm">
                 {[
